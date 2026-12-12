@@ -1,0 +1,11 @@
+# Versions of the original runs (Google Colab, Python 3.13.18), as recorded in every log.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+# Preinstalled in Colab; versions of the reproducing session (logs_original/rerun_pip_freeze.txt).
+joblib==1.6.0
+requests==2.34.2
+# Installed by the data-preparation scripts themselves.
+remotezip
