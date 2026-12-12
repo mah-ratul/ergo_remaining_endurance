@@ -6,22 +6,22 @@ Md. Mahmudul Hasan Ratul, Department of Industrial Engineering and Management, K
 
 **Archived code.** Version 1.0.0 of this package is archived on Zenodo: https://doi.org/10.5281/zenodo.25112379.
 
-This package holds the code, analysis plan, run logs and tools needed to reproduce every result of the paper from the three public datasets. Package version 1.0.0, assembled on 9 December 2026 and completed on 12 December 2026.
+This package holds the code, analysis plan, run logs and tools needed to reproduce every result of the paper from the three datasets. Package version 1.0.0, assembled on 9 December 2026 and completed on 12 December 2026.
 
 ## What is in the package
 
 | Folder or file | Contents |
 |---|---|
-| `docs/` | The analysis plan (`analysis_plan_v1.md`, versions 1.0 to 1.6, confirmatory analyses) and its addendum (`analysis_plan_v1_7_addendum.md`, versions 1.7 to 1.7.22, sensitivity and exploratory analyses with their results, and the simulation check N24). Every analysis was specified there before it was run on real data; each version records when. |
+| `docs/` | The analysis plan (`analysis_plan_v1.md`, versions 1.0 to 1.6, confirmatory analyses) and its addendum (`analysis_plan_v1_7_addendum.md`, versions 1.7 to 1.7.27, sensitivity and exploratory analyses with their results, the simulation check N24 with its follow-ups N25 and N26, and the record of the clean re-run). Every analysis was specified there before it was run on real data; each version records when. |
 | `code/d1` to `code/d5` | Data preparation: download of the archives with checksum checks, the SWIFTIES extraction, and the audits that produced the movement and EMG activity windows used by sensitivity analysis S1. |
-| `code/s01` to `code/s21` | The analysis, in the order in which it was run for the paper. These are the scripts that produced the reported results, unchanged except for their file names (the step numbers in their headers and logs are the original ones). Steps 20 and 21 were run in Colab sessions that held the definitions of Step 19; `s20` and `s21` therefore contain those definitions followed by their own code, so that each runs on its own. |
+| `code/s01` to `code/s21` | The analysis, in the order in which it was run for the paper. These are the scripts that produced the reported results, unchanged except for their file names (the step numbers in their headers and logs are the original ones). Steps 20 and 21 were run in Colab sessions that held the definitions of Step 19; `s20` and `s21` therefore contain those definitions followed by their own code, so that each runs on its own. The one later change: Figure 1 (study design) is now drawn by `code/fig1_design_docx.py`, which `s14` calls, as an editable Word drawing; it replaced the earlier design schematic on 12 December 2026, after the clean re-run. Figure 1 uses no data, so no result is affected. |
 | `code/inspection/` | The first two dataset inspections (peeks). They read file listings only and produce nothing that later steps use; kept for the record. |
 | `run_all.py` | Runs the steps in order (see below). |
 | `tools/compare_results.py` | Compares two results folders value by value, for checking a re-run against the original run. |
 | `tools/results_manifest.py` | Lists every result file with its size, md5 and table shape. |
 | `tools/make_tables.py` | Rebuilds the results tables from the result files, without recomputing anything. |
 | `logs_original/` | The console logs of the original runs, as returned at the time (see `logs_original/LOGS_INDEX.md`). |
-| `results_reference/` | The place for the original result files and their manifest (see `results_reference/README.md`). |
+| `results_reference/` | The manifest of the original result files and the comparison of the clean re-run with them (see `results_reference/README.md`). |
 | `requirements.txt` | The package versions of the original runs. |
 | `CITATION.cff` | How to cite this package. |
 | `LICENSE` | MIT licence for the code. |
@@ -52,7 +52,7 @@ Random numbers come from numpy's default generator (PCG64), seeded with 20261202
 
 **Step 4. Compare.** Download both results folders, or work from Drive in Colab, and run `python tools/compare_results.py fatigue_data_original/results fatigue_data/results --out comparison.csv`. Every table is compared value by value; numeric values must agree within 10^-6 (absolute or relative). Figures are not compared automatically; compare them by eye.
 
-**Result of a clean re-run (12 December 2026).** The original results folder was set aside and the whole pipeline was run once with this package, from the public data to s21, in one Colab session with the versions above. All 99 result tables were compared with the originals by `tools/compare_results.py`: 99 of 99 passed, and the largest difference in any value was 0. The comparison report is in `results_reference/comparison_rerun_2026-12-12.csv` (and `.txt`), the console output of the run in `logs_original/rerun_console.txt`, the time of each step in `logs_original/rerun_timings.csv`, and the checksums of the original result files in `results_reference/results_manifest_original.csv`.
+**Result of a clean re-run (12 December 2026).** The original results folder was set aside and the whole pipeline was run once with this package, from the data download to s21, in one Colab session with the versions above. All 99 result tables were compared with the originals by `tools/compare_results.py`: 99 of 99 passed, and the largest difference in any value was 0. The comparison report is in `results_reference/comparison_rerun_2026-12-12.csv` (and `.txt`), the console output of the run in `logs_original/rerun_console.txt`, the time of each step in `logs_original/rerun_timings.csv`, and the checksums of the original result files in `results_reference/results_manifest_original.csv`.
 
 **Step 5. Tables.** `python tools/make_tables.py fatigue_data/results tables` writes the results tables as CSV files and a readable `tables.md`.
 

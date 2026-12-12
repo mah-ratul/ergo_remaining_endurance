@@ -3,8 +3,9 @@
 # chosen by the rule in addendum version 1.7.10 (written before the figure was drawn). Nothing is refitted. The one new
 # computation is E5's accuracy and coverage curve (Figures 3 and 4), made with the E3 procedure.
 # Reads  Drive/fatigue_data/results/*.csv(.gz), features/*, raw/*.zip
-# Writes Drive/fatigue_data/figures/fig1_design, fig2_example_trial, fig3_accuracy, fig4_calibration, fig5_warning,
-#        fig6_early_signals, figS1_robustness, figS2_example_swifties, figS3_example_cerqueira (.png at 400 dpi and .pdf),
+# Writes Drive/fatigue_data/figures/fig1_design.docx (editable Word drawing, made by fig1_design_docx.py),
+#        fig2_example_trial, fig3_accuracy, fig4_calibration, fig5_warning, fig6_early_signals, figS1_robustness,
+#        figS2_example_swifties, figS3_example_cerqueira (.png at 400 dpi and .pdf),
 #        e5_curves.csv, example_trials.csv; captions are printed to the log
 # Log:   Drive/fatigue_data/logs/figures.txt
 
@@ -14,7 +15,6 @@ from scipy.signal import butter, iirnotch, tf2sos, sosfilt, sosfilt_zi, spectrog
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 warnings.filterwarnings('ignore', category=RuntimeWarning)
 
 IN_COLAB = os.path.exists('/content')
@@ -271,39 +271,6 @@ def fig_example(ds, info):
         letter(ax, l, dx=-0.115, dy=1.03)
     return fig
 
-# ---------------------------------------------------------------- Figure 1: design
-def fig1(n):
-    fig, ax = plt.subplots(figsize=(7.2, 3.0))
-    ax.set_xlim(-1, 101); ax.set_ylim(0, 47); ax.axis('off')
-    def box(x, y, w, h, text, fc='white', ec='#333333', size=7):
-        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.3,rounding_size=0.8', fc=fc, ec=ec, lw=0.9,
-                                    clip_on=False))
-        ax.text(x + w / 2, y + h / 2, text, ha='center', va='center', fontsize=size, linespacing=1.3)
-        return (x, y, w, h)
-    def arrow(p0, p1, c='#333333'):
-        ax.add_patch(FancyArrowPatch(p0, p1, arrowstyle='-|>', mutation_scale=7, lw=0.9, color=c, shrinkA=1, shrinkB=1))
-    for x, t in [(0, 'Information at time t'), (31, 'Methods'), (77, 'Output and evaluation')]:
-        ax.text(x, 45.5, t, fontsize=9, va='center')
-    clock = box(0, 32, 26, 8, 'Clock and task\n(used by all methods)\nelapsed time, task, intensity', fc='#F2F2F2')
-    emg = box(0, 18, 26, 8, 'Surface EMG\nspectral and\namplitude features', fc='#F2F2F2')
-    rep_ = box(0, 4, 26, 8, 'Self-report\nBorg rating or\nfatigue level', fc='#F2F2F2')
-    m1 = box(31, 32, 40, 9, 'B0 population median\nB1 clock (survival), B2 task model\nM0 model, no observations')
-    m2 = box(31, 21.5, 40, 9, 'B3 EMG regression\nM EMG model (three-compartment\nmodel with particle filter)', ec=COLOR['M'])
-    m3 = box(31, 12, 40, 7, 'B4 self-report\n(same model, updated by ratings)', ec=COLOR['B4'])
-    m4 = box(31, 2.5, 40, 7, 'E5 EMG + self-report\n(same model, both channels)', ec=COLOR['E5'])
-    out = box(77, 25, 23, 14, 'Remaining time to\nexhaustion, updated\nevery second, with a\n90% conformal interval')
-    ev = box(77, 2, 23, 19, 'Leave-one-subject-out\n(people, trials)\n' +
-             '\n'.join(f'{DS_NAME[ds]}: {n[ds][0]}, {n[ds][1]}' for ds in DATASETS))
-    R = lambda b_, f=0.5: (b_[0] + b_[2] + 0.3, b_[1] + f * b_[3])
-    L = lambda b_, f=0.5: (b_[0] - 0.3, b_[1] + f * b_[3])
-    arrow(R(clock), L(m1)); arrow(R(emg, 0.65), L(m2)); arrow(R(emg, 0.35), L(m4, 0.7), c=COLOR['E5'])
-    arrow(R(rep_, 0.65), L(m3)); arrow(R(rep_, 0.35), L(m4, 0.3), c=COLOR['E5'])
-    ax.plot([72.5, 72.5], [6, 36.5], color='#333333', lw=0.9)
-    for b_ in (m1, m2, m3, m4):
-        ax.plot([71.3, 72.5], [b_[1] + b_[3] / 2] * 2, color='#333333', lw=0.9)
-    arrow((72.5, 32), L(out)); arrow((72.5, 11.5), L(ev))
-    return fig
-
 # ---------------------------------------------------------------- Figure 2: accuracy over the task
 def fig2(curves, n):
     fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.5), gridspec_kw=dict(wspace=0.32))
@@ -489,7 +456,7 @@ with open(LOG_PATH, 'w') as logf, contextlib.redirect_stdout(Tee(sys.stdout, log
     print('  computing the E5 curve (E3 procedure) ...', flush=True)
     curves = pd.concat([e3[e3.method.isin(CURVE_METHODS)], e5_curves()], ignore_index=True)
     ex = {ds: pick_example(ds) for ds in DATASETS}
-    figs = {'fig1_design': fig1(n), 'fig2_example_trial': fig_example('rotation', ex['rotation']),
+    figs = {'fig2_example_trial': fig_example('rotation', ex['rotation']),
             'fig3_accuracy': fig2(curves, n), 'fig4_calibration': fig3(curves, n),
             'fig5_warning': fig4(pd.read_csv(f'{BASE}/results/e4_warning.csv'), n),
             'fig6_early_signals': fig5(pd.read_csv(f'{BASE}/results/e2_ridge.csv')),
@@ -506,13 +473,19 @@ with open(LOG_PATH, 'w') as logf, contextlib.redirect_stdout(Tee(sys.stdout, log
     rob.to_csv(f'{OUT}/figS1_values.csv', index=False)
     for k, f in figs.items():
         save(f, k)
+    # Figure 1 is a schematic without data, drawn as native Word shapes so that it can be edited in Word
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from fig1_design_docx import build as build_fig1
+    for old in ('fig1_design.png', 'fig1_design.pdf'):   # the earlier matplotlib version, if present
+        if os.path.exists(f'{OUT}/{old}'):
+            os.remove(f'{OUT}/{old}')
+    build_fig1(f'{OUT}/fig1_design.docx')
+    print('  saved figures/fig1_design.docx (editable Word drawing)')
     e5c = curves[curves.method == 'E5']
     print('\n  E5 curve, subject-level MAE (s) by elapsed share:')
     print(e5c.pivot(index='dataset', columns='checkpoint', values='mae_s').round(1).to_string())
     print('\nCaptions (draft):')
-    print("Figure 1. Study design. Every method receives elapsed time and task information; B3 and M also receive surface "
-          "EMG, B4 receives self-reported effort, and E5 receives both. Every method is trained and calibrated with the same "
-          "leave-one-subject-out folds and returns remaining time to exhaustion with a 90% split-conformal interval.")
+    print("Figure 1. Study design.")
     r_ = ex['rotation']
     print(f"Figure 2. One trial from start to exhaustion (Rotation, {r_['subject']}, {r_['task']}, endurance "
           f"{r_['T_end']:.0f} s; {MUSCLE_NAME.get(r_['muscle'], r_['muscle'])}). The trial was selected by a rule fixed before "
