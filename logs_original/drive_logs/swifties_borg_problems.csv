@@ -1,0 +1,16 @@
+task,subject,time_s,value,issue
+StSh45,Sub31,5.0,122.0,out of range 6-20
+StSh45,Sub31,10.0,15.0,decrease from 122.0
+DySh45,Sub18,30.0,51.0,out of range 6-20
+DySh45,Sub18,40.0,17.0,decrease from 51.0
+DySh45,Sub32,40.0,199.0,out of range 6-20
+DySh45,Sub32,50.0,20.0,decrease from 199.0
+StEl25,Sub29,105.0,8.0,decrease from 17.0
+DyEl25,Sub8,45.0,1.0,out of range 6-20
+DyEl25,Sub8,60.0,112.0,out of range 6-20
+DyEl25,Sub8,45.0,1.0,decrease from 10.0
+DyEl25,Sub8,75.0,13.0,decrease from 112.0
+DyEl45,Sub19,50.0,151.0,out of range 6-20
+DyEl45,Sub19,60.0,16.0,decrease from 151.0
+DyEl45,Sub28,50.0,1.0,out of range 6-20
+DyEl45,Sub28,50.0,1.0,decrease from 18.0

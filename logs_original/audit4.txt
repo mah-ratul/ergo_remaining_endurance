@@ -1,0 +1,71 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Audit 4 run at 2026-12-02T19:19:23.425516
+  Sub10 done
+  Sub11 done
+  Sub12 done
+  Sub13 done
+  Sub14 done
+  Sub15 done
+  Sub16 done
+  Sub17 done
+  Sub18 done
+  Sub19 done
+  Sub20 done
+  Sub21 done
+  Sub22 done
+  Sub23 done
+  Sub24 done
+  Sub25 done
+  Sub26 done
+  Sub27 done
+  Sub28 done
+  Sub29 done
+  Sub3 done
+  Sub30 done
+  Sub31 done
+  Sub32 done
+  Sub33 done
+  Sub34 done
+  Sub4 done
+  Sub5 done
+  Sub6 done
+  Sub7 done
+  Sub8 done
+  Sub9 done
+
+  trials analysed: 255
+  onset_s: {'count': 255.0, 'mean': 0.27, 'std': 0.41, 'min': 0.0, '5%': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.46, '95%': 1.09, 'max': 3.11}
+  tail_s: {'count': 255.0, 'mean': 0.25, 'std': 0.42, 'min': 0.0, '5%': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.42, '95%': 0.98, 'max': 2.88}
+  active_minus_endurance: {'count': 255.0, 'mean': 2.19, 'std': 4.75, 'min': -68.24, '5%': 0.22, '25%': 1.22, '50%': 2.3, '75%': 3.27, '95%': 5.77, 'max': 9.2}
+  offset_minus_endurance: {'count': 255.0, 'mean': 2.46, 'std': 4.75, 'min': -67.98, '5%': 0.42, '25%': 1.47, '50%': 2.49, '75%': 3.59, '95%': 5.96, 'max': 9.2}
+
+  onset by task (median s): {'DyEl25': 0.0, 'DyEl45': 0.04, 'DySh25': 0.4, 'DySh45': 0.18, 'StEl25': 0.0, 'StEl45': 0.0, 'StSh25': 0.15, 'StSh45': 0.35}
+  active minus endurance by task (median s): {'DyEl25': 2.04, 'DyEl45': 2.47, 'DySh25': 1.82, 'DySh45': 1.19, 'StEl25': 3.2, 'StEl45': 3.14, 'StSh25': 2.32, 'StSh45': 1.8}
+
+  trials with onset > 3 s or |active - endurance| > 5 s:
+  count 21
+subject   task  rec_s  onset_s  offset_s  active_s  tail_s  endurance_s  active_minus_endurance  offset_minus_endurance
+  Sub11 StEl45  94.02     0.26     94.02     93.76    0.00        162.0                  -68.24                  -67.98
+   Sub9 DySh25 155.05     3.11    154.11    151.00    0.94        150.0                    1.00                    4.11
+  Sub11 DySh25 216.82     0.96    216.46    215.50    0.36        210.0                    5.50                    6.46
+  Sub14 StEl45  45.52     0.00     45.52     45.52    0.00         40.0                    5.52                    5.52
+  Sub27 StEl45  85.70     0.00     85.57     85.57    0.13         80.0                    5.57                    5.57
+  Sub26 DyEl45  80.75     0.05     80.75     80.70    0.00         75.0                    5.70                    5.75
+  Sub11 DyEl25 178.74     0.00    178.74    178.74    0.00        173.0                    5.74                    5.74
+  Sub14 StSh25  85.05     0.00     84.76     84.76    0.29         79.0                    5.76                    5.76
+  Sub17 DyEl25 168.81     0.00    168.81    168.81    0.00        163.0                    5.81                    5.81
+  Sub17 DyEl45  76.55     0.66     76.55     75.89    0.00         70.0                    5.89                    6.55
+  Sub29 StEl25 133.02     0.00    133.02    133.02    0.00        127.0                    6.02                    6.02
+  Sub28 StEl25 246.28     0.00    246.28    246.28    0.00        240.0                    6.28                    6.28
+  Sub26 StEl45 111.87     0.02    111.54    111.52    0.33        105.0                    6.52                    6.54
+  Sub11 StEl25 342.76     0.18    342.76    342.58    0.00        336.0                    6.58                    6.76
+   Sub7 StEl25 171.73     0.00    171.73    171.73    0.00        165.0                    6.73                    6.73
+  Sub18 StEl45 133.47     0.27    133.47    133.20    0.00        126.0                    7.20                    7.47
+  Sub21 StEl25 287.39     0.08    287.39    287.30    0.00        280.0                    7.30                    7.39
+  Sub14 DySh25  76.64     0.48     75.92     75.45    0.71         68.0                    7.45                    7.92
+  Sub13 StEl25 470.09     0.00    470.09    470.09    0.00        462.0                    8.09                    8.09
+  Sub12 StEl45 114.10     0.00    114.10    114.10    0.00        105.0                    9.10                    9.10
+  Sub17 StEl25 372.08     0.00    369.20    369.20    2.88        360.0                    9.20                    9.20
+  saved: logs/swifties_activity_windows.csv
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/audit4.txt

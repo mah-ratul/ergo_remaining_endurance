@@ -1,0 +1,97 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Endpoint sensitivity run at 2026-12-03T12:09:54.887646
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39 | 2 CPU cores used
+
+====================================================================================================
+S1 ROTATION: endpoint = T_end_S1_offset
+====================================================================================================
+  EMG-evaluable trials 200 | without an alternative endpoint (primary kept): 0 | alternative endpoint below 10 s (not evaluated): 0
+  primary minus alternative endpoint (s): median -0.7 (IQR -1.5 to -0.0); differs by more than 2 s in 22% of trials
+  test subjects 34 | trials 200 | windows 13926
+  MAE at 30% (s): B1 16.6, M 15.0, M0 16.8, B4 14.6
+  H1 (M vs B1): mean difference -1.62 s (95% CI -3.83 to +0.30) | M better in 22/34 | p = 0.1250
+  H2 coverage of M over all steps 0.892 (95% CI 0.847 to 0.933) | B1 0.884
+  B4 vs B1 at frac_0.3: 14.6 vs 16.6 s | mean difference -2.07 s (95% CI -4.86 to +0.49) | B4 better in 23/34 | p = 0.0249
+  B4 vs M at frac_0.3: 14.6 vs 15.0 s | mean difference -0.45 s (95% CI -3.36 to +2.27) | B4 better in 20/34 | p = 0.4070
+  B4 vs B1 at frac_0.7: 9.7 vs 11.4 s | mean difference -1.69 s (95% CI -4.63 to +1.26) | B4 better in 20/34 | p = 0.2150
+  B4 vs M at frac_0.7: 9.7 vs 14.3 s | mean difference -4.66 s (95% CI -9.33 to -0.96) | B4 better in 24/34 | p = 0.0118
+  5.5 min
+
+====================================================================================================
+S1 SWIFTIES: endpoint = T_end_S1_offset
+====================================================================================================
+  EMG-evaluable trials 251 | without an alternative endpoint (primary kept): 0 | alternative endpoint below 10 s (not evaluated): 0
+  primary minus alternative endpoint (s): median -2.5 (IQR -3.6 to -1.5); differs by more than 2 s in 62% of trials
+  test subjects 32 | trials 251 | windows 25216
+  MAE at 30% (s): B1 28.8, M 28.2, M0 28.9, B4 25.0
+  H1 (M vs B1): mean difference -0.58 s (95% CI -3.97 to +2.84) | M better in 15/32 | p = 0.6780
+  H2 coverage of M over all steps 0.892 (95% CI 0.851 to 0.926) | B1 0.889
+  B4 vs B1 at frac_0.3: 25.0 vs 28.8 s | mean difference -3.81 s (95% CI -9.80 to +1.54) | B4 better in 15/32 | p = 0.4211
+  B4 vs M at frac_0.3: 25.0 vs 28.2 s | mean difference -3.23 s (95% CI -8.25 to +1.52) | B4 better in 18/32 | p = 0.2781
+  B4 vs B1 at frac_0.7: 14.5 vs 18.1 s | mean difference -3.55 s (95% CI -7.87 to +0.80) | B4 better in 19/32 | p = 0.1195
+  B4 vs M at frac_0.7: 14.5 vs 23.5 s | mean difference -8.94 s (95% CI -14.54 to -3.73) | B4 better in 22/32 | p = 0.0014
+  5.4 min
+
+====================================================================================================
+S1 CERQUEIRA: endpoint = T_end_S1_offset
+====================================================================================================
+  EMG-evaluable trials 116 | without an alternative endpoint (primary kept): 0 | alternative endpoint below 10 s (not evaluated): 0
+  primary minus alternative endpoint (s): median +1.4 (IQR +1.1 to +2.1); differs by more than 2 s in 27% of trials
+  test subjects 12 | trials 116 | windows 36094
+  MAE at 30% (s): B1 126.1, M 125.5, M0 130.8, B4 115.9
+  H1 (M vs B1): mean difference -0.65 s (95% CI -14.28 to +13.83) | M better in 5/12 | p = 0.9697
+  H2 coverage of M over all steps 0.869 (95% CI 0.821 to 0.915) | B1 0.876
+  B4 vs B1 at frac_0.3: 115.9 vs 126.1 s | mean difference -10.25 s (95% CI -30.11 to +11.89) | B4 better in 7/12 | p = 0.1514
+  B4 vs M at frac_0.3: 115.9 vs 125.5 s | mean difference -9.60 s (95% CI -23.27 to +3.42) | B4 better in 10/12 | p = 0.0210
+  B4 vs B1 at frac_0.7: 73.3 vs 90.6 s | mean difference -17.37 s (95% CI -49.43 to +13.61) | B4 better in 7/12 | p = 0.2334
+  B4 vs M at frac_0.7: 73.3 vs 85.0 s | mean difference -11.76 s (95% CI -44.41 to +19.20) | B4 better in 5/12 | p = 0.7334
+  2.8 min
+
+====================================================================================================
+S2 ROTATION: endpoint = T_end_S2_borg19
+====================================================================================================
+  EMG-evaluable trials 200 | without an alternative endpoint (primary kept): 59 | alternative endpoint below 10 s (not evaluated): 0
+  primary minus alternative endpoint (s): median +7.0 (IQR +0.0 to +13.2); differs by more than 2 s in 66% of trials
+  test subjects 34 | trials 200 | windows 11855
+  MAE at 30% (s): B1 13.3, M 12.5, M0 13.3, B4 11.0
+  H1 (M vs B1): mean difference -0.79 s (95% CI -2.08 to +0.42) | M better in 19/34 | p = 0.3258
+  H2 coverage of M over all steps 0.902 (95% CI 0.861 to 0.935) | B1 0.901
+  B4 vs B1 at frac_0.3: 11.0 vs 13.3 s | mean difference -2.29 s (95% CI -4.53 to -0.22) | B4 better in 25/34 | p = 0.0138
+  B4 vs M at frac_0.3: 11.0 vs 12.5 s | mean difference -1.49 s (95% CI -3.75 to +0.63) | B4 better in 22/34 | p = 0.1049
+  B4 vs B1 at frac_0.7: 6.5 vs 9.9 s | mean difference -3.33 s (95% CI -5.49 to -1.19) | B4 better in 25/34 | p = 0.0014
+  B4 vs M at frac_0.7: 6.5 vs 10.5 s | mean difference -3.99 s (95% CI -6.31 to -1.76) | B4 better in 26/34 | p = 0.0002
+  3.6 min
+
+====================================================================================================
+S2 SWIFTIES: endpoint = T_end_S2_borg19
+====================================================================================================
+  EMG-evaluable trials 251 | without an alternative endpoint (primary kept): 12 | alternative endpoint below 10 s (not evaluated): 0
+  primary minus alternative endpoint (s): median +13.0 (IQR +7.0 to +23.0); differs by more than 2 s in 88% of trials
+  test subjects 32 | trials 251 | windows 20695
+  MAE at 30% (s): B1 23.0, M 23.4, M0 23.7, B4 20.3
+  H1 (M vs B1): mean difference +0.42 s (95% CI -2.32 to +3.21) | M better in 15/32 | p = 0.6511
+  H2 coverage of M over all steps 0.890 (95% CI 0.849 to 0.923) | B1 0.894
+  B4 vs B1 at frac_0.3: 20.3 vs 23.0 s | mean difference -2.66 s (95% CI -7.53 to +1.78) | B4 better in 16/32 | p = 0.5733
+  B4 vs M at frac_0.3: 20.3 vs 23.4 s | mean difference -3.08 s (95% CI -7.05 to +0.47) | B4 better in 17/32 | p = 0.2032
+  B4 vs B1 at frac_0.7: 11.3 vs 15.4 s | mean difference -4.11 s (95% CI -8.27 to -0.14) | B4 better in 20/32 | p = 0.0545
+  B4 vs M at frac_0.7: 11.3 vs 17.6 s | mean difference -6.31 s (95% CI -10.57 to -1.88) | B4 better in 22/32 | p = 0.0026
+  4.6 min
+
+====================================================================================================
+S2 CERQUEIRA: endpoint = T_end_S2_level2
+====================================================================================================
+  EMG-evaluable trials 116 | without an alternative endpoint (primary kept): 0 | alternative endpoint below 10 s (not evaluated): 0
+  primary minus alternative endpoint (s): median +80.2 (IQR +47.6 to +140.3); differs by more than 2 s in 100% of trials
+  test subjects 12 | trials 116 | windows 23261
+  MAE at 30% (s): B1 87.7, M 83.6, M0 89.4, B4 88.6
+  H1 (M vs B1): mean difference -4.08 s (95% CI -10.46 to +1.88) | M better in 9/12 | p = 0.0342
+  H2 coverage of M over all steps 0.870 (95% CI 0.812 to 0.920) | B1 0.871
+  B4 vs B1 at frac_0.3: 88.6 vs 87.7 s | mean difference +0.91 s (95% CI -9.36 to +10.32) | B4 better in 4/12 | p = 0.4238
+  B4 vs M at frac_0.3: 88.6 vs 83.6 s | mean difference +4.99 s (95% CI -4.66 to +15.04) | B4 better in 2/12 | p = 0.0522
+  B4 vs B1 at frac_0.7: 41.7 vs 74.8 s | mean difference -33.04 s (95% CI -56.67 to -11.06) | B4 better in 9/12 | p = 0.0068
+  B4 vs M at frac_0.7: 41.7 vs 60.8 s | mean difference -19.07 s (95% CI -39.22 to -0.14) | B4 better in 10/12 | p = 0.0640
+  1.9 min
+
+saved: results/sensitivity_endpoints.csv, results/sens_predictions_S1_*.csv.gz, sens_predictions_S2_*.csv.gz
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/sensitivity_endpoints.txt

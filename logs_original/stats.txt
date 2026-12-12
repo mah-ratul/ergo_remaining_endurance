@@ -1,0 +1,65 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Statistics run at 2026-12-03T08:00:22.793962
+Settings: {"seed": 20261202, "n_boot": 10000, "checkpoint": "frac_0.3", "comparator": "B1", "coverage_target": 0.88}
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39
+
+====================================================================================================
+ROTATION (confirmatory) | test steps 13992 | trials at frac_0.3: 200 | subjects 34
+====================================================================================================
+H1  MAE at 30%: M 15.2 s vs B1 16.7 s | median subject difference -0.57 s (95% CI -2.15 to +0.95) | mean difference -1.48 s (95% CI -3.67 to +0.47) | change -8.9% | M better in 21/34 subjects | rank-biserial -0.27 | Wilcoxon p = 0.1736 | Holm p = 0.3472
+H2  coverage of M over all test steps 0.892 (95% CI 0.849 to 0.931) | subjects with coverage >= 0.80: 82% | one-sided bootstrap p (coverage < 0.88) = 0.2669 | Holm p = 0.3472
+H3  interval width at 30%: M 104.4 s vs B1 84.0 s | median subject difference +5.1 s (95% CI -4.9 to +16.7) | M narrower in 15/34 subjects | Wilcoxon p = 0.0570 | Holm p = 0.1711
+H4  Spearman rho +0.434 (95% CI +0.095 to +0.710), n = 34, p = 0.0104 | Holm p = 0.0415
+
+Secondary comparisons at 30% (Section 9; outside the Holm family): MAE, M against each
+  M vs M0: 15.2 vs 16.9 s | median difference -0.61 s (95% CI -1.41 to +0.38) | M better in 22/34 | p = 0.1049
+  M vs B3: 15.2 vs 18.9 s | median difference -1.73 s (95% CI -5.46 to +1.00) | M better in 20/34 | p = 0.0408
+  M vs B4: 15.2 vs 14.5 s | median difference +1.32 s (95% CI -1.56 to +3.02) | M better in 13/34 | p = 0.3342
+
+Exploratory comparisons (specified after M results were seen; reported as exploratory): MAE
+  B4 vs B1 at frac_0.3: 14.5 vs 16.7 s | median difference -1.75 s (95% CI -4.25 to +0.48) | B4 better in 24/34 | p = 0.0196
+  B4 vs M at frac_0.7: 9.7 vs 14.2 s | median difference -2.71 s (95% CI -5.87 to +0.10) | B4 better in 23/34 | p = 0.0112
+  B4 vs B1 at frac_0.7: 9.7 vs 11.2 s | median difference -1.48 s (95% CI -4.29 to +1.89) | B4 better in 20/34 | p = 0.3342
+  M vs B1 at frac_0.7: 14.2 vs 11.2 s | median difference +2.74 s (95% CI -1.65 to +4.30) | M better in 13/34 | p = 0.2485
+
+====================================================================================================
+SWIFTIES (replication) | test steps 25216 | trials at frac_0.3: 251 | subjects 32
+====================================================================================================
+H1  MAE at 30%: M 28.2 s vs B1 28.5 s | median subject difference +0.61 s (95% CI -4.10 to +3.76) | mean difference -0.25 s (95% CI -3.63 to +3.13) | change -0.9% | M better in 16/32 subjects | rank-biserial -0.05 | Wilcoxon p = 0.8320
+H2  coverage of M over all test steps 0.897 (95% CI 0.862 to 0.925) | subjects with coverage >= 0.80: 88% | one-sided bootstrap p (coverage < 0.88) = 0.1504
+H3  interval width at 30%: M 164.6 s vs B1 135.0 s | median subject difference +18.5 s (95% CI -0.3 to +40.1) | M narrower in 9/32 subjects | Wilcoxon p = 0.0018
+H4  Spearman rho +0.170 (95% CI -0.193 to +0.490), n = 32, p = 0.3531
+
+Secondary comparisons at 30% (Section 9; outside the Holm family): MAE, M against each
+  M vs M0: 28.2 vs 28.8 s | median difference +0.45 s (95% CI -1.44 to +1.41) | M better in 13/32 | p = 0.9485
+  M vs B3: 28.2 vs 35.7 s | median difference -7.83 s (95% CI -10.96 to -1.16) | M better in 26/32 | p = 0.0001
+  M vs B4: 28.2 vs 25.3 s | median difference +1.70 s (95% CI -3.03 to +6.10) | M better in 16/32 | p = 0.3896
+
+Exploratory comparisons (specified after M results were seen; reported as exploratory): MAE
+  B4 vs B1 at frac_0.3: 25.3 vs 28.5 s | median difference +1.05 s (95% CI -6.62 to +4.34) | B4 better in 15/32 | p = 0.5988
+  B4 vs M at frac_0.7: 14.7 vs 23.4 s | median difference -8.50 s (95% CI -12.76 to -0.63) | B4 better in 21/32 | p = 0.0028
+  B4 vs B1 at frac_0.7: 14.7 vs 18.0 s | median difference -4.15 s (95% CI -7.73 to +2.94) | B4 better in 19/32 | p = 0.1966
+  M vs B1 at frac_0.7: 23.4 vs 18.0 s | median difference +5.27 s (95% CI +0.35 to +8.50) | M better in 9/32 | p = 0.0044
+
+====================================================================================================
+CERQUEIRA (replication) | test steps 36156 | trials at frac_0.3: 116 | subjects 12
+====================================================================================================
+H1  MAE at 30%: M 129.7 s vs B1 126.6 s | median subject difference +2.98 s (95% CI -11.16 to +16.06) | mean difference +3.11 s (95% CI -10.62 to +18.54) | change +2.5% | M better in 5/12 subjects | rank-biserial +0.15 | Wilcoxon p = 0.6772
+H2  coverage of M over all test steps 0.870 (95% CI 0.819 to 0.917) | subjects with coverage >= 0.80: 92% | one-sided bootstrap p (coverage < 0.88) = 0.6295
+H3  interval width at 30%: M 876.2 s vs B1 986.2 s | median subject difference -70.7 s (95% CI -252.7 to +26.1) | M narrower in 10/12 subjects | Wilcoxon p = 0.1099
+H4  Spearman rho +0.161 (95% CI -0.606 to +0.674), n = 12, p = 0.6175
+
+Secondary comparisons at 30% (Section 9; outside the Holm family): MAE, M against each
+  M vs M0: 129.7 vs 134.2 s | median difference -1.61 s (95% CI -12.03 to +6.64) | M better in 6/12 | p = 0.3394
+  M vs B3: 129.7 vs 162.5 s | median difference -34.97 s (95% CI -74.45 to +11.71) | M better in 8/12 | p = 0.0640
+  M vs B4: 129.7 vs 120.1 s | median difference +6.80 s (95% CI -4.56 to +22.81) | M better in 4/12 | p = 0.0640
+
+Exploratory comparisons (specified after M results were seen; reported as exploratory): MAE
+  B4 vs B1 at frac_0.3: 120.1 vs 126.6 s | median difference -8.18 s (95% CI -25.59 to +10.14) | B4 better in 8/12 | p = 0.2661
+  B4 vs M at frac_0.7: 73.3 vs 90.0 s | median difference -8.38 s (95% CI -50.93 to +20.49) | B4 better in 7/12 | p = 0.4238
+  B4 vs B1 at frac_0.7: 73.3 vs 95.4 s | median difference -26.91 s (95% CI -56.27 to +17.51) | B4 better in 7/12 | p = 0.1763
+  M vs B1 at frac_0.7: 90.0 vs 95.4 s | median difference -5.55 s (95% CI -25.26 to +17.15) | M better in 7/12 | p = 0.4697
+
+saved: results/stats_tests.csv, results/stats_subject_level.csv
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/stats.txt

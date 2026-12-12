@@ -1,0 +1,123 @@
+Step 21 run at 2026-12-11T18:31:43.474386
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39
+  N24 W: 204 trials, 4896 trial-channels | 1.2 min
+  N24 S2: 204 trials, 4896 trial-channels | 2.4 min
+  N24 C: 204 trials, 4896 trial-channels | 3.5 min
+  rotation: 200 trials, 4800 trial-channels | 5.0 min
+  swifties: 251 trials, 4016 trial-channels | 6.5 min
+  cerqueira: 116 trials, 1856 trial-channels | 7.4 min
+
+====================================================================================================
+N26a: do slopes differ between people? (SD of the true slope ratio b / beta_g)
+====================================================================================================
+  N24 W: 48 group-channels, 34 subjects | trial-level SD 0.000 (0.000 to 0.017) | between-subject SD 0.000 (0.000 to 0.000)
+  N24 S2: 48 group-channels, 34 subjects | trial-level SD 0.286 (0.244 to 0.323) | between-subject SD 0.303 (0.253 to 0.331)
+  N24 C: 41 group-channels, 34 subjects | trial-level SD 0.521 (0.457 to 0.575) | between-subject SD 0.334 (0.249 to 0.399)
+  rotation: 38 group-channels, 34 subjects | trial-level SD 0.834 (0.733 to 0.912) | between-subject SD 0.711 (0.600 to 0.796)
+      -> between-subject: present, at least as large as in S2; trial-level: present, at least as large as in S2
+  swifties: 49 group-channels, 32 subjects | trial-level SD 0.807 (0.688 to 0.878) | between-subject SD 0.477 (0.394 to 0.545)
+      -> between-subject: present, at least as large as in S2; trial-level: present, at least as large as in S2
+  cerqueira: 23 group-channels, 12 subjects | trial-level SD 0.942 (0.702 to 1.011) | between-subject SD 0.574 (0.175 to 0.666)
+      -> between-subject: present, at least as large as in S2; trial-level: present, at least as large as in S2
+
+  Link to M at 70%: Spearman rho of R_eff with delta (M minus M0 prediction); mean excess error |e_M| - |e_M0| by third of R_eff (s)
+  N24 W: 204 trials | rho -0.208 (-0.338 to -0.072) | low (R_eff 0.97) excess -7.47, delta -5.56, middle (R_eff 1.00) excess -7.34, delta -4.26, high (R_eff 1.03) excess -7.07, delta -7.17
+  N24 S2: 204 trials | rho -0.761 (-0.817 to -0.630) | low (R_eff 0.81) excess +39.25, delta +46.43, middle (R_eff 0.97) excess -7.55, delta -5.96, high (R_eff 1.22) excess -1.04, delta -18.78
+  N24 C: 204 trials | rho -0.633 (-0.759 to -0.468) | low (R_eff 0.51) excess +12.78, delta +13.35, middle (R_eff 0.79) excess +6.03, delta +9.19, high (R_eff 1.21) excess +4.84, delta -5.34
+  rotation: 200 trials | rho -0.799 (-0.853 to -0.710) | low (R_eff 0.59) excess +9.85, delta +20.82, middle (R_eff 0.94) excess -2.95, delta -1.58, high (R_eff 1.30) excess +1.59, delta -8.24
+      -> late deficit concentrated in trials whose features changed less than M's common slopes imply
+  swifties: 251 trials | rho -0.718 (-0.774 to -0.635) | low (R_eff 0.57) excess +12.41, delta +15.54, middle (R_eff 0.88) excess +0.06, delta +3.22, high (R_eff 1.33) excess +3.27, delta -11.97
+      -> late deficit concentrated in trials whose features changed less than M's common slopes imply
+  cerqueira: 116 trials | rho -0.685 (-0.816 to -0.476) | low (R_eff 0.22) excess +32.84, delta +46.22, middle (R_eff 0.90) excess -2.71, delta +0.05, high (R_eff 1.83) excess -11.57, delta -30.33
+      -> late deficit concentrated in trials whose features changed less than M's common slopes imply
+
+====================================================================================================
+N26b: is feature change driven by elapsed time? (alpha: elasticity of the change per second with respect to T, within subject; about -1 if tied to fatigue progress, about 0 if time-driven)
+====================================================================================================
+  N24 W, mnf: 1224 fits (100% used), 34 subjects | mean z 0.99 | alpha -1.00 (-1.02 to -0.97)
+  N24 W, mdf: 1224 fits (100% used), 34 subjects | mean z 0.99 | alpha -1.01 (-1.05 to -0.97)
+  N24 W, log_fi: 1224 fits (100% used), 34 subjects | mean z 0.99 | alpha -1.01 (-1.03 to -0.99)
+  N24 W, log_rel_rms: 1224 fits (100% used), 34 subjects | mean z 0.99 | alpha -1.00 (-1.04 to -0.96)
+  N24 S2, mnf: 1224 fits (100% used), 34 subjects | mean z 0.99 | alpha -1.00 (-1.03 to -0.97)
+  N24 S2, mdf: 1224 fits (100% used), 34 subjects | mean z 0.99 | alpha -1.00 (-1.03 to -0.97)
+  N24 S2, log_fi: 1224 fits (100% used), 34 subjects | mean z 0.99 | alpha -1.00 (-1.03 to -0.97)
+  N24 S2, log_rel_rms: 1224 fits (100% used), 34 subjects | mean z 0.99 | alpha -1.02 (-1.05 to -0.99)
+  N24 C, mnf: 1224 fits (100% used), 34 subjects | mean z 0.88 | alpha -0.10 (-0.26 to +0.07)
+  N24 C, mdf: 918 fits (75% used), 34 subjects | mean z 0.88 | alpha -0.20 (-0.37 to -0.02)
+  N24 C, log_fi: 1224 fits (100% used), 34 subjects | mean z 0.87 | alpha +0.09 (-0.05 to +0.24)
+  N24 C, log_rel_rms: 816 fits (67% used), 34 subjects | mean z 0.87 | alpha -0.11 (-0.28 to +0.07)
+  rotation, mnf: 998 fits (83% used), 34 subjects | mean z 1.01 | alpha -0.97 (-1.13 to -0.84) -> mainly tied to fatigue progress
+  rotation, mdf: 998 fits (83% used), 34 subjects | mean z 1.01 | alpha -0.97 (-1.18 to -0.78) -> mainly tied to fatigue progress
+  rotation, log_fi: 899 fits (75% used), 34 subjects | mean z 1.03 | alpha -0.99 (-1.18 to -0.78) -> mainly tied to fatigue progress
+  rotation, log_rel_rms: 899 fits (75% used), 34 subjects | mean z 1.01 | alpha -1.18 (-1.54 to -0.82) -> mainly tied to fatigue progress
+  swifties, mnf: 856 fits (85% used), 32 subjects | mean z 0.98 | alpha -1.08 (-1.25 to -0.93) -> mainly tied to fatigue progress
+  swifties, mdf: 542 fits (54% used), 32 subjects | mean z 0.98 | alpha -1.03 (-1.24 to -0.83) -> mainly tied to fatigue progress
+  swifties, log_fi: 920 fits (92% used), 32 subjects | mean z 0.99 | alpha -1.17 (-1.29 to -1.06) -> mainly tied to fatigue progress
+  swifties, log_rel_rms: 684 fits (68% used), 32 subjects | mean z 0.93 | alpha -0.88 (-1.13 to -0.65) -> mainly tied to fatigue progress
+  cerqueira, mnf: 232 fits (50% used), 12 subjects | mean z 1.07 | alpha -1.54 (-1.83 to -1.28) -> mainly tied to fatigue progress
+  cerqueira, mdf: 195 fits (42% used), 12 subjects | mean z 1.05 | alpha -1.38 (-1.82 to -1.09) -> mainly tied to fatigue progress
+  cerqueira, log_fi: 101 fits (22% used), 11 subjects | mean z 0.99 | alpha -1.85 (-2.43 to -1.25) -> mainly tied to fatigue progress
+  cerqueira, log_rel_rms: 16 fits (3% used), 8 subjects | mean z 0.95 | alpha -1.04 (-3.10 to +5.72) -> inconclusive
+
+====================================================================================================
+N26c: signed error at 70% (prediction minus true remaining time, s): mean, median, share over-predicted
+====================================================================================================
+  N24 W
+    external_30_40   n  34 | M     +3.7    +3.2 0.76 | M0     +9.2    +7.9 0.71
+    external_40_50   n  34 | M     +2.0    +2.2 0.71 | M0     +3.3    +3.2 0.71
+    external_50_60   n  34 | M     +1.4    +0.6 0.56 | M0     +2.2    +0.6 0.56
+    internal_30_40   n  34 | M     +2.6    +4.6 0.68 | M0    +21.3   +17.0 0.79
+    internal_40_50   n  34 | M     +5.4    +4.3 0.68 | M0    +12.0   +11.0 0.68
+    internal_50_60   n  34 | M     +2.1    +0.6 0.59 | M0     +3.3    +1.9 0.62
+    all tasks        n 204 | M     +2.9    +2.5 0.66 | M0     +8.5    +5.4 0.68
+  N24 S2
+    external_30_40   n  34 | M     +6.9    +7.8 0.74 | M0     +9.6    +7.2 0.74
+    external_40_50   n  34 | M     +2.5    +3.0 0.68 | M0     +3.3    +3.4 0.71
+    external_50_60   n  34 | M     +1.6    +1.3 0.62 | M0     +2.2    +0.5 0.56
+    internal_30_40   n  34 | M    +72.1   +17.2 0.68 | M0    +21.1   +15.1 0.76
+    internal_40_50   n  34 | M     +8.1   +11.2 0.74 | M0    +11.7   +10.6 0.68
+    internal_50_60   n  34 | M     +3.5    +5.1 0.65 | M0     +3.3    +1.7 0.59
+    all tasks        n 204 | M    +15.8    +5.5 0.68 | M0     +8.5    +4.9 0.67
+  N24 C
+    external_30_40   n  34 | M     +0.5    -2.9 0.47 | M0     +1.7    +1.6 0.53
+    external_40_50   n  34 | M     +6.8   +11.2 0.71 | M0     +4.1    +5.4 0.59
+    external_50_60   n  34 | M     +5.6    +6.6 0.71 | M0     +2.0    +2.2 0.62
+    internal_30_40   n  34 | M    +11.5   +13.0 0.56 | M0    +10.5   +11.3 0.65
+    internal_40_50   n  34 | M    +18.2   +23.8 0.79 | M0     +5.4    +4.6 0.62
+    internal_50_60   n  34 | M    +18.9   +25.5 0.85 | M0     +3.5    +6.2 0.68
+    all tasks        n 204 | M    +10.3   +12.3 0.68 | M0     +4.5    +4.7 0.61
+  rotation
+    task1_35i        n  33 | M    +14.0   +10.5 0.64 | M0     +0.6    +1.0 0.52
+    task2_45i        n  34 | M    +11.2   +10.6 0.62 | M0     +7.7    +9.5 0.68
+    task3_55i        n  32 | M     +5.8    +7.5 0.56 | M0     +2.4    +5.6 0.59
+    task4_35e        n  34 | M     +4.8    +4.7 0.56 | M0     +3.9    +2.0 0.59
+    task5_45e        n  34 | M     +2.8    +1.5 0.56 | M0     +2.3    +1.3 0.59
+    task6_55e        n  33 | M     +1.0    -0.8 0.48 | M0     +0.4    -1.2 0.42
+    all tasks        n 200 | M     +6.6    +2.9 0.57 | M0     +2.9    +1.8 0.56
+  swifties
+    DyEl25           n  32 | M    +35.0   +27.6 0.78 | M0    +25.8   +19.5 0.88
+    DyEl45           n  32 | M    +10.5    +7.8 0.75 | M0    +10.9   +10.2 0.75
+    DySh25           n  32 | M     +3.7    +4.8 0.56 | M0     +3.2    +0.4 0.50
+    DySh45           n  32 | M     -2.4    -1.6 0.47 | M0     -3.3    -4.5 0.38
+    StEl25           n  30 | M    +17.6    +6.4 0.57 | M0     +6.6    +5.1 0.57
+    StEl45           n  31 | M     -0.6    -3.1 0.42 | M0     -1.1    -6.4 0.42
+    StSh25           n  30 | M     +9.4    +8.5 0.60 | M0    +11.0   +10.2 0.63
+    StSh45           n  32 | M    +10.4    +9.2 0.75 | M0    +12.1   +12.3 0.88
+    all tasks        n 251 | M    +10.4    +6.4 0.61 | M0     +8.2    +6.4 0.63
+  cerqueira
+    trial_1          n   9 | M    +14.2    +7.2 0.56 | M0    +30.7   +10.5 0.78
+    trial_10         n  11 | M    +97.5  +119.5 0.64 | M0    +76.2   +88.6 0.73
+    trial_11         n   9 | M   +122.0  +174.7 0.78 | M0    +92.5  +130.6 0.67
+    trial_12         n  10 | M    +76.1   +53.8 0.80 | M0    +70.1   +66.2 0.70
+    trial_2          n  11 | M     +8.0   +15.8 0.73 | M0    +23.9   +33.0 0.82
+    trial_3          n   9 | M    +51.4   +56.8 0.78 | M0    +67.2  +104.8 0.89
+    trial_4          n  10 | M     +8.1    +0.6 0.50 | M0    +36.1   +27.9 0.80
+    trial_5          n   8 | M    +96.5   +97.1 0.88 | M0    +49.0   +70.6 0.88
+    trial_6          n  10 | M    +44.2   +32.7 0.60 | M0    +47.3   +28.6 0.80
+    trial_7          n   9 | M    +20.9   +29.9 0.78 | M0    +19.5   +23.2 0.89
+    trial_8          n   9 | M    +22.4   +19.4 0.78 | M0    +25.4   +22.0 0.78
+    trial_9          n  11 | M   +121.4  +110.9 0.64 | M0    +78.3   +81.9 0.55
+    all tasks        n 116 | M    +57.1   +33.0 0.70 | M0    +51.8   +38.3 0.77
+
+Total 7.5 min
+saved: results/n26_slopes.csv.gz, n26a_heterogeneity.csv, n26a_link.csv, n26b_time.csv, n26c_signed.csv

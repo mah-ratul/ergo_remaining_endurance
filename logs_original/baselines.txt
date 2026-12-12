@@ -1,0 +1,159 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Baselines run at 2026-12-03T03:22:39.300489
+Settings: {"seed": 20261202, "alpha": 0.1, "fit_share": 0.7, "n_bins": 10, "min_bin": 30, "spread_floor": 0.05, "b3": {"max_iter": 300, "learning_rate": 0.05, "max_leaf_nodes": 31, "min_samples_leaf": 40, "l2_regularization": 1.0, "random_state": 20261202}}
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scikit-learn 1.6.1 | Linux-6.6.159+-x86_64-with-glibc2.39
+
+====================================================================================================
+ROTATION
+====================================================================================================
+  trials 204 | endpoint pool 203 | EMG-evaluable windows 13992 | EMG features 24 | B3 inputs 53
+  fold 5/34 done
+  fold 10/34 done
+  fold 15/34 done
+  fold 20/34 done
+  fold 25/34 done
+  fold 30/34 done
+  fold 34/34 done
+
+  Test subjects 34 | test steps 13992 | trials 200
+
+  Subject-level MAE of remaining time (s), mean over subjects:
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0              16.9      16.9      16.5      14.8      10.3
+B1              16.9      16.7      15.2      11.2      13.4
+B2              17.2      17.0      15.5      11.8      12.0
+B2u             17.2      17.0      15.5      11.8      12.0
+B3              19.3      18.9      18.5      14.2       7.9
+
+  Coverage of 90% intervals (pooled over test trials):
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0             0.910     0.915     0.925     0.905     0.850
+B1             0.910     0.915     0.950     0.945     0.875
+B2             0.915     0.935     0.935     0.930     0.840
+B2u            0.910     0.930     0.930     0.930     0.845
+B3             0.900     0.930     0.915     0.910     0.900
+
+  Mean interval width (s):
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0              76.4      82.5      95.5     102.9     105.4
+B1              76.4      83.8     109.2     123.0     125.0
+B2              77.7      86.8     104.0     108.1     105.6
+B2u             78.3      87.6     106.7     109.2     105.8
+B3              93.5     106.1      97.5      84.6      73.5
+
+  Fixed-time checkpoints, subject-level MAE (s):
+checkpoint  time_10s  time_20s  time_30s  time_60s
+method                                            
+B0              16.9      16.9      16.8      21.7
+B1              16.9      16.9      16.8      19.3
+B2              17.2      17.2      17.0      19.4
+B2u             17.2      17.2      17.0      19.4
+B3              18.4      18.8      18.7      22.8
+
+  Best sensor-free baseline at 30% (for H1): B1 (subject-level MAE 16.7 s)
+  Overall pooled coverage across all test steps: B0 0.885, B1 0.886, B2 0.888, B3 0.887, B2u 0.888
+
+====================================================================================================
+SWIFTIES
+====================================================================================================
+  trials 256 | endpoint pool 256 | EMG-evaluable windows 25216 | EMG features 16 | B3 inputs 39
+  fold 5/32 done
+  fold 10/32 done
+  fold 15/32 done
+  fold 20/32 done
+  fold 25/32 done
+  fold 30/32 done
+  fold 32/32 done
+
+  Test subjects 32 | test steps 25216 | trials 251
+
+  Subject-level MAE of remaining time (s), mean over subjects:
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0              28.8      28.8      28.0      24.7      16.7
+B1              28.7      28.5      25.0      18.0      23.2
+B2              29.4      28.9      25.4      19.5      22.0
+B2u             29.4      28.9      25.4      19.5      22.0
+B3              33.4      35.7      33.3      24.8      14.7
+
+  Coverage of 90% intervals (pooled over test trials):
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0             0.908     0.936     0.900     0.884     0.845
+B1             0.908     0.936     0.928     0.928     0.857
+B2             0.908     0.936     0.936     0.912     0.785
+B2u            0.916     0.940     0.936     0.908     0.801
+B3             0.896     0.900     0.880     0.884     0.876
+
+  Mean interval width (s):
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0             122.5     135.4     153.9     160.3     155.6
+B1             122.5     135.1     167.9     196.8     206.6
+B2             132.3     152.4     171.2     181.1     179.4
+B2u            132.5     152.3     171.7     182.2     179.9
+B3             154.2     166.2     159.8     146.9     138.6
+
+  Fixed-time checkpoints, subject-level MAE (s):
+checkpoint  time_10s  time_20s  time_30s  time_60s
+method                                            
+B0              28.8      28.7      28.6      32.8
+B1              28.8      28.7      28.6      31.8
+B2              29.4      29.3      29.2      33.0
+B2u             29.4      29.3      29.2      33.0
+B3              33.3      33.5      34.4      37.5
+
+  Best sensor-free baseline at 30% (for H1): B1 (subject-level MAE 28.5 s)
+  Overall pooled coverage across all test steps: B0 0.881, B1 0.890, B2 0.894, B3 0.872, B2u 0.892
+
+====================================================================================================
+CERQUEIRA
+====================================================================================================
+  trials 156 | endpoint pool 156 | EMG-evaluable windows 36156 | EMG features 16 | B3 inputs 46
+  fold 5/12 done
+  fold 10/12 done
+  fold 12/12 done
+
+  Test subjects 12 | test steps 36156 | trials 116
+
+  Subject-level MAE of remaining time (s), mean over subjects:
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0             148.3     146.1     132.7     105.0      68.2
+B1             147.9     126.6     102.8      95.4     144.9
+B2             146.0     134.2     107.1      84.7      99.9
+B2u            146.0     134.2     107.1      84.7      99.9
+B3             173.1     162.5     126.7      81.6      43.6
+
+  Coverage of 90% intervals (pooled over test trials):
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0             0.940     0.922     0.914     0.914     0.828
+B1             0.940     0.940     0.931     0.922     0.707
+B2             0.948     0.940     0.940     0.897     0.707
+B2u            0.940     0.940     0.948     0.905     0.707
+B3             0.905     0.966     0.966     0.948     0.914
+
+  Mean interval width (s):
+checkpoint  frac_0.1  frac_0.3  frac_0.5  frac_0.7  frac_0.9
+method                                                      
+B0             657.4     747.5    1379.6    1367.5    1790.4
+B1             665.2     973.3    1022.0    1227.3    1534.5
+B2             674.7     746.0     816.2     841.5     823.4
+B2u            669.0     746.7     814.8     832.9     815.9
+B3             735.0     763.3     810.1     799.4     813.2
+
+  Fixed-time checkpoints, subject-level MAE (s):
+Empty DataFrame
+Columns: []
+Index: []
+
+  Best sensor-free baseline at 30% (for H1): B1 (subject-level MAE 126.6 s)
+  Overall pooled coverage across all test steps: B0 0.887, B1 0.870, B2 0.877, B3 0.877, B2u 0.877
+
+saved: results/baselines_checkpoints.csv, results/baselines_summary.csv, results/baselines_predictions_{dataset}.csv.gz
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/baselines.txt

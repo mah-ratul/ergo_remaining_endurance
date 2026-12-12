@@ -1,0 +1,39 @@
+Cerqueira feature extraction run at 2026-12-03T02:50:50.716657
+Settings: {"seed": 20261202, "fs": 1259.26, "band": [20.0, 450.0], "band_order": 4, "notch_base": 50.0, "notch_q": 30.0, "win_s": 2.0, "step_s": 1.0, "baseline_s": 5.0, "welch_nperseg": 645, "welch_noverlap": 322, "rule_A_gap_s": 2.0, "onset_trigger_s": 2.0, "muscles": ["delt_ant", "delt_med", "delt_post", "biceps"]}
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39
+  Cerqueira_sEMG_data.zip md5 ea7338b95543ada98b1ddc65d4b6aabc OK
+  Cerqueira_self_perceived_fatigue_index.zip md5 3352c990b2baf2246cfa7b331e52607a OK
+  subject 1 done
+  subject 2 done
+  subject 3 done
+  subject 4 done
+  subject 5 done
+  subject 6 done
+  subject 7 done
+  subject 8 done
+  subject 9 done
+  subject 10 done
+  subject 11 done
+  subject 12 done
+  subject 13 done
+
+  SAMPLE CHECK (plan: 156 trials, 23 Rule A, 133 EMG-evaluable)
+   trials: 156 | Rule A: 40 | side mismatch: 0 | EMG-evaluable: 116
+   padding rows stripped: in 33 trials, max 3
+   label decreases: 0 | trials never reaching level 2: 1
+
+  RULE E CHECK (plan: if median onset > 2 s, sensitivity S8 is triggered)
+   onset_s: {'count': 116.0, 'mean': 0.63, 'std': 0.94, 'min': 0.0, '5%': 0.0, '50%': 0.2, '95%': 2.2, 'max': 5.63}
+   median onset 0.20 s -> S8 not triggered
+   offset minus endpoint (s): {'count': 116.0, 'mean': -1.73, 'std': 0.92, 'min': -5.02, '5%': -3.65, '50%': -1.37, '95%': -0.87, 'max': -0.31}
+   trial duration (s): {'count': 116.0, 'mean': 314.3, 'std': 270.2, 'min': 64.1, '25%': 140.2, '50%': 231.5, '75%': 333.3, 'max': 1489.4}
+   windows: 47781 | in EMG-evaluable trials: 36156
+
+  SANITY CHECK: median within-trial Spearman correlation with elapsed time (expected: rel_rms > 0, mnf < 0, mdf < 0, log_fi > 0); agonist = the protocol's prime mover
+    delt_ant  rel_rms: +0.12 (62% positive) | mnf: -0.42 (8% positive) | mdf: -0.33 (9% positive) | log_fi: +0.25 (73% positive)
+    delt_med  rel_rms: +0.09 (63% positive) | mnf: -0.43 (7% positive) | mdf: -0.37 (9% positive) | log_fi: +0.31 (76% positive)
+    delt_post rel_rms: +0.07 (57% positive) | mnf: -0.30 (17% positive) | mdf: -0.24 (16% positive) | log_fi: +0.15 (63% positive)
+    biceps    rel_rms: +0.16 (72% positive) | mnf: -0.31 (21% positive) | mdf: -0.23 (26% positive) | log_fi: +0.07 (60% positive)
+    agonist   rel_rms: +0.04 (58% positive) | mnf: -0.32 (12% positive) | mdf: -0.31 (12% positive) | log_fi: +0.15 (66% positive)
+
+  saved: features/cerqueira_trials.csv (156 rows), features/cerqueira_windows.csv.gz (47781 rows, 33 columns)

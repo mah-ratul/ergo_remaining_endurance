@@ -1,0 +1,322 @@
+Mounted at /content/drive
+Step 16 run at 2026-12-09T07:34:08.057127
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39 | 2 CPU cores used
+
+====================================================================================================
+N21a  Self-report: foresight or a report of the end?
+====================================================================================================
+
+--- ROTATION (34 subjects, 200 trials)
+  (i) warnings: B4 point rule 15 s timely 0.88, premature 0.03, missed 0.10; B1 timely 0.56
+      rating >= 17: timely 0.86, premature 0.06, missed 0.07, median lead 16.0 s | vs B4: -0.01 (better in 5, worse in 8), p = 0.8345 | vs B1: +0.30, p = 0.0000
+      rating >= 18: timely 0.72, premature 0.04, missed 0.23, median lead 10.0 s | vs B4: -0.15 (better in 2, worse in 21), p = 0.0001 | vs B1: +0.16, p = 0.0139
+      rating >= 19: timely 0.56, premature 0.03, missed 0.41, median lead 10.0 s | vs B4: -0.31 (better in 1, worse in 28), p = 0.0000 | vs B1: +0.00, p = 0.9615
+  (iii) checkpoints before the first rating >= 18:
+    frac_0.3 (200 trials, 34 subjects): B4 vs B1: mean difference -2.17 s (95% CI -4.97 to +0.41) | B4 better in 24/34 | p = 0.0196
+    frac_0.3 (200 trials, 34 subjects): B4 vs M: mean difference -0.69 s (95% CI -3.59 to +2.04) | B4 better in 21/34 | p = 0.3342
+    frac_0.5 (193 trials, 34 subjects): B4 vs B1: mean difference -2.93 s (95% CI -6.20 to +0.13) | B4 better in 20/34 | p = 0.0445
+    frac_0.5 (193 trials, 34 subjects): B4 vs M: mean difference -1.42 s (95% CI -4.32 to +1.45) | B4 better in 19/34 | p = 0.2415
+    frac_0.7 (160 trials, 34 subjects): B4 vs B1: mean difference -2.75 s (95% CI -5.46 to -0.02) | B4 better in 23/34 | p = 0.0187
+    frac_0.7 (160 trials, 34 subjects): B4 vs M: mean difference -3.45 s (95% CI -6.73 to -0.57) | B4 better in 22/34 | p = 0.0286
+  (ii) B4c: 373 rating events of 18 or more removed (1480 events in all)
+      code check (fold 0, no removal): 426 of 426 steps matched, largest difference 2.84e-14 s -> PASSED
+      34 folds computed, 0 resumed | coverage of B4c over all steps 0.892
+      frac_0.3: MAE (s) B4c 14.1, B4 14.5, B1 16.7, M 15.2
+      frac_0.5: MAE (s) B4c 12.5, B4 12.8, B1 15.2, M 14.1
+      frac_0.7: MAE (s) B4c 10.1, B4 9.7, B1 11.2, M 14.2
+      frac_0.9: MAE (s) B4c 7.2, B4 5.0, B1 13.4, M 15.5
+      frac_0.3: B4c vs B1: mean difference -2.65 s (95% CI -5.59 to +0.06) | B4c better in 23/34 | p = 0.0125
+      frac_0.3: B4c vs M: mean difference -1.16 s (95% CI -4.18 to +1.66) | B4c better in 21/34 | p = 0.1965
+      frac_0.3: B4c vs B4: mean difference -0.48 s (95% CI -0.87 to -0.18) | B4c better in 26/34 | p = 0.0001
+      frac_0.7: B4c vs B1: mean difference -1.13 s (95% CI -3.90 to +1.73) | B4c better in 18/34 | p = 0.3342
+      frac_0.7: B4c vs M: mean difference -4.14 s (95% CI -8.85 to -0.20) | B4c better in 24/34 | p = 0.0153
+      frac_0.7: B4c vs B4: mean difference +0.40 s (95% CI -0.55 to +1.66) | B4c better in 18/34 | p = 0.9328
+      warnings, point rule 15 s: B4c timely 0.76, premature 0.01, missed 0.23 | vs B1 +0.20, p = 0.0021 | vs B4 -0.12, p = 0.0007
+
+--- SWIFTIES (32 subjects, 251 trials)
+  (i) warnings: B4 point rule 15 s timely 0.73, premature 0.04, missed 0.23; B1 timely 0.29
+      rating >= 17: timely 0.83, premature 0.16, missed 0.01, median lead 30.0 s | vs B4: +0.10 (better in 18, worse in 11), p = 0.0968 | vs B1: +0.54, p = 0.0000
+      rating >= 18: timely 0.89, premature 0.08, missed 0.04, median lead 20.0 s | vs B4: +0.16 (better in 21, worse in 6), p = 0.0037 | vs B1: +0.60, p = 0.0000
+      rating >= 19: timely 0.82, premature 0.03, missed 0.15, median lead 15.0 s | vs B4: +0.09 (better in 15, worse in 7), p = 0.0824 | vs B1: +0.53, p = 0.0000
+  (iii) checkpoints before the first rating >= 18:
+    frac_0.3 (251 trials, 32 subjects): B4 vs B1: mean difference -3.19 s (95% CI -9.37 to +2.16) | B4 better in 15/32 | p = 0.5988
+    frac_0.3 (251 trials, 32 subjects): B4 vs M: mean difference -2.94 s (95% CI -8.20 to +1.98) | B4 better in 16/32 | p = 0.3896
+    frac_0.5 (239 trials, 32 subjects): B4 vs B1: mean difference -4.77 s (95% CI -9.60 to +0.15) | B4 better in 22/32 | p = 0.0253
+    frac_0.5 (239 trials, 32 subjects): B4 vs M: mean difference -5.83 s (95% CI -11.24 to -0.44) | B4 better in 20/32 | p = 0.0165
+    frac_0.7 (159 trials, 31 subjects): B4 vs B1: mean difference -6.18 s (95% CI -11.34 to -0.98) | B4 better in 22/31 | p = 0.0177
+    frac_0.7 (159 trials, 31 subjects): B4 vs M: mean difference -13.00 s (95% CI -19.52 to -6.87) | B4 better in 25/31 | p = 0.0000
+  (ii) B4c: 709 rating events of 18 or more removed (2396 events in all)
+      code check (fold 0, no removal): 590 of 590 steps matched, largest difference 5.68e-14 s -> PASSED
+      32 folds computed, 0 resumed | coverage of B4c over all steps 0.896
+      frac_0.3: MAE (s) B4c 23.4, B4 25.3, B1 28.5, M 28.2
+      frac_0.5: MAE (s) B4c 19.5, B4 21.1, B1 25.0, M 25.7
+      frac_0.7: MAE (s) B4c 17.4, B4 14.7, B1 18.0, M 23.4
+      frac_0.9: MAE (s) B4c 13.9, B4 7.0, B1 23.2, M 26.4
+      frac_0.3: B4c vs B1: mean difference -5.09 s (95% CI -11.31 to +0.34) | B4c better in 16/32 | p = 0.1545
+      frac_0.3: B4c vs M: mean difference -4.84 s (95% CI -10.15 to +0.00) | B4c better in 19/32 | p = 0.0678
+      frac_0.3: B4c vs B4: mean difference -1.90 s (95% CI -2.99 to -1.04) | B4c better in 28/32 | p = 0.0000
+      frac_0.7: B4c vs B1: mean difference -0.62 s (95% CI -6.30 to +5.75) | B4c better in 17/32 | p = 0.3794
+      frac_0.7: B4c vs M: mean difference -6.01 s (95% CI -12.80 to +1.66) | B4c better in 24/32 | p = 0.0175
+      frac_0.7: B4c vs B4: mean difference +2.62 s (95% CI -0.85 to +7.79) | B4c better in 17/32 | p = 0.4653
+      warnings, point rule 15 s: B4c timely 0.59, premature 0.02, missed 0.39 | vs B1 +0.31, p = 0.0001 | vs B4 -0.14, p = 0.0001
+
+--- CERQUEIRA (12 subjects, 116 trials)
+  (i) warnings: B4 point rule 15 s timely 0.05, premature 0.03, missed 0.92; B1 timely 0.08
+      rating >= 1: timely 0.08, premature 0.92, missed 0.00, median lead 141.8 s | vs B4: +0.03 (better in 5, worse in 2), p = 0.5000 | vs B1: -0.01, p = 0.8438
+      rating >= 2: timely 0.37, premature 0.63, missed 0.00, median lead 79.8 s | vs B4: +0.32 (better in 10, worse in 1), p = 0.0029 | vs B1: +0.28, p = 0.0039
+  (iii) checkpoints before the first rating >= 2:
+    frac_0.3 (114 trials, 12 subjects): B4 vs B1: mean difference -8.45 s (95% CI -27.32 to +14.01) | B4 better in 8/12 | p = 0.1514
+    frac_0.3 (114 trials, 12 subjects): B4 vs M: mean difference -10.71 s (95% CI -24.73 to +2.33) | B4 better in 8/12 | p = 0.0522
+    frac_0.5 (93 trials, 12 subjects): B4 vs B1: mean difference -6.40 s (95% CI -32.51 to +17.26) | B4 better in 6/12 | p = 0.7910
+    frac_0.5 (93 trials, 12 subjects): B4 vs M: mean difference -10.53 s (95% CI -28.92 to +6.65) | B4 better in 7/12 | p = 0.2661
+    frac_0.7 (41 trials, 11 subjects): B4 vs B1: mean difference +41.61 s (95% CI +4.41 to +80.15) | B4 better in 2/11 | p = 0.0420
+    frac_0.7 (41 trials, 11 subjects): B4 vs M: mean difference +43.96 s (95% CI +7.00 to +84.96) | B4 better in 2/11 | p = 0.0420
+  (ii) B4c: 116 rating events of 2 or more removed (348 events in all)
+      code check (fold 0, no removal): 2350 of 2350 steps matched, largest difference 4.55e-13 s -> PASSED
+      12 folds computed, 0 resumed | coverage of B4c over all steps 0.889
+      frac_0.3: MAE (s) B4c 122.9, B4 120.1, B1 126.6, M 129.7
+      frac_0.5: MAE (s) B4c 93.0, B4 98.5, B1 102.8, M 108.4
+      frac_0.7: MAE (s) B4c 77.7, B4 73.3, B1 95.4, M 90.0
+      frac_0.9: MAE (s) B4c 85.9, B4 62.2, B1 144.9, M 102.0
+      frac_0.3: B4c vs B1: mean difference -3.71 s (95% CI -22.89 to +19.35) | B4c better in 7/12 | p = 0.5186
+      frac_0.3: B4c vs M: mean difference -6.81 s (95% CI -22.75 to +7.67) | B4c better in 8/12 | p = 0.2661
+      frac_0.3: B4c vs B4: mean difference +2.78 s (95% CI -2.88 to +8.29) | B4c better in 5/12 | p = 0.1763
+      frac_0.7: B4c vs B1: mean difference -17.70 s (95% CI -43.26 to +6.84) | B4c better in 8/12 | p = 0.1514
+      frac_0.7: B4c vs M: mean difference -12.29 s (95% CI -40.39 to +12.45) | B4c better in 6/12 | p = 0.5186
+      frac_0.7: B4c vs B4: mean difference +4.44 s (95% CI -6.87 to +18.68) | B4c better in 6/12 | p = 0.6772
+      warnings, point rule 15 s: B4c timely 0.00, premature 0.03, missed 0.97 | vs B1 -0.09, p = 0.0078 | vs B4 -0.05, p = 0.2500
+
+====================================================================================================
+N21b  Wider tuning grid on Rotation (point predictions at 30% and 70%; hindsight choice)
+====================================================================================================
+  code check (M, fold 0, primary setting and stream): 12 checkpoint steps, largest difference 0.00e+00 s -> PASSED
+  code check (M0, fold 0, primary setting and stream): 12 checkpoint steps, largest difference 3.55e-15 s -> PASSED
+    10 of 80 settings done | 1.2 min
+    20 of 80 settings done | 2.5 min
+    30 of 80 settings done | 3.9 min
+    40 of 80 settings done | 5.0 min
+    50 of 80 settings done | 6.3 min
+    60 of 80 settings done | 7.6 min
+    70 of 80 settings done | 8.7 min
+    80 of 80 settings done | 9.5 min
+  80 settings computed, 0 resumed | 9.5 min
+  ten best M settings by MAE at 30% (s):
+                 setting  mae_30  mae_70
+     M|R=0.0135|all|k=32   15.19   20.52
+M|R=0.0135|spec_amp|k=32   15.37   19.01
+      M|R=0.009|all|k=32   15.45   15.22
+     M|R=0.0045|spec|k=8   15.57   23.21
+      M|R=0.009|spec|k=8   15.63   36.60
+    M|R=0.0135|spec|k=32   15.68   16.19
+ M|R=0.009|spec_amp|k=32   15.76   13.10
+     M|R=0.009|spec|k=32   15.76   12.37
+     M|R=0.0045|all|k=32   15.82   13.20
+     M|R=0.0015|spec|k=8   15.90   18.35
+  M0 by R:
+    setting  mae_30  mae_70
+ M0|R=0.009   16.98   10.79
+M0|R=0.0135   16.98    9.92
+M0|R=0.0015   17.00   11.59
+M0|R=0.0005   17.01   11.67
+M0|R=0.0045   17.09   11.33
+  hindsight-best M: M|R=0.0135|all|k=32; hindsight-best M0: M0|R=0.009; primary B1 at 30% 16.71 s
+  best settings at the boundary of the wider grid: M|R=0.0135|all|k=32
+  30%: M (best) vs M0best: mean difference -1.79 s (95% CI -3.75 to -0.26) | M (best) better in 24/34 | p = 0.0096
+  30%: M (best) vs B1: mean difference -1.53 s (95% CI -3.51 to +0.16) | M (best) better in 21/34 | p = 0.0328
+  70%: M (best) vs M0best: mean difference +9.73 s (95% CI +0.91 to +25.91) | M (best) better in 13/34 | p = 0.0445
+  70%: M (best) vs B1: mean difference +9.33 s (95% CI +0.64 to +24.84) | M (best) better in 12/34 | p = 0.0484
+
+====================================================================================================
+N21c  Interval score, fixed-time checkpoints and per-task results (descriptive)
+====================================================================================================
+  interval (Winkler) score, subject-level mean (s; lower is better):
+  dataset     where     B0     B1     B2     B3     M0      M     B4     E5
+ rotation  frac_0.3  113.8   98.4  105.1  151.2  103.6  112.5   98.8  101.4
+ rotation  frac_0.7  124.8  132.0  117.1  105.5  111.2  130.4   68.9   71.0
+ rotation all steps  137.1  138.8  132.4  137.1  130.9  146.5   92.4   94.8
+ swifties  frac_0.3  150.3  155.0  164.1  216.9  158.3  173.9  133.3  131.4
+ swifties  frac_0.7  195.5  211.5  197.0  178.5  196.4  239.5   89.4   99.0
+ swifties all steps  222.5  232.0  212.3  220.0  231.0  325.5  144.8  158.5
+cerqueira  frac_0.3  950.5 1041.8  888.4 1061.1  899.3  970.2  864.9  907.1
+cerqueira  frac_0.7 1536.7 1263.8  891.8  910.0  897.9 1104.2  681.8  671.7
+cerqueira all steps 1442.5 1533.2 1096.2 1446.2 1094.0 1229.2 1010.7 1029.2
+
+  MAE (s) at fixed times:
+  dataset  time_s  n_trials    B0    B1    B2    B3    M0     M    B4    E5
+ rotation    10.0       200  16.9  16.9  17.2  18.4  17.1  17.0  15.4  15.3
+ rotation    20.0       199  16.9  16.9  17.2  18.8  17.1  15.9  14.0  13.5
+ rotation    30.0       195  16.8  16.8  17.0  18.7  16.8  14.9  13.0  12.4
+ rotation    60.0        94  21.7  19.3  19.4  22.8  19.2  20.6  15.9  15.3
+ swifties    10.0       251  28.8  28.8  29.4  33.3  29.3  29.1  28.6  28.4
+ swifties    20.0       250  28.7  28.7  29.3  33.5  29.2  28.8  26.9  26.8
+ swifties    30.0       248  28.6  28.6  29.2  34.4  29.1  28.8  24.7  24.8
+ swifties    60.0       184  32.8  31.8  33.0  37.5  32.5  33.6  22.0  21.7
+cerqueira    10.0       116 148.3 148.3 146.2 168.6 146.2 146.6 147.0 146.0
+cerqueira    20.0       116 148.3 148.3 146.2 165.9 146.2 146.4 146.5 145.4
+cerqueira    30.0       116 148.3 148.3 146.2 164.3 146.2 146.6 145.1 144.1
+cerqueira    60.0       116 148.3 148.3 146.5 164.8 146.4 146.6 142.0 141.0
+
+  per task, trial-level MAE (s) at 30% and 70%, and coverage over all steps:
+  dataset          checkpoint      task  n_trials     B0     B1     B2     B3     M0      M     B4     E5
+ rotation            frac_0.3 task1_35i        33  28.03  27.88  28.03  32.67  27.94  24.06  23.47  22.50
+ rotation            frac_0.3 task2_45i        34  25.32  24.87  24.99  27.12  25.12  22.98  19.58  18.66
+ rotation            frac_0.3 task3_55i        32  20.67  20.14  20.80  19.77  19.94  18.75  18.58  18.06
+ rotation            frac_0.3 task4_35e        34  10.62  10.62  10.62  12.78  10.62   8.96   9.35   8.41
+ rotation            frac_0.3 task5_45e        34   8.06   8.06   8.52  11.21   8.21   7.99   7.67   6.62
+ rotation            frac_0.3 task6_55e        33   8.76   8.61   9.26   9.82   9.36   8.09   9.36   8.39
+ rotation            frac_0.7 task1_35i        33  25.18  19.50  18.02  22.93  16.89  28.72  17.38  18.11
+ rotation            frac_0.7 task2_45i        34  20.97  13.41  18.02  17.20  17.98  20.34  11.17   9.78
+ rotation            frac_0.7 task3_55i        32  15.98  11.73  14.30  13.61  12.93  15.30  10.69  10.54
+ rotation            frac_0.7 task4_35e        34  10.15   8.29   8.52  12.45   8.07   8.68   8.53   8.25
+ rotation            frac_0.7 task5_45e        34   8.00   7.15   5.81  10.51   6.07   6.43   5.22   5.03
+ rotation            frac_0.7 task6_55e        33   8.61   7.27   6.12   8.59   6.17   5.91   4.75   4.93
+ rotation coverage, all steps task1_35i        33   0.86   0.86   0.89   0.88   0.90   0.89   0.88   0.86
+ rotation coverage, all steps task2_45i        34   0.83   0.85   0.82   0.82   0.81   0.82   0.85   0.89
+ rotation coverage, all steps task3_55i        32   0.81   0.83   0.84   0.88   0.84   0.88   0.82   0.84
+ rotation coverage, all steps task4_35e        34   0.97   0.95   0.95   0.95   0.95   0.95   0.91   0.93
+ rotation coverage, all steps task5_45e        34   0.97   0.96   0.95   0.93   0.94   0.95   0.97   0.97
+ rotation coverage, all steps task6_55e        33   0.96   0.94   0.95   0.91   0.94   0.93   0.94   0.95
+ swifties            frac_0.3    DyEl25        32  38.67  38.38  36.92  44.81  36.49  36.89  35.39  34.94
+ swifties            frac_0.3    DyEl45        32  20.92  21.02  18.76  24.61  18.84  18.71  17.74  17.85
+ swifties            frac_0.3    DySh25        32  34.34  33.95  36.16  44.08  34.91  35.64  28.10  28.52
+ swifties            frac_0.3    DySh45        32  17.72  17.61  17.91  20.48  17.86  17.56  17.61  17.44
+ swifties            frac_0.3    StEl25        30  51.13  50.25  55.73  75.77  54.84  49.16  36.78  36.26
+ swifties            frac_0.3    StEl45        31  27.55  26.89  27.10  31.06  27.97  28.60  33.15  32.52
+ swifties            frac_0.3    StSh25        30  31.68  31.68  25.85  32.98  26.13  26.44  22.94  25.31
+ swifties            frac_0.3    StSh45        32   9.52   9.52  13.82  13.56  13.97  13.73  11.58  11.25
+ swifties            frac_0.7    DyEl25        32  33.06  22.36  31.20  33.07  30.28  41.52  21.78  22.82
+ swifties            frac_0.7    DyEl45        32  19.17  13.86  15.63  18.23  15.01  15.19  10.25  10.75
+ swifties            frac_0.7    DySh25        32  28.95  19.67  21.53  28.68  18.42  24.40  17.30  17.93
+ swifties            frac_0.7    DySh45        32  15.72  12.20   8.50  13.98   9.19   9.92   9.16   8.99
+ swifties            frac_0.7    StEl25        30  37.08  24.37  31.03  46.30  25.42  40.57  23.48  24.90
+ swifties            frac_0.7    StEl45        31  27.00  24.81  14.95  20.73  14.80  16.54  15.90  15.56
+ swifties            frac_0.7    StSh25        30  29.15  20.92  20.18  28.46  18.08  26.70  13.77  16.10
+ swifties            frac_0.7    StSh45        32   8.77   6.55  13.67  10.66  13.42  12.63   6.61   6.92
+ swifties coverage, all steps    DyEl25        32   0.88   0.88   0.86   0.90   0.87   0.88   0.91   0.91
+ swifties coverage, all steps    DyEl45        32   0.92   0.91   0.91   0.90   0.89   0.92   0.89   0.90
+ swifties coverage, all steps    DySh25        32   0.85   0.89   0.90   0.88   0.89   0.88   0.91   0.87
+ swifties coverage, all steps    DySh45        32   0.93   0.92   0.94   0.92   0.91   0.94   0.88   0.90
+ swifties coverage, all steps    StEl25        30   0.81   0.84   0.87   0.79   0.89   0.89   0.91   0.89
+ swifties coverage, all steps    StEl45        31   0.91   0.89   0.94   0.88   0.92   0.92   0.76   0.80
+ swifties coverage, all steps    StSh25        30   0.92   0.92   0.92   0.88   0.92   0.89   0.95   0.92
+ swifties coverage, all steps    StSh45        32   0.96   0.94   0.85   0.90   0.81   0.87   0.91   0.92
+cerqueira            frac_0.3   trial_1         9  57.82  57.82  54.97  68.21  56.43  64.32  51.61  57.83
+cerqueira            frac_0.3  trial_10        11 219.97 214.22 211.66 248.75 208.97 209.71 180.68 176.75
+cerqueira            frac_0.3  trial_11         9 305.04 249.61 273.21 239.10 273.04 258.53 190.31 177.10
+cerqueira            frac_0.3  trial_12        10 150.38 148.05 138.83 216.15 142.30 129.12 135.73 129.58
+cerqueira            frac_0.3   trial_2        11  44.73  44.73  48.67  81.37  48.36  47.09  46.90  47.15
+cerqueira            frac_0.3   trial_3         9 134.26 117.78 133.52 129.00 132.62 126.07 101.42 102.53
+cerqueira            frac_0.3   trial_4        10 127.99 117.99 113.30 143.08 113.68 115.13 110.67 108.01
+cerqueira            frac_0.3   trial_5         8  71.93  71.93  76.63  96.51  76.53  81.29  68.36  75.09
+cerqueira            frac_0.3   trial_6        10  79.49  79.49  71.68  98.19  72.14 100.91  83.50 100.26
+cerqueira            frac_0.3   trial_7         9  19.84  19.84  19.91  43.36  20.45  20.49  27.95  28.49
+cerqueira            frac_0.3   trial_8         9  43.83  43.55  40.64  39.79  41.38  39.39  40.05  39.36
+cerqueira            frac_0.3   trial_9        11 408.00 303.16 358.72 387.24 357.80 318.46 343.95 296.83
+cerqueira            frac_0.7   trial_1         9  57.82  47.35  33.90  41.09  34.83  39.50  22.50  23.29
+cerqueira            frac_0.7  trial_10        11 153.43 116.25 136.52 118.56 134.32 162.95 106.57 121.34
+cerqueira            frac_0.7  trial_11         9 218.35 223.83 176.71 107.44 179.36 196.01 111.93 125.98
+cerqueira            frac_0.7  trial_12        10 118.69 102.00  97.88  89.43  98.69  81.57  79.51  89.26
+cerqueira            frac_0.7   trial_2        11  28.57  17.33  39.56  49.32  40.20  29.66  26.73  25.79
+cerqueira            frac_0.7   trial_3         9  96.71  97.39 102.64  76.05 102.95  79.82  61.51  51.58
+cerqueira            frac_0.7   trial_4        10  96.10  80.51  72.12  70.91  71.95  56.32  66.83  60.47
+cerqueira            frac_0.7   trial_5         8  63.01  60.83  64.16  46.35  64.30  98.93  71.69  72.86
+cerqueira            frac_0.7   trial_6        10  79.08  61.23  50.56  84.25  49.16  78.84  75.36  69.83
+cerqueira            frac_0.7   trial_7         9  18.50  13.07  21.19  33.04  21.24  27.99  35.57  34.34
+cerqueira            frac_0.7   trial_8         9  39.94  32.45  30.85  27.72  30.80  29.68  28.95  27.97
+cerqueira            frac_0.7   trial_9        11 262.75 298.01 201.15 187.81 199.89 222.32 144.95 161.30
+cerqueira coverage, all steps   trial_1         9   0.96   0.93   0.93   0.97   0.93   0.93   0.98   0.99
+cerqueira coverage, all steps  trial_10        11   0.97   0.90   0.92   0.95   0.92   0.89   0.92   0.91
+cerqueira coverage, all steps  trial_11         9   0.64   0.70   0.69   0.69   0.68   0.72   0.88   0.83
+cerqueira coverage, all steps  trial_12        10   0.97   0.93   0.93   0.73   0.92   0.90   0.91   0.90
+cerqueira coverage, all steps   trial_2        11   1.00   0.92   0.95   0.97   0.95   0.96   0.97   0.98
+cerqueira coverage, all steps   trial_3         9   0.80   0.81   0.74   0.64   0.72   0.83   0.89   0.88
+cerqueira coverage, all steps   trial_4        10   0.93   0.87   0.88   0.99   0.88   0.92   0.86   0.89
+cerqueira coverage, all steps   trial_5         8   0.99   0.95   0.93   0.99   0.93   0.89   0.86   0.82
+cerqueira coverage, all steps   trial_6        10   0.98   0.94   0.94   0.98   0.94   0.89   0.89   0.91
+cerqueira coverage, all steps   trial_7         9   1.00   0.96   0.95   0.98   0.95   0.94   0.86   0.87
+cerqueira coverage, all steps   trial_8         9   0.96   0.89   0.91   0.98   0.91   0.91   0.89   0.87
+cerqueira coverage, all steps   trial_9        11   0.79   0.83   0.87   0.88   0.86   0.85   0.89   0.89
+
+====================================================================================================
+N21d  Benjamini-Hochberg false discovery rates
+====================================================================================================
+  secondary: 9 tests, 2 with p < 0.05, 1 with q < 0.05
+source  dataset    test  effect      p      q
+   N12 swifties M vs B3 -7.5128 0.0001 0.0007
+   N12 rotation M vs B3 -3.6893 0.0408 0.1439
+  exploratory: 157 tests, 69 with p < 0.05, 44 with q < 0.05
+   source   dataset                                            test   effect      p      q
+ N21a(ii)  swifties                           B4c vs B4 at frac_0.3  -1.9028 0.0000 0.0000
+  N21a(i)  swifties             rating>=19 rule vs B1, timely share   0.5329 0.0000 0.0000
+  N21a(i)  swifties             rating>=18 rule vs B1, timely share   0.6004 0.0000 0.0000
+  N21a(i)  swifties             rating>=17 rule vs B1, timely share   0.5441 0.0000 0.0000
+       E4  swifties        B4 vs B1, timely share, point rule, 15 s   0.4414 0.0000 0.0002
+  N21a(i)  rotation             rating>=19 rule vs B4, timely share  -0.3118 0.0000 0.0002
+  N21a(i)  rotation             rating>=17 rule vs B1, timely share   0.3039 0.0000 0.0005
+N21a(iii)  swifties   B4 vs M at frac_0.7, before first high rating -13.0025 0.0000 0.0005
+      N20  swifties                          B3T vs M0T at frac_0.3  11.3238 0.0000 0.0005
+       E4  rotation        B4 vs B1, timely share, point rule, 15 s   0.3137 0.0000 0.0005
+       E4  swifties        B2 vs B1, timely share, point rule, 15 s  -0.1886 0.0001 0.0008
+ N21a(ii)  swifties                         B4c vs B1, timely share   0.3052 0.0001 0.0009
+  N21a(i)  rotation             rating>=18 rule vs B4, timely share  -0.1500 0.0001 0.0011
+       E4  swifties        B4 vs B1, timely share, point rule, 30 s   0.2260 0.0001 0.0014
+ N21a(ii)  rotation                           B4c vs B4 at frac_0.3  -0.4771 0.0001 0.0014
+       E4  swifties        B3 vs B1, timely share, point rule, 15 s   0.2444 0.0002 0.0016
+       E4  swifties        M0 vs B1, timely share, point rule, 15 s  -0.1730 0.0002 0.0018
+       E4  rotation        B2 vs B1, timely share, point rule, 15 s  -0.1343 0.0002 0.0018
+       E4  rotation        M0 vs B1, timely share, point rule, 15 s  -0.1275 0.0010 0.0081
+       E4  rotation        B3 vs B1, timely share, point rule, 15 s   0.2196 0.0012 0.0092
+       E4 cerqueira        M0 vs B1, timely share, point rule, 30 s  -0.2022 0.0020 0.0133
+       E4 cerqueira        B2 vs B1, timely share, point rule, 30 s  -0.2022 0.0020 0.0133
+       E4 cerqueira         M vs B1, timely share, point rule, 30 s  -0.1813 0.0020 0.0133
+ N21a(ii)  rotation                         B4c vs B1, timely share   0.1980 0.0021 0.0140
+       E4  rotation B4 vs B1, timely share, conservative rule, 15 s   0.0706 0.0024 0.0153
+      N12  swifties                             B4 vs M at frac_0.7  -8.6265 0.0028 0.0166
+  N21a(i) cerqueira              rating>=2 rule vs B4, timely share   0.3162 0.0029 0.0170
+  N21a(i)  swifties             rating>=18 rule vs B4, timely share   0.1590 0.0037 0.0207
+  N21a(i) cerqueira              rating>=2 rule vs B1, timely share   0.2768 0.0039 0.0211
+      N12  swifties                             M vs B1 at frac_0.7   5.3835 0.0044 0.0226
+       E4  swifties        M0 vs B1, timely share, point rule, 30 s  -0.0999 0.0045 0.0226
+       E5 cerqueira                             E5 vs M at frac_0.3 -14.7449 0.0049 0.0240
+       E5  rotation                             E5 vs M at frac_0.7  -4.7282 0.0055 0.0260
+      N20  swifties                          B3T vs M0T at frac_0.7   4.6186 0.0057 0.0264
+       E4  rotation B3 vs B1, timely share, conservative rule, 15 s  -0.0637 0.0065 0.0292
+       E5  swifties                             E5 vs M at frac_0.7  -7.9311 0.0073 0.0307
+       E4 cerqueira        B2 vs B1, timely share, point rule, 15 s  -0.0863 0.0078 0.0307
+       E4 cerqueira        M0 vs B1, timely share, point rule, 15 s  -0.0863 0.0078 0.0307
+       E4 cerqueira         M vs B1, timely share, point rule, 15 s  -0.0863 0.0078 0.0307
+ N21a(ii) cerqueira                         B4c vs B1, timely share  -0.0863 0.0078 0.0307
+     N21b  rotation          hindsight-best M vs M0best at frac_0.3  -1.7928 0.0096 0.0367
+      N12  rotation                             B4 vs M at frac_0.7  -4.5397 0.0112 0.0420
+ N21a(ii)  rotation                           B4c vs B1 at frac_0.3  -2.6475 0.0125 0.0455
+  N21a(i)  rotation             rating>=18 rule vs B1, timely share   0.1637 0.0139 0.0496
+       E4  swifties B3 vs B1, timely share, conservative rule, 30 s  -0.0636 0.0145 0.0505
+ N21a(ii)  rotation                            B4c vs M at frac_0.7  -4.1410 0.0153 0.0522
+       E4 cerqueira B4 vs B1, timely share, conservative rule, 15 s   0.1194 0.0156 0.0522
+N21a(iii)  swifties   B4 vs M at frac_0.5, before first high rating  -5.8271 0.0165 0.0541
+ N21a(ii)  swifties                            B4c vs M at frac_0.7  -6.0082 0.0175 0.0555
+N21a(iii)  swifties  B4 vs B1 at frac_0.7, before first high rating  -6.1795 0.0177 0.0555
+N21a(iii)  rotation  B4 vs B1 at frac_0.7, before first high rating  -2.7455 0.0187 0.0575
+      N12  rotation                            B4 vs B1 at frac_0.3  -2.1704 0.0196 0.0581
+N21a(iii)  rotation  B4 vs B1 at frac_0.3, before first high rating  -2.1704 0.0196 0.0581
+       E4  swifties        B2 vs B1, timely share, point rule, 30 s  -0.0882 0.0203 0.0589
+       E4  rotation        B4 vs B1, timely share, point rule, 30 s   0.0657 0.0245 0.0699
+N21a(iii)  swifties  B4 vs B1 at frac_0.5, before first high rating  -4.7697 0.0253 0.0708
+       E5 cerqueira                            E5 vs B4 at frac_0.3  -5.1515 0.0269 0.0740
+       E4  rotation        B2 vs B1, timely share, point rule, 30 s  -0.0402 0.0273 0.0740
+      N20  swifties                           MT vs M0T at frac_0.7   1.7365 0.0280 0.0744
+N21a(iii)  rotation   B4 vs M at frac_0.7, before first high rating  -3.4512 0.0286 0.0749
+     N21b  rotation              hindsight-best M vs B1 at frac_0.3  -1.5267 0.0328 0.0843
+       E4  swifties  M vs B1, timely share, conservative rule, 30 s  -0.0396 0.0350 0.0885
+N21a(iii) cerqueira   B4 vs M at frac_0.7, before first high rating  43.9647 0.0420 0.1027
+N21a(iii) cerqueira  B4 vs B1 at frac_0.7, before first high rating  41.6076 0.0420 0.1027
+       E4  rotation B3 vs B1, timely share, conservative rule, 30 s  -0.0588 0.0427 0.1027
+       E4  swifties B3 vs B1, timely share, conservative rule, 15 s  -0.0513 0.0432 0.1027
+N21a(iii)  rotation  B4 vs B1 at frac_0.5, before first high rating  -2.9335 0.0445 0.1027
+     N21b  rotation          hindsight-best M vs M0best at frac_0.7   9.7253 0.0445 0.1027
+     N21b  rotation              hindsight-best M vs B1 at frac_0.7   9.3301 0.0484 0.1101
+
+Total 17.5 min
+saved: results/n21a_rules.csv, b4c_predictions_*.csv.gz, n21b_grid.csv, n21c_interval_score.csv, n21c_fixed_time.csv, n21c_per_task.csv, n21d_fdr.csv, n21_tests.csv
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/step16.txt

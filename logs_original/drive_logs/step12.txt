@@ -1,0 +1,124 @@
+Step 12 run at 2026-12-03T13:38:50.322728
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39 | 2 CPU cores used
+
+====================================================================================================
+(A) MVC recordings available in each dataset (for specifying S7)
+====================================================================================================
+  Rotation archive: 11655 entries; first-level folders: ['WSD4FEDSRM/', 'WSD4FEDSRM/Borg data/', 'WSD4FEDSRM/Borg data/borg_data.csv', 'WSD4FEDSRM/Demographic and antropometric data/', 'WSD4FEDSRM/Demographic and antropometric data/body_composition.csv', 'WSD4FEDSRM/Demographic and antropometric data/breadth.csv', 'WSD4FEDSRM/Demographic and antropometric data/circumference.csv', 'WSD4FEDSRM/Demographic and antropometric data/demographic.csv', 'WSD4FEDSRM/Demographic and antropometric data/depth.csv', 'WSD4FEDSRM/Demographic and antropometric data/length.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ internal rotation', 'WSD4FEDSRM/EMG, IMU, and PPG data/40-50_ external rotation', 'WSD4FEDSRM/EMG, IMU, and PPG data/40-50_ internal rotation']
+  Rotation entries matching MVC/MVIC/max: 3265
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/anterior_deltoid.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/infraspinatus.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/latissimus_dorsi.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/pectoralis_major.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/posterior_deltoid.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/upper_trapezius.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Forearm/acc_forearm.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Forearm/gyr_forearm.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Forearm/mag_forearm.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Hand/acc_hand.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Hand/gyr_hand.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Hand/mag_hand.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Pelvis/acc_pelvis.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Pelvis/gyr_pelvis.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Pelvis/mag_pelvis.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Shoulder/acc_shoulder.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Shoulder/gyr_shoulder.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Shoulder/mag_shoulder.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Sternum/acc_sternum.csv
+     WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/IMU data/Sternum/gyr_sternum.csv
+  Rotation files of "Subject 1" (all tasks): 246; examples: ['WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/anterior_deltoid.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/infraspinatus.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/latissimus_dorsi.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/pectoralis_major.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/posterior_deltoid.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/upper_trapezius.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Forearm/acc_forearm.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Forearm/gyr_forearm.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Forearm/mag_forearm.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Hand/acc_hand.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Hand/gyr_hand.csv', 'WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Hand/mag_hand.csv']
+
+  SWIFTIES archive: 394 entries; matching MVC/MVIC/max: 126
+     Sensor_Data/Sub32/EMG/Elbow_MVC1.csv
+     Sensor_Data/Sub32/EMG/Shoulder_MVC1.csv
+     Sensor_Data/Sub32/EMG/Shoulder_MVC2.csv
+     Sensor_Data/Sub32/EMG/Elbow_MVC2.csv
+     Sensor_Data/Sub16/EMG/Elbow_MVC1.csv
+     Sensor_Data/Sub16/EMG/Shoulder_MVC1.csv
+     Sensor_Data/Sub16/EMG/Shoulder_MVC2.csv
+     Sensor_Data/Sub16/EMG/Elbow_MVC2.csv
+     Sensor_Data/Sub5/EMG/Elbow_MVC1.csv
+     Sensor_Data/Sub5/EMG/Shoulder_MVC1.csv
+     Sensor_Data/Sub5/EMG/Shoulder_MVC2.csv
+     Sensor_Data/Sub5/EMG/Elbow_MVC2.csv
+     Sensor_Data/Sub28/EMG/Elbow_MVC1.csv
+     Sensor_Data/Sub28/EMG/Shoulder_MVC1.csv
+     Sensor_Data/Sub28/EMG/Shoulder_MVC2.csv
+     Sensor_Data/Sub28/EMG/Elbow_MVC2.csv
+     Sensor_Data/Sub8/EMG/Elbow_MVC1.csv
+     Sensor_Data/Sub8/EMG/Shoulder_MVC1.csv
+     Sensor_Data/Sub8/EMG/Shoulder_MVC2.csv
+     Sensor_Data/Sub8/EMG/Elbow_MVC2.csv
+  SWIFTIES files of Sub1: []
+  SWIFTIES Subject_Data files: ['Subject_Data/Anthropometrics.csv', 'Subject_Data/Borg_RPE/DyEl25.csv', 'Subject_Data/Borg_RPE/DyEl45.csv', 'Subject_Data/Borg_RPE/DySh25.csv', 'Subject_Data/Borg_RPE/DySh45.csv', 'Subject_Data/Borg_RPE/StEl25.csv', 'Subject_Data/Borg_RPE/StEl45.csv', 'Subject_Data/Borg_RPE/StSh25.csv', 'Subject_Data/Borg_RPE/StSh45.csv', 'Subject_Data/Forces_El.csv', 'Subject_Data/Forces_Sh.csv', 'Subject_Data/Personal_Info.csv', 'Subject_Data/Task_Times.csv']
+
+  Cerqueira sEMG_data/subject_1.zip: 8 MVC files: ['subject_1/MVC/subject_1_MVC_L_BICEPS.csv', 'subject_1/MVC/subject_1_MVC_L_DELTOID_ANTERIOR.csv', 'subject_1/MVC/subject_1_MVC_L_DELTOID_MEDIUS.csv', 'subject_1/MVC/subject_1_MVC_L_DELTOID_POSTERIOR.csv', 'subject_1/MVC/subject_1_MVC_R_BICEPS.csv', 'subject_1/MVC/subject_1_MVC_R_DELTOID_ANTERIOR.csv', 'subject_1/MVC/subject_1_MVC_R_DELTOID_MEDIUS.csv', 'subject_1/MVC/subject_1_MVC_R_DELTOID_POSTERIOR.csv']
+
+  First MVC files of each dataset:
+   source                                                                                                         path   bytes                                                                                                  columns  n_rows  median_dt
+ rotation WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/anterior_deltoid.csv   64838                                                                                              ["EMG(mV)"]    8810        NaN
+ rotation    WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/infraspinatus.csv   65128                                                                                              ["EMG(mV)"]    8810        NaN
+ rotation WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/latissimus_dorsi.csv   64570                                                                                              ["EMG(mV)"]    8810        NaN
+ swifties                                                                         Sensor_Data/Sub32/EMG/Elbow_MVC1.csv  150550                                                        ["Time", "Del", "Trap", "Bicep", "Tricep", "Lat"]    3435      0.001
+ swifties                                                                      Sensor_Data/Sub32/EMG/Shoulder_MVC1.csv  256768                                                        ["Time", "Del", "Trap", "Bicep", "Tricep", "Lat"]    5858      0.001
+ swifties                                                                      Sensor_Data/Sub32/EMG/Shoulder_MVC2.csv  169072                                                        ["Time", "Del", "Trap", "Bicep", "Tricep", "Lat"]    3864      0.001
+cerqueira                                                                     subject_1/MVC/subject_1_MVC_L_BICEPS.csv 2175286     ["X [s]", "L BICEPS BRACHII: EMG 4 [V]", "L BICEPS BRACHII: EMG 4->filter (FilterSlidingRMS33) [V]"]   49691        NaN
+cerqueira                                                           subject_1/MVC/subject_1_MVC_L_DELTOID_ANTERIOR.csv 2174438 ["X [s]", "L DELTOID ANTERIOR: EMG 3 [V]", "L DELTOID ANTERIOR: EMG 3->filter (FilterSlidingRMS57) [V]"]   49691        NaN
+cerqueira                                                             subject_1/MVC/subject_1_MVC_L_DELTOID_MEDIUS.csv 2177547     ["X [s]", "L DELTOID MEDIUS: EMG 8 [V]", "L DELTOID MEDIUS: EMG 8->filter (FilterSlidingRMS21) [V]"]   49691        NaN
+    rotation WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/anterior_deltoid.csv:  EMG(mV) ||    0.001 ||   -0.001
+    rotation WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/infraspinatus.csv:  EMG(mV) ||    0.005 ||   -0.005
+    rotation WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/latissimus_dorsi.csv:  EMG(mV) ||    0.004 ||    0.012
+    swifties Sensor_Data/Sub32/EMG/Elbow_MVC1.csv:  Time    Del   Trap  Bicep  Tricep    Lat || 0.001 0.0052 0.0021 0.1262 -0.0030 0.0118 || 0.002 0.0006 0.0009 0.1652  0.0054 0.0138
+    swifties Sensor_Data/Sub32/EMG/Shoulder_MVC1.csv:  Time     Del    Trap  Bicep  Tricep    Lat || 0.001 -0.0743 -0.0032 0.0013  0.0018 0.0090 || 0.002  0.0024  0.0023 0.0232 -0.0001 0.0078
+    swifties Sensor_Data/Sub32/EMG/Shoulder_MVC2.csv:  Time     Del   Trap   Bicep  Tricep    Lat || 0.001 -0.0252 0.0177 -0.1054 -0.0138 0.0083 || 0.002  0.1416 0.0159 -0.0772 -0.0041 0.0039
+    cerqueira subject_1/MVC/subject_1_MVC_L_BICEPS.csv:    X [s]  L BICEPS BRACHII: EMG 4 [V]  L BICEPS BRACHII: EMG 4->filter (FilterSlidingRMS33) [V] || 0.000000                          0.0                                                       0.0 || 0.000794                          0.0                                                       0.0
+    cerqueira subject_1/MVC/subject_1_MVC_L_DELTOID_ANTERIOR.csv:    X [s]  L DELTOID ANTERIOR: EMG 3 [V]  L DELTOID ANTERIOR: EMG 3->filter (FilterSlidingRMS57) [V] || 0.000000                            0.0                                                         0.0 || 0.000794                            0.0                                                       
+    cerqueira subject_1/MVC/subject_1_MVC_L_DELTOID_MEDIUS.csv:    X [s]  L DELTOID MEDIUS: EMG 8 [V]  L DELTOID MEDIUS: EMG 8->filter (FilterSlidingRMS21) [V] || 0.000000                          0.0                                                       0.0 || 0.000794                          0.0                                                       0.0
+
+  extracting the SWIFTIES derived archive ...
+
+====================================================================================================
+(B) S4: SWIFTIES Borg ratings removed by Rules B and B2 corrected or restored; B4 re-run
+====================================================================================================
+  ratings handled: 8 (plan: 7 under Rule B, 1 under Rule B2)
+subject   task  time_s  reported rule  s4_value   candidates  previous  next
+  Sub31 StSh45     5.0     122.0    B      12.0       [12.0]       6.0  15.0
+  Sub18 DySh45    30.0      51.0    B       NaN           []      12.0  17.0
+  Sub32 DySh45    40.0     199.0    B      19.0       [19.0]      18.0  20.0
+  Sub29 StEl25   105.0       8.0   B2       8.0           []       NaN   NaN
+   Sub8 DyEl25    45.0       1.0    B       NaN           []      10.0  13.0
+   Sub8 DyEl25    60.0     112.0    B       NaN [11.0, 12.0]      10.0  13.0
+  Sub19 DyEl45    50.0     151.0    B      15.0 [11.0, 15.0]      14.0  16.0
+  Sub28 DyEl45    50.0       1.0    B       NaN           []      18.0  19.0
+  B4 setting (global, from Step 5): {"R": 0.0045, "kappa": 1} | test subjects 32 | EMG-evaluable trials with a changed rating: 7
+  B4 predictions changed by more than 0.01 s at 63.7% of test steps; largest change 80.00 s
+  coverage of B4 over all steps: primary 0.893, S4 0.891 | 2.2 min
+  frac_0.3: MAE (s) B4 under S4 25.23, B4 primary 25.30, M 28.2, B1 28.5
+    B4 (S4) vs B1: mean difference -3.26 s (95% CI -9.26 to +2.18) | better in 14/32 | p = 0.6247
+    B4 (S4) vs M: mean difference -3.01 s (95% CI -8.38 to +1.95) | better in 17/32 | p = 0.3794
+  frac_0.7: MAE (s) B4 under S4 14.70, B4 primary 14.73, M 23.4, B1 18.0
+    B4 (S4) vs B1: mean difference -3.28 s (95% CI -7.90 to +1.19) | better in 19/32 | p = 0.1901
+    B4 (S4) vs M: mean difference -8.66 s (95% CI -14.38 to -3.27) | better in 21/32 | p = 0.0028
+
+====================================================================================================
+(C) D1: SWIFTIES EMG re-rounded to coarser steps; change in each feature
+====================================================================================================
+  sample: one EMG-evaluable trial per subject, chosen at random with the study seed (32 trials)
+  absolute change in each feature caused by rounding, by window RMS in units of the rounding step (all three coarser steps pooled):
+                  windows  mnf_median  mnf_p95  mdf_median  mdf_p95  log_fi_median  log_fi_p95  log_rel_rms_median  log_rel_rms_p95
+rms_bin                                                                                                                            
+below 3 steps         169      1.4286   2.2773         0.0   1.9531         0.0487      0.0797              0.0021           0.0053
+3 to 10 steps        2530      0.1367   0.4279         0.0   0.0000         0.0126      0.0401              0.0007           0.0021
+10 to 30 steps       5447      0.0255   0.1020         0.0   0.0000         0.0024      0.0112              0.0002           0.0008
+30 steps or more    29738      0.0020   0.0169         0.0   0.0000         0.0002      0.0019              0.0000           0.0002
+  for comparison, median fatigue-related change within a trial (first 10% to last 10% of windows): mnf 8.576, mdf 7.812, log_fi 0.2795, log_rel_rms 0.2608
+  Rotation exposure: share of EMG-evaluable Rotation windows in each bin (step 0.001 mV), by muscle:
+    anterior_deltoid   0.4% | 8.1% | 45.6% | 46.0%
+    infraspinatus      0.2% | 5.0% | 33.0% | 61.7%
+    latissimus_dorsi   0.0% | 13.6% | 58.0% | 28.4%
+    pectoralis_major   0.0% | 26.3% | 13.1% | 60.5%
+    posterior_deltoid  0.0% | 33.1% | 29.5% | 37.3%
+    upper_trapezius    0.0% | 9.7% | 49.8% | 40.5%
+  0.3 min
+
+saved: logs/mvc_inventory.csv, results/s4_borg_changes.csv, s4_predictions_swifties.csv.gz, s4_tests.csv, d1_rerounding.csv

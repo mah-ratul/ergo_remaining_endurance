@@ -1,0 +1,162 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Audit 2 run at 2026-12-02T17:17:19.933288
+
+====================================================================================================
+Official Zenodo checksums of all source files (for the reproducibility record)
+====================================================================================================
+  Rotation (record 8415066):
+    WSD4FEDSRM.zip: 392734892 bytes, md5:1e5d9db1a0e3a53a4ef27bcd4464b60a
+  SWIFTIES (record 15172815):
+    Subject_Data.zip: 24943 bytes, md5:bafd0fbb504317975ab009fb5425f2eb
+    FolderOrganisation.jpg: 206009 bytes, md5:b8ad05b6ed06b14ce9d704791e0a9de9
+    MC_MarkerPlacement.jpg: 83562 bytes, md5:24ca264ca08eb9837cf8c5cbeb56d6a2
+    SensorDataSummary.xlsx: 16014 bytes, md5:b2699777056061d3307261e22b3ddb52
+    README.txt: 4562 bytes, md5:9bf99ce032e839ed6823be0446b96ed5
+    Sensor_Data.zip: 23571527628 bytes, md5:6a29192232b45d1f59ef16cf45c09145
+    EMGPlacement.png: 156002 bytes, md5:e8d52862b263f409a820fc2568296dcc
+    description.txt: 23564 bytes, md5:014899519e44e65e3a30d85817aa4f5d
+  Cerqueira (record 14182446):
+    self_perceived_fatigue_index.zip: 5140559 bytes, md5:3352c990b2baf2246cfa7b331e52607a
+    Metadata.xlsx: 10910 bytes, md5:83a4063583715bb6af927273c56e2879
+    code.ipynb: 21304 bytes, md5:92d7ccf08100ae9ea0108076afece098
+    protocol.xlsx: 1094424 bytes, md5:1da11ab1e8211615c7d2e9bf73e9cad4
+    sEMG_data.zip: 3299567337 bytes, md5:ea7338b95543ada98b1ddc65d4b6aabc
+  saved: logs/source_manifest.json
+
+====================================================================================================
+SWIFTIES: EMG length vs endurance time (fixed), end-of-task rows, flagged rating context
+====================================================================================================
+  Borg_End_of_Task values: {20.0: 256}
+  Time_End_of_Task minus Task_Times (s): {'count': 256.0, 'mean': -0.0, 'std': 0.06, 'min': -1.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 0.0}
+  disagreements (|diff| > 1 s):
+Empty DataFrame
+Columns: [task, subject, borg_end, time_end, Group, endurance_s, time_end_minus_tasktimes]
+Index: []
+
+  Full rating sequences of flagged trials:
+    StSh45 Sub31: 0s=6.0, 5s=122.0, 10s=15.0, 20s=18.0, 30s=19.0, 40s=19.0
+    DySh45 Sub18: 0s=6.0, 5s=8.0, 10s=9.0, 20s=12.0, 30s=51.0, 40s=17.0, 50s=18.0, 60s=19.0
+    DySh45 Sub32: 0s=6.0, 5s=12.0, 10s=14.0, 20s=16.0, 30s=18.0, 40s=199.0, 50s=20.0
+    StEl25 Sub29: 0s=6.0, 5s=7.0, 15s=8.0, 30s=11.0, 45s=12.0, 60s=14.0, 75s=16.0, 90s=17.0, 105s=8.0, 120s=19.0
+    DyEl25 Sub8: 0s=6.0, 5s=7.0, 15s=8.0, 30s=10.0, 45s=1.0, 60s=112.0, 75s=13.0, 90s=14.0, 105s=16.0, 120s=18.0, 135s=19.0, 150s=20.0
+    DyEl45 Sub19: 0s=6.0, 5s=6.0, 10s=7.0, 20s=10.0, 30s=12.0, 40s=14.0, 50s=151.0, 60s=16.0, 70s=17.0, 80s=18.0, 90s=20.0
+    DyEl45 Sub28: 0s=6.0, 5s=10.0, 10s=13.0, 20s=16.0, 30s=18.0, 40s=18.0, 50s=1.0, 60s=19.0, 70s=20.0
+
+  EMG files matched to an endurance time: 255 of 255
+  EMG end minus endurance (s): {'count': 255.0, 'mean': 2.71, 'std': 4.78, 'min': -67.98, '5%': 0.54, '25%': 1.78, '50%': 2.74, '75%': 3.84, '95%': 6.14, 'max': 12.08}
+  EMG SHORTER than endurance by > 2 s:
+subject   task  emg_t_start  emg_t_end     n  nan_time Group  endurance_s  emg_minus_endurance
+  Sub11 StEl45          0.0      94.02 94020         0     A        162.0               -67.98
+  EMG LONGER than endurance by > 10 s (count): 1
+
+====================================================================================================
+CERQUEIRA: full download (once), then every trial: channels, durations, labels
+====================================================================================================
+  sEMG_data.zip: md5 ea7338b95543ada98b1ddc65d4b6aabc OK
+  self_perceived_fatigue_index.zip: md5 3352c990b2baf2246cfa7b331e52607a OK
+  subject 1 done
+  subject 2 done
+  subject 3 done
+  subject 4 done
+  subject 5 done
+  subject 6 done
+  subject 7 done
+  subject 8 done
+  subject 9 done
+  subject 10 done
+  subject 11 done
+  subject 12 done
+  subject 13 done
+
+  trials: 156 | EMG present: 156
+  channels per trial: {4.0: 132}
+  channel side matches protocol (odd = R, even = L): 132 of 132
+ subject  trial sides side_expected channels
+       1      1   NaN           NaN      NaN
+       1      2   NaN           NaN      NaN
+       1      3   NaN           NaN      NaN
+       1      4   NaN           NaN      NaN
+       1      5   NaN           NaN      NaN
+       1      6   NaN           NaN      NaN
+       1      7   NaN           NaN      NaN
+       1      8   NaN           NaN      NaN
+       1      9   NaN           NaN      NaN
+       1     10   NaN           NaN      NaN
+       1     11   NaN           NaN      NaN
+       1     12   NaN           NaN      NaN
+       2      1   NaN           NaN      NaN
+       2      2   NaN           NaN      NaN
+       2      3   NaN           NaN      NaN
+       2      4   NaN           NaN      NaN
+       2      5   NaN           NaN      NaN
+       2      6   NaN           NaN      NaN
+       2      7   NaN           NaN      NaN
+       2      8   NaN           NaN      NaN
+       2      9   NaN           NaN      NaN
+       2     10   NaN           NaN      NaN
+       2     11   NaN           NaN      NaN
+       2     12   NaN           NaN      NaN
+  EMG sampling rate (Hz) values: [np.float64(1259.26)]
+  label values present: {'012': 131, '01': 1}
+  trials with ANY label decrease: 0
+  trial duration (label end, s): {'count': 132.0, 'mean': 322.6, 'std': 270.7, 'min': 64.1, '25%': 142.0, '50%': 247.0, '75%': 336.2, 'max': 1489.4}
+  EMG end minus label end (s): {'count': 132.0, 'mean': -78.87, 'std': 171.27, 'min': -991.74, '5%': -378.46, '50%': -1.41, '95%': -0.91, 'max': -0.31}
+  EMG SHORTER than labels by > 2 s:
+ subject  trial  emg_end  label_end  emg_minus_label
+       3      2     0.00     122.36          -122.36
+       3      5   283.70     285.84            -2.14
+       3      6   272.90     275.26            -2.36
+       3      7   204.51     206.56            -2.05
+       3      8   131.85     135.18            -3.33
+       3     11   399.28     490.00           -90.72
+       3     12     0.00     628.98          -628.98
+       4      7     0.00      92.02           -92.02
+       5      2     0.00     140.72          -140.72
+       5     10     0.00     298.00          -298.00
+       6      3   283.63     318.26           -34.63
+       6      4   284.93     308.42           -23.49
+       6      5    24.52     377.40          -352.88
+       6      6   301.46     310.26            -8.80
+       6      8   185.39     210.04           -24.65
+       6      9   320.92     326.22            -5.30
+       6     10     0.00     245.40          -245.40
+       7      8     0.00     172.48          -172.48
+       7     10     0.00     409.74          -409.74
+       7     12     0.00     157.20          -157.20
+       8      4    55.68     126.02           -70.34
+       8      5   348.60     431.92           -83.32
+       8      6     0.00     222.80          -222.80
+       8      7    75.34      78.16            -2.82
+       8     10     0.00     991.74          -991.74
+       8     11  1000.00    1014.30           -14.30
+       8     12   610.48     880.52          -270.04
+       9      2     0.00     110.66          -110.66
+       9      8     0.00     131.92          -131.92
+       9     11   588.99     860.12          -271.13
+       9     12     0.00     340.74          -340.74
+      10      2     0.00     120.48          -120.48
+      10      5   257.04     259.14            -2.10
+      10      8     0.00     162.14          -162.14
+      11      2     0.00     315.34          -315.34
+      11      6     0.00     333.26          -333.26
+      11      8     0.00     224.98          -224.98
+      11     10     0.00     297.40          -297.40
+      11     12     0.00     208.40          -208.40
+      12      1   228.34     230.44            -2.10
+      12      3   110.63     585.96          -475.33
+      12      4     0.00     697.90          -697.90
+      12      6     0.00     329.82          -329.82
+      12      8     0.00     106.92          -106.92
+      12      9     0.00     705.08          -705.08
+      13      1   223.79     225.90            -2.11
+      13      8     0.00     104.40          -104.40
+      13     10     0.00     767.96          -767.96
+      13     12   273.26     399.76          -126.50
+  time of first level-1 report as fraction of trial: {'count': 132.0, 'mean': 0.34, 'std': 0.15, 'min': 0.03, '25%': 0.23, '50%': 0.32, '75%': 0.44, 'max': 0.77}
+  time of first level-2 report as fraction of trial: {'count': 131.0, 'mean': 0.64, 'std': 0.14, 'min': 0.28, '25%': 0.55, '50%': 0.67, '75%': 0.74, 'max': 0.9}
+
+  MVC files: 104 | sampling rate (Hz): {1259.4: 52, 2145.9: 39, 1923.1: 13}
+  MVC share of irregular time steps: {'count': 104.0, 'mean': 0.686, 'std': 0.208, 'min': 0.138, '25%': 0.758, '50%': 0.763, '75%': 0.769, 'max': 0.769}
+  saved: logs/cerqueira_trial_audit.csv, logs/cerqueira_mvc_audit.csv
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/audit2.txt

@@ -1,0 +1,213 @@
+Audit 1 run at 2026-12-02T16:57:15.806798
+
+====================================================================================================
+ROTATION: flagged trials, and movement onset/offset from the upper-arm gyroscope
+====================================================================================================
+  Trials whose reported length disagrees with the number of 10-s ratings:
+   subject task_order  n_ratings  last_rating_t  length_of_trial_(sec)
+ subject_1  task3_55i          6             60                     70
+ subject_1  task4_35e          6             60                     70
+ subject_2  task1_35i         15            150                    163
+ subject_2  task6_55e          6             60                     70
+ subject_3  task1_35i         17            170                    180
+ subject_3  task2_45i         11            110                    120
+ subject_3  task3_55i          8             80                     90
+ subject_3  task6_55e          4             40                     50
+ subject_4  task2_45i          5             50                     60
+ subject_4  task3_55i          4             40                     50
+ subject_4  task4_35e          3             30                     43
+ subject_5  task3_55i          5             50                     60
+ subject_5  task4_35e          8             80                     90
+ subject_5  task6_55e          5             50                     60
+ subject_6  task6_55e          4             40                     50
+ subject_7  task4_35e          3             30                     40
+ subject_7  task5_45e          4             40                     50
+ subject_9  task5_45e          4             40                     50
+subject_10  task1_35i         15            150                    162
+subject_10  task4_35e          6             60                     70
+subject_12  task1_35i          9             90                    100
+subject_12  task3_55i          5             50                     60
+subject_12  task6_55e          4             40                     50
+subject_13  task2_45i          6             60                     70
+subject_13  task4_35e          3             30                     40
+subject_13  task6_55e          2             20                     33
+subject_14  task6_55e          3             30                     40
+subject_15  task1_35i         15            150                    160
+subject_15  task4_35e          5             50                     60
+subject_15  task5_45e          5             50                     60
+subject_16  task4_35e          5             50                     60
+subject_16  task5_45e          4             40                     50
+subject_17  task2_45i          5             50                     60
+subject_17  task3_55i          5             50                     60
+subject_17  task4_35e          4             40                     50
+subject_17  task5_45e          3             30                     40
+subject_17  task6_55e          3             30                     40
+subject_18  task1_35i         10            100                    110
+subject_18  task5_45e          2             20                     30
+subject_20  task3_55i          5             50                     60
+subject_20  task5_45e          4             40                     50
+subject_20  task6_55e          3             30                     42
+subject_21  task2_45i         16            160                    170
+subject_22  task3_55i          3             30                     40
+subject_22  task4_35e          5             50                     60
+subject_22  task5_45e          4             40                     50
+subject_23  task4_35e          6             60                     70
+subject_24  task4_35e          6             60                     70
+subject_24  task5_45e          4             40                     50
+subject_24  task6_55e          4             40                     50
+subject_25  task1_35i         11            110                    120
+subject_25  task2_45i          7             70                     80
+subject_27  task2_45i          8             80                     90
+subject_27  task3_55i          7             70                    122
+subject_27  task5_45e          5             50                     60
+subject_27  task6_55e          5             50                     60
+subject_28  task1_35i         24            240                    250
+subject_28  task3_55i         20            200                    210
+subject_28  task5_45e          5             50                     66
+subject_28  task6_55e          5             50                     60
+subject_29  task1_35i          9             90                    100
+subject_29  task2_45i          5             50                     60
+subject_29  task3_55i          4             40                     50
+subject_29  task6_55e          2             20                     32
+subject_30  task5_45e          3             30                     40
+subject_31  task3_55i          5             50                     60
+subject_31  task4_35e          6             60                     70
+subject_32  task1_35i          4             40                     53
+subject_32  task2_45i          4             40                     50
+subject_32  task3_55i          5             50                     60
+subject_32  task5_45e          3             30                     43
+subject_34  task1_35i          8             80                     90
+subject_34  task3_55i          2             20                     30
+subject_34  task4_35e          3             30                     40
+subject_34  task5_45e          2             20                     30
+  Trials with length >= 250 s (last rating column is 250_sec):
+   subject task_order  n_ratings  length_of_trial_(sec)
+subject_28  task1_35i         24                    250
+  Seconds spent at Borg 19 just before ending (median, 90th pct, max): 10.0 30.0 90
+
+  Recordings SHORTER than the reported trial (EMG length minus reported length, s):
+   subject      task  length_of_trial_(sec)  emg_s  emg_minus_reported
+subject_27 task3_55i                    122  80.91              -41.09
+subject_21 task3_55i                     65  59.29               -5.71
+subject_30 task6_55e                     36  32.86               -3.14
+subject_10 task1_35i                    162 159.60               -2.40
+subject_26 task6_55e                     47  45.18               -1.82
+subject_28 task3_55i                    210 208.48               -1.52
+subject_18 task6_55e                     24  22.59               -1.41
+ subject_7 task5_45e                     50  48.79               -1.21
+subject_18 task1_35i                    110 108.81               -1.19
+subject_10 task4_35e                     70  68.99               -1.01
+ subject_6 task3_55i                    108 107.26               -0.74
+ subject_3 task4_35e                     54  53.34               -0.66
+subject_30 task5_45e                     40  39.35               -0.65
+ subject_1 task3_55i                     70  69.49               -0.51
+ subject_7 task3_55i                     54  53.50               -0.50
+subject_29 task1_35i                    100  99.57               -0.43
+subject_31 task6_55e                     54  53.57               -0.43
+subject_32 task3_55i                     60  59.62               -0.38
+subject_28 task6_55e                     60  59.72               -0.28
+ subject_6 task4_35e                     81  80.74               -0.26
+subject_18 task4_35e                     47  46.80               -0.20
+subject_21 task1_35i                    152 151.87               -0.13
+subject_30 task3_55i                     58  57.94               -0.06
+ subject_2 task6_55e                     70  69.99               -0.01
+
+  gyroscope columns: ['gyr_x(rad/s)', 'gyr_y(rad/s)', 'gyr_z(rad/s)']
+  onset_s: {'count': 204.0, 'mean': 0.17, 'std': 0.33, 'min': 0.0, '5%': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.19, '95%': 0.83, 'max': 1.81}
+  tail_after_offset_s: {'count': 204.0, 'mean': 0.53, 'std': 0.95, 'min': 0.0, '5%': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.83, '95%': 2.41, 'max': 5.32}
+  active_minus_reported: {'count': 204.0, 'mean': 0.21, 'std': 3.4, 'min': -41.97, '5%': -2.92, '25%': -0.12, '50%': 0.57, '75%': 1.3, '95%': 2.64, 'max': 5.62}
+  trials where |active - reported| > 3 s: 13
+   subject      task  rec_s  onset_s  offset_s  active_s  length_of_trial_(sec)  active_minus_reported  tail_after_offset_s
+subject_27 task3_55i  80.91     0.88     80.91     80.03                    122                 -41.97                 0.00
+subject_21 task3_55i  59.29     0.00     58.15     58.15                     65                  -6.85                 1.14
+subject_18 task6_55e  22.59     0.00     17.27     17.27                     24                  -6.73                 5.32
+subject_30 task6_55e  32.87     0.28     30.45     30.17                     36                  -5.83                 2.42
+ subject_1 task3_55i  69.49     0.09     66.06     65.97                     70                  -4.03                 3.43
+ subject_9 task4_35e  67.73     0.00     63.73     63.73                     67                  -3.27                 4.00
+ subject_6 task3_55i 107.26     0.07    104.97    104.90                    108                  -3.10                 2.29
+subject_21 task4_35e  69.83     0.00     69.22     69.22                     66                   3.22                 0.61
+subject_24 task5_45e  53.25     0.00     53.25     53.25                     50                   3.25                 0.00
+subject_20 task3_55i  63.81     0.00     63.81     63.81                     60                   3.81                 0.00
+subject_30 task2_45i  57.56     0.69     57.56     56.87                     53                   3.87                 0.00
+subject_17 task3_55i  64.36     0.21     64.36     64.15                     60                   4.15                 0.00
+ subject_1 task4_35e  75.75     0.00     75.62     75.62                     70                   5.62                 0.13
+  saved: logs/rotation_activity_windows.csv
+
+====================================================================================================
+SWIFTIES: extract EMG + subject data once, then audit labels and durations
+====================================================================================================
+  extracting 381 EMG files ...
+    50/381
+    100/381
+    150/381
+    200/381
+    250/381
+    300/381
+    350/381
+  saved to Drive: /content/drive/MyDrive/fatigue_data/raw/SWIFTIES_EMG_and_SubjectData.zip 0.36 GB
+  SWIFTIES zip md5 (record this): 0d3145b382c6392303ac38f0e861b2b4
+
+  Task_Times.csv columns: ['Sub', 'Group', 'StSh25', 'StEl25', 'DySh25', 'DyEl25', 'StSh45', 'StEl45', 'DySh45', 'DyEl45']
+ Sub Group  StSh25  StEl25  DySh25  DyEl25  StSh45  StEl45  DySh45  DyEl45
+ 3.0     A    74.0   142.0    90.0    77.0    45.0    53.0    55.0    44.0
+ 4.0     A    90.0   150.0    90.0   105.0    40.0    65.0    58.0    57.0
+ 5.0     A    76.0   108.0    62.0    76.0    46.0    30.0    34.0    11.0
+ 6.0     A   153.0   151.0   135.0   152.0    50.0   101.0    92.0    99.0
+ 7.0     A    93.0   165.0    92.0    90.0    40.0    60.0    60.0    60.0
+
+  Forces_Sh.csv columns: ['Sub', 'ShMaxF1', 'ShMaxF2', 'ShF_Mean', 'Load_Sh25', 'SI_Sh25', 'Load_Sh45', 'SI_Sh45', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14']
+ Sub  ShMaxF1  ShMaxF2  ShF_Mean  Load_Sh25 SI_Sh25  Load_Sh45 SI_Sh45  Unnamed: 8  Unnamed: 9  Unnamed: 10  Unnamed: 11  Unnamed: 12  Unnamed: 13  Unnamed: 14
+   3    82.07    98.97     90.52        3.0   32.5%        5.0   54.2%         NaN         NaN          NaN          NaN          NaN          NaN          NaN
+   4    78.10    69.11     73.61        2.0   26.7%        4.0   53.3%         NaN         NaN          NaN          NaN          NaN          NaN          NaN
+   5    99.10    89.00     94.05        3.0   31.3%        5.0   52.2%         NaN         NaN          NaN          NaN          NaN          NaN          NaN
+
+  Forces_El.csv columns: ['Sub', 'ElMaxF1', 'ElMaxF2', 'ElFMean', 'Load_El25', 'SI_El25', 'Load_El45', 'SI_El45']
+ Sub  ElMaxF1  ElMaxF2  ElFMean  Load_El25 SI_El25  Load_El45 SI_El45
+   3   200.80    242.7   221.75        5.0   22.1%       10.0   44.2%
+   4    95.26    139.8   117.53        4.0   33.4%        7.5   62.6%
+   5   155.00    220.0   187.50        5.0   26.2%       10.0   52.3%
+
+  Personal_Info.csv columns: ['Sub', 'Sex', 'Age', 'Weight', 'Height', 'BMI', 'Fat', 'Muscle', 'VisceralFat', 'DomHand', 'InsolesSize', 'Exercise_Days', 'Exercise_Type', 'KSS']
+ Sub Sex  Age  Weight  Height  BMI  Fat  Muscle  VisceralFat DomHand  InsolesSize  Exercise_Days   Exercise_Type  KSS
+ 3.0   M 31.0    85.9    1.85 25.1 17.5    40.2          7.0       L         45.0            5.0 Cardio, Weights  3.0
+ 4.0   M 23.0    79.4    1.77 25.5 24.0    37.9          7.0       L         43.0            3.0          Cardio  5.0
+ 5.0   M 34.0    70.9    1.70 24.5 25.1    35.9          8.0       R         43.0            4.0         Walking  1.0
+
+  Borg file layout (StSh25): shape (17, 33); first column values: ['0', '5', '15', '30', '45', '60', '75', '90', '105', '120', '135', '150', '165', '180', 'nan', 'Borg_End_of_Task', 'Time_End_of_Task']
+  StSh25: non-numeric rows in first column: [nan, 'Borg_End_of_Task', 'Time_End_of_Task']
+  StSh45: non-numeric rows in first column: [nan, nan, 'Borg_End_of_Task', 'Time_End_of_Task']
+  DySh25: non-numeric rows in first column: [nan, 'Borg_End_of_Task', 'Time_End_of_Task']
+  DySh45: non-numeric rows in first column: [nan, 'Borg_End_of_Task', 'Time_End_of_Task']
+  StEl25: non-numeric rows in first column: [nan, 'Borg_End_of_Task', 'Time_End_of_Task']
+  StEl45: non-numeric rows in first column: [nan, 'Borg_End_of_Task', 'Time_End_of_Task']
+  DyEl25: non-numeric rows in first column: [nan, nan, 'Borg_End_of_Task', 'Time_End_of_Task']
+  DyEl45: non-numeric rows in first column: [nan, 'Borg_End_of_Task', 'Time_End_of_Task']
+
+  Borg problems found: 15
+  task subject  time_s  value               issue
+StSh45   Sub31     5.0  122.0   out of range 6-20
+StSh45   Sub31    10.0   15.0 decrease from 122.0
+DySh45   Sub18    30.0   51.0   out of range 6-20
+DySh45   Sub18    40.0   17.0  decrease from 51.0
+DySh45   Sub32    40.0  199.0   out of range 6-20
+DySh45   Sub32    50.0   20.0 decrease from 199.0
+StEl25   Sub29   105.0    8.0  decrease from 17.0
+DyEl25    Sub8    45.0    1.0   out of range 6-20
+DyEl25    Sub8    60.0  112.0   out of range 6-20
+DyEl25    Sub8    45.0    1.0  decrease from 10.0
+DyEl25    Sub8    75.0   13.0 decrease from 112.0
+DyEl45   Sub19    50.0  151.0   out of range 6-20
+DyEl45   Sub19    60.0   16.0 decrease from 151.0
+DyEl45   Sub28    50.0    1.0   out of range 6-20
+DyEl45   Sub28    50.0    1.0  decrease from 18.0
+
+  EMG task files present: 255 of 256; missing:
+subject   task
+   Sub7 StSh25
+  EMG time step (median over files): 0.0010000000000000009 | unique steps: [np.float64(0.001)]
+  EMG end time minus recorded endurance time (s): {'count': 0.0, 'mean': nan, 'std': nan, 'min': nan, '5%': nan, '50%': nan, '95%': nan, 'max': nan}
+  files where EMG is SHORTER than endurance by > 2 s:
+Empty DataFrame
+Columns: [subject, task, endurance_s, emg_t_end, emg_minus_endurance]
+Index: []
+  endurance time by task (median s): {'DyEl25': 110.5, 'DyEl45': 69.0, 'DySh25': 110.5, 'DySh45': 64.5, 'StEl25': 150.5, 'StEl45': 102.5, 'StSh25': 105.0, 'StSh45': 46.0}

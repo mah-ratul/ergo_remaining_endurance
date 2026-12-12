@@ -1,0 +1,79 @@
+Mounted at /content/drive
+E2 run at 2026-12-03T11:38:21.864260
+Settings: {"seed": 20261202, "feats": ["mnf", "log_fi", "log_rel_rms"], "windows": {"first20s": null, "first30pct": 0.3}, "min_T_20s": 25.0, "alphas": [0.1, 1.0, 10.0, 100.0, 1000.0], "n_boot_r2": 10000, "n_boot_rho": 2000, "min_points": 5}
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39
+Outcome: log endurance minus log of B2's out-of-subject prediction (personal deviation from the population model given task and load). Predictors: slope against time of each EMG feature per muscle.
+
+====================================================================================================
+ROTATION | trials 200 | subjects 34 | SD of personal deviation 0.309 (log scale)
+====================================================================================================
+
+  Window first20s: trials 198 | out-of-subject R2 from all EMG slopes +0.136 (95% CI -0.067 to +0.283) -> some information
+    penalties chosen: {100.0: 32, 10.0: 2}
+    single slopes with a 95% CI excluding zero: 7 of 18
+      upper_trapezius__mnf             rho +0.346 (95% CI +0.133 to +0.528), n = 198
+      upper_trapezius__log_fi          rho -0.345 (95% CI -0.532 to -0.121), n = 198
+      infraspinatus__log_fi            rho -0.315 (95% CI -0.478 to -0.126), n = 198
+      anterior_deltoid__mnf            rho +0.266 (95% CI +0.105 to +0.426), n = 198
+      anterior_deltoid__log_fi         rho -0.254 (95% CI -0.426 to -0.066), n = 198
+    comparison, self-report slope: rho -0.550 (95% CI -0.646 to -0.419), n = 198 | out-of-subject R2 +0.281 (95% CI +0.166 to +0.393)
+
+  Window first30pct: trials 199 | out-of-subject R2 from all EMG slopes +0.130 (95% CI -0.024 to +0.247) -> some information
+    penalties chosen: {10.0: 32, 100.0: 2}
+    single slopes with a 95% CI excluding zero: 6 of 18
+      infraspinatus__log_fi            rho -0.286 (95% CI -0.439 to -0.123), n = 199
+      infraspinatus__mnf               rho +0.250 (95% CI +0.100 to +0.391), n = 199
+      pectoralis_major__log_rel_rms    rho -0.205 (95% CI -0.366 to -0.027), n = 199
+      anterior_deltoid__log_fi         rho -0.201 (95% CI -0.380 to -0.022), n = 199
+      anterior_deltoid__log_rel_rms    rho -0.200 (95% CI -0.373 to -0.033), n = 199
+    comparison, self-report slope: rho -0.484 (95% CI -0.589 to -0.362), n = 192 | out-of-subject R2 +0.164 (95% CI +0.062 to +0.248)
+
+====================================================================================================
+SWIFTIES | trials 251 | subjects 32 | SD of personal deviation 0.371 (log scale)
+====================================================================================================
+
+  Window first20s: trials 250 | out-of-subject R2 from all EMG slopes -0.025 (95% CI -0.067 to +0.017) -> little information (R2 < 0.05)
+    penalties chosen: {1000.0: 25, 100.0: 7}
+    single slopes with a 95% CI excluding zero: 0 of 12
+      Bicep__mnf                       rho +0.131 (95% CI -0.045 to +0.306), n = 250
+      Bicep__log_fi                    rho -0.113 (95% CI -0.287 to +0.056), n = 250
+      Trap__mnf                        rho +0.097 (95% CI -0.013 to +0.211), n = 250
+      Tricep__log_fi                   rho -0.096 (95% CI -0.242 to +0.044), n = 250
+      Tricep__mnf                      rho +0.067 (95% CI -0.068 to +0.211), n = 250
+    comparison, self-report slope: rho -0.433 (95% CI -0.543 to -0.314), n = 250 | out-of-subject R2 +0.195 (95% CI +0.074 to +0.293)
+
+  Window first30pct: trials 250 | out-of-subject R2 from all EMG slopes +0.041 (95% CI -0.041 to +0.114) -> little information (R2 < 0.05)
+    penalties chosen: {1.0: 27, 10.0: 5}
+    single slopes with a 95% CI excluding zero: 3 of 12
+      Tricep__log_fi                   rho -0.190 (95% CI -0.360 to -0.032), n = 250
+      Trap__log_fi                     rho +0.173 (95% CI +0.009 to +0.327), n = 250
+      Trap__mnf                        rho -0.162 (95% CI -0.269 to -0.043), n = 250
+      Tricep__mnf                      rho +0.108 (95% CI -0.074 to +0.290), n = 250
+      Del__mnf                         rho -0.096 (95% CI -0.235 to +0.078), n = 250
+    comparison, self-report slope: rho -0.518 (95% CI -0.601 to -0.407), n = 250 | out-of-subject R2 +0.232 (95% CI +0.141 to +0.300)
+
+====================================================================================================
+CERQUEIRA | trials 116 | subjects 12 | SD of personal deviation 0.539 (log scale)
+====================================================================================================
+
+  Window first20s: trials 116 | out-of-subject R2 from all EMG slopes -0.018 (95% CI -0.053 to -0.001) -> little information (R2 < 0.05)
+    penalties chosen: {1000.0: 12}
+    single slopes with a 95% CI excluding zero: 1 of 12
+      biceps__mnf                      rho +0.154 (95% CI +0.024 to +0.292), n = 116
+      biceps__log_fi                   rho -0.134 (95% CI -0.328 to +0.080), n = 116
+      delt_med__mnf                    rho +0.116 (95% CI -0.129 to +0.346), n = 116
+      delt_med__log_fi                 rho -0.107 (95% CI -0.309 to +0.095), n = 116
+      delt_ant__mnf                    rho +0.106 (95% CI -0.066 to +0.256), n = 116
+
+  Window first30pct: trials 116 | out-of-subject R2 from all EMG slopes +0.071 (95% CI -0.046 to +0.181) -> some information
+    penalties chosen: {10.0: 9, 100.0: 3}
+    single slopes with a 95% CI excluding zero: 4 of 12
+      delt_med__log_fi                 rho -0.301 (95% CI -0.500 to -0.085), n = 116
+      delt_ant__log_fi                 rho -0.265 (95% CI -0.445 to -0.114), n = 116
+      delt_ant__mnf                    rho +0.254 (95% CI +0.073 to +0.462), n = 116
+      biceps__log_fi                   rho -0.205 (95% CI -0.363 to -0.015), n = 116
+      delt_med__mnf                    rho +0.191 (95% CI -0.045 to +0.419), n = 116
+
+saved: results/e2_feature_correlations.csv, e2_ridge.csv, e2_trial_slopes.csv.gz
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/e2_mechanism.txt

@@ -1,0 +1,306 @@
+Mounted at /content/drive
+Step 17 run at 2026-12-09T09:50:24.589283
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3
+
+====================================================================================================
+N22a  Out-of-sample (nested) choice of settings from the wider grid, Rotation
+====================================================================================================
+  code check (all 80 settings, subject-level MAE at 30% and 70% against n21b_grid.csv): largest difference 1.42e-14 s -> PASSED
+  M settings below the best M0 at both 30% (16.98 s) and 70% (9.92 s), all subjects: 1 of 75: M|R=0.0135|spec|k=128 (16.69, 9.85)
+  M settings: MAE at 30% from 15.19 to 101.78 s (median 16.78); at 70% from 9.85 to 156.35 s (median 25.89)
+  M0 settings: MAE at 30% from 16.98 to 17.09 s; at 70% from 9.92 to 11.67 s
+
+  criterion: subject-level MAE at 30% over the other 33 subjects
+    M settings chosen (folds): M|R=0.0135|all|k=32 (32), M|R=0.0135|spec_amp|k=32 (1), M|R=0.009|spec|k=8 (1)
+    M0 settings chosen (folds): M0|R=0.0135 (13), M0|R=0.0015 (12), M0|R=0.009 (9)
+    30%: M (nested) vs M0 (nested): 15.91 vs 17.67 s | mean difference -1.76 s (95% CI -3.56 to +0.04) | M (nested) better in 25/34 | p = 0.0036
+    30%: M (nested) vs B1: 15.91 vs 16.71 s | mean difference -0.80 s (95% CI -2.62 to +1.16) | M (nested) better in 20/34 | p = 0.1049
+    70%: M (nested) vs M0 (nested): 24.57 vs 10.97 s | mean difference +13.60 s (95% CI +0.40 to +35.82) | M (nested) better in 13/34 | p = 0.0594
+    70%: M (nested) vs B1: 24.57 vs 11.19 s | mean difference +13.38 s (95% CI +0.41 to +36.54) | M (nested) better in 12/34 | p = 0.0484
+
+  criterion: mean of subject-level MAE at 30% and 70% over the other 33 subjects
+    M settings chosen (folds): M|R=0.0135|all|k=128 (27), M|R=0.0135|spec|k=128 (6), M|R=0.0135|spec_amp|k=128 (1)
+    M0 settings chosen (folds): M0|R=0.0135 (34)
+    30%: M (nested) vs M0 (nested): 16.58 vs 16.98 s | mean difference -0.41 s (95% CI -0.85 to -0.03) | M (nested) better in 21/34 | p = 0.0570
+    30%: M (nested) vs B1: 16.58 vs 16.71 s | mean difference -0.14 s (95% CI -0.99 to +0.73) | M (nested) better in 20/34 | p = 0.3787
+    70%: M (nested) vs M0 (nested): 10.45 vs 9.92 s | mean difference +0.52 s (95% CI -0.57 to +2.25) | M (nested) better in 16/34 | p = 0.9194
+    70%: M (nested) vs B1: 10.45 vs 11.19 s | mean difference -0.74 s (95% CI -1.88 to +0.38) | M (nested) better in 21/34 | p = 0.0723
+
+====================================================================================================
+N22b  False discovery rates, completed
+====================================================================================================
+  code check (N21d recomputed from its inputs): 166 tests, largest q difference 5.1e-16 -> PASSED
+  Cerqueira E5, original against rechecked inputs (mean difference; p):
+    E5 vs M at frac_0.3: -14.745 -> -14.749 s; p 0.0049 -> 0.0049
+    E5 vs B4 at frac_0.3: -5.151 -> -5.158 s; p 0.0269 -> 0.0269
+    E5 vs B1 at frac_0.3: -11.637 -> -11.643 s; p 0.0923 -> 0.0923
+    E5 vs M at frac_0.7: -14.434 -> -14.434 s; p 0.3394 -> 0.3394
+    E5 vs B4 at frac_0.7: +2.298 -> +2.298 s; p 0.7910 -> 0.7910
+    E5 vs B1 at frac_0.7: -19.847 -> -19.847 s; p 0.1514 -> 0.1514
+
+  secondary: 9 tests, 2 with p < 0.05, 1 with q < 0.05
+source   dataset    test   effect      p      q
+   N12  swifties M vs B3  -7.5128 0.0001 0.0007
+   N12  rotation M vs B3  -3.6893 0.0408 0.1439
+   N12 cerqueira M vs B3 -32.7996 0.0640 0.1439
+   N12 cerqueira M vs B4   9.5909 0.0640 0.1439
+   N12  rotation M vs M0  -1.6558 0.1049 0.1889
+   N12  rotation M vs B4   0.6876 0.3342 0.4363
+   N12 cerqueira M vs M0  -4.5098 0.3394 0.4363
+   N12  swifties M vs B4   2.9404 0.3896 0.4383
+   N12  swifties M vs M0  -0.5288 0.9485 0.9485
+
+  exploratory: 165 tests, 71 with p < 0.05, 44 with q < 0.05
+    tests whose survival changed from N21d: 1
+ source  dataset                                test      p  q_n21d      q
+N21a(i) rotation rating>=18 rule vs B1, timely share 0.0139  0.0496 0.0509
+    N22a tests:
+                                                   test  effect      p      q
+    nested M vs nested M0 at frac_0.3, criterion mae_30 -1.7587 0.0036 0.0210
+           nested M vs B1 at frac_0.3, criterion mae_30 -0.8014 0.1049 0.2037
+    nested M vs nested M0 at frac_0.7, criterion mae_30 13.5974 0.0594 0.1289
+           nested M vs B1 at frac_0.7, criterion mae_30 13.3797 0.0484 0.1124
+nested M vs nested M0 at frac_0.3, criterion mean_30_70 -0.4075 0.0570 0.1255
+       nested M vs B1 at frac_0.3, criterion mean_30_70 -0.1385 0.3787 0.5049
+nested M vs nested M0 at frac_0.7, criterion mean_30_70  0.5239 0.9194 0.9601
+       nested M vs B1 at frac_0.7, criterion mean_30_70 -0.7406 0.0723 0.1492
+    extended family with E1: 174 tests, 46 with q < 0.05; E1 tests:
+  dataset                                                  test  effect      p  q_extended
+ rotation Spearman rho of gain (M0) with endurance misjudgement  0.1826 0.3014      0.4540
+ rotation Spearman rho of gain (B4) with endurance misjudgement  0.6620 0.0000      0.0004
+ rotation Spearman rho of gain (B1) with endurance misjudgement  0.1976 0.2627      0.4134
+ swifties Spearman rho of gain (M0) with endurance misjudgement  0.2815 0.1185      0.2335
+ swifties Spearman rho of gain (B4) with endurance misjudgement  0.7636 0.0000      0.0000
+ swifties Spearman rho of gain (B1) with endurance misjudgement  0.1880 0.3027      0.4540
+cerqueira Spearman rho of gain (M0) with endurance misjudgement -0.1888 0.5567      0.6590
+cerqueira Spearman rho of gain (B4) with endurance misjudgement  0.2587 0.4168      0.5412
+cerqueira Spearman rho of gain (B1) with endurance misjudgement  0.1608 0.6175      0.7069
+    tests whose survival differs between the family without and with E1: 0
+
+  sensitivity: 56 tests, 13 with p < 0.05, 5 with q < 0.05
+source   dataset                                  test   effect      p      q
+    S2  rotation                   B4 vs M at frac_0.7  -3.9917 0.0002 0.0118
+    S2  rotation                  B4 vs B1 at frac_0.7  -3.3325 0.0014 0.0268
+    S1  swifties                   B4 vs M at frac_0.7  -8.9382 0.0014 0.0268
+    S2  swifties                   B4 vs M at frac_0.7  -6.3073 0.0026 0.0308
+    S4  swifties              B4 (S4) vs M at frac_0.7  -8.6629 0.0028 0.0308
+    S2 cerqueira                  B4 vs B1 at frac_0.7 -33.0421 0.0068 0.0638
+    S1  rotation                   B4 vs M at frac_0.7  -4.6607 0.0118 0.0861
+    S7  swifties B3 under S7 vs B3 primary at frac_0.7  -1.5943 0.0132 0.0861
+    S2  rotation                  B4 vs B1 at frac_0.3  -2.2867 0.0138 0.0861
+    S1 cerqueira                   B4 vs M at frac_0.3  -9.5954 0.0210 0.1176
+    S1  rotation                  B4 vs B1 at frac_0.3  -2.0742 0.0249 0.1267
+    S2 cerqueira   M vs B1 at frac_0.3 (H1 comparison)  -4.0825 0.0342 0.1595
+    S7  swifties B3 under S7 vs B3 primary at frac_0.3  -2.7481 0.0498 0.2034
+    S2 cerqueira                   B4 vs M at frac_0.3   4.9897 0.0522 0.2034
+    S2  swifties                  B4 vs B1 at frac_0.7  -4.1125 0.0545 0.2034
+    S7 cerqueira B3 under S7 vs B3 primary at frac_0.7   7.7396 0.0640 0.2107
+    S2 cerqueira                   B4 vs M at frac_0.7 -19.0699 0.0640 0.2107
+    S2  rotation                   B4 vs M at frac_0.3  -1.4944 0.1049 0.3264
+    S1  swifties                  B4 vs B1 at frac_0.7  -3.5466 0.1195 0.3499
+    S1  rotation   M vs B1 at frac_0.3 (H1 comparison)  -1.6227 0.1250 0.3499
+    S1 cerqueira                  B4 vs B1 at frac_0.3 -10.2501 0.1514 0.3853
+    S7 cerqueira   M under S7 vs M primary at frac_0.3  -0.0809 0.1514 0.3853
+    S5  rotation   M vs B1 at frac_0.3 (H1 comparison)  -1.4863 0.1736 0.4152
+    S7  swifties   M under S7 vs M primary at frac_0.7  -0.0946 0.1838 0.4152
+    S4  swifties             B4 (S4) vs B1 at frac_0.7  -3.2794 0.1901 0.4152
+    S3  rotation   M vs B1 at frac_0.3 (H1 comparison)  -1.4449 0.2025 0.4152
+    S2  swifties                   B4 vs M at frac_0.3  -3.0754 0.2032 0.4152
+  S6lo  rotation   M vs B1 at frac_0.3 (H1 comparison)  -1.4134 0.2150 0.4152
+    S1  rotation                  B4 vs B1 at frac_0.7  -1.6948 0.2150 0.4152
+    S7 cerqueira   M under S7 vs M primary at frac_0.7  -0.3536 0.2334 0.4216
+    S1 cerqueira                  B4 vs B1 at frac_0.7 -17.3742 0.2334 0.4216
+  S6hi  rotation   M vs B1 at frac_0.3 (H1 comparison)  -1.3871 0.2556 0.4473
+    S7  rotation   M under S7 vs M primary at frac_0.3   2.0700 0.2652 0.4500
+    S1  swifties                   B4 vs M at frac_0.3  -3.2306 0.2781 0.4581
+    S2  rotation   M vs B1 at frac_0.3 (H1 comparison)  -0.7923 0.3258 0.5212
+    S4  swifties              B4 (S4) vs M at frac_0.3  -3.0081 0.3794 0.5902
+    S7  rotation          M under S7 vs B1 at frac_0.3   0.5872 0.4070 0.5934
+    S1  rotation                   B4 vs M at frac_0.3  -0.4515 0.4070 0.5934
+    S1  swifties                  B4 vs B1 at frac_0.3  -3.8115 0.4211 0.5934
+    S2 cerqueira                  B4 vs B1 at frac_0.3   0.9072 0.4238 0.5934
+    S3 cerqueira   M vs B1 at frac_0.3 (H1 comparison)   2.3567 0.4973 0.6793
+    S2  swifties                  B4 vs B1 at frac_0.3  -2.6551 0.5733 0.7644
+    S4  swifties             B4 (S4) vs B1 at frac_0.3  -3.2576 0.6247 0.8136
+    S2  swifties   M vs B1 at frac_0.3 (H1 comparison)   0.4202 0.6511 0.8287
+    S1  swifties   M vs B1 at frac_0.3 (H1 comparison)  -0.5809 0.6780 0.8437
+    S7 cerqueira          M under S7 vs B1 at frac_0.3   3.0249 0.7334 0.8738
+    S1 cerqueira                   B4 vs M at frac_0.7 -11.7635 0.7334 0.8738
+    S7  rotation   M under S7 vs M primary at frac_0.7   4.9667 0.7655 0.8931
+    S7 cerqueira B3 under S7 vs B3 primary at frac_0.3  -2.3586 0.7910 0.9040
+    S3  swifties   M vs B1 at frac_0.3 (H1 comparison)  -0.3058 0.8177 0.9136
+    S5  swifties   M vs B1 at frac_0.3 (H1 comparison)  -0.2495 0.8320 0.9136
+    S7  swifties          M under S7 vs B1 at frac_0.3  -0.2039 0.8754 0.9428
+    S7  swifties   M under S7 vs M primary at frac_0.3   0.0457 0.9192 0.9713
+    S1 cerqueira   M vs B1 at frac_0.3 (H1 comparison)  -0.6547 0.9697 0.9908
+    S7  rotation B3 under S7 vs B3 primary at frac_0.7  -0.6525 0.9731 0.9908
+    S7  rotation B3 under S7 vs B3 primary at frac_0.3  -0.0482 1.0000 1.0000
+
+====================================================================================================
+N22c  Descriptive analyses of Section 11
+====================================================================================================
+  endurance time by task (s), trials not excluded entirely:
+  dataset      task  n_trials  n_emg_evaluable  median_s  q25_s  q75_s  min_s  max_s  intensity_median
+ rotation task1_35i        34               33     111.0   91.8  139.2   53.0  250.0              35.0
+ rotation task2_45i        34               34      75.0   59.2   93.8   46.0  202.0              45.0
+ rotation task3_55i        33               32      61.0   54.0   78.0   30.0  210.0              55.0
+ rotation task4_35e        34               34      61.5   56.0   68.0   40.0  108.0              35.0
+ rotation task5_45e        34               34      51.5   44.2   58.0   30.0   78.0              45.0
+ rotation task6_55e        34               33      42.5   36.2   50.0   18.0   70.0              55.0
+ swifties    DyEl25        32               32     110.5   91.8  152.2   68.0  286.0              25.0
+ swifties    DyEl45        32               32      69.0   55.8   81.5   11.0  147.0              42.6
+ swifties    DySh25        32               32     110.5   91.5  146.2   52.0  241.0              23.6
+ swifties    DySh45        32               32      64.5   54.8   85.8   34.0  119.0              44.2
+ swifties    StEl25        32               30     150.5  125.2  193.5   81.0  462.0              25.0
+ swifties    StEl45        32               31     102.5   70.2  119.2   30.0  162.0              42.6
+ swifties    StSh25        32               30     105.0   78.8  135.0   55.0  183.0              23.6
+ swifties    StSh45        32               32      46.0   39.2   52.8   28.0  100.0              44.2
+cerqueira   trial_1        13                9     207.4  122.2  227.9  105.8  256.2               NaN
+cerqueira  trial_10        13               11     405.2  298.0  573.8  243.4  991.7               NaN
+cerqueira  trial_11        13                9     407.0  235.2  645.5  116.1 1489.4               NaN
+cerqueira  trial_12        13               10     334.6  293.4  619.5  157.2  880.5               NaN
+cerqueira   trial_2        13               11     125.7  115.9  140.7  108.6  315.3               NaN
+cerqueira   trial_3        13                9     225.2  142.4  418.5   70.4  846.0               NaN
+cerqueira   trial_4        13               10     253.9  174.4  308.4   88.8  702.5               NaN
+cerqueira   trial_5        13                8     261.3  219.7  345.4  179.1  492.3               NaN
+cerqueira   trial_6        13               10     284.4  222.8  329.8  202.1  437.8               NaN
+cerqueira   trial_7        13                9     112.9   99.5  123.5   78.2  206.6               NaN
+cerqueira   trial_8        13                9     126.8  104.4  162.1   64.1  225.0               NaN
+cerqueira   trial_9        13               11     425.8  326.2  803.9  167.2 1353.0               NaN
+
+  within-trial change of each EMG feature, last 10% minus first 10% of windows (EMG-evaluable trials):
+  dataset              muscle     feature      subset  n_trial_muscles  median_change  q25_change  q75_change  share_expected  median_within_trial_rho
+cerqueira              biceps      log_fi  all trials              116          0.053      -0.121       0.221           0.560                    0.069
+cerqueira              biceps      log_fi prime mover               18          0.181       0.038       0.333           0.833                    0.135
+cerqueira              biceps log_rel_rms  all trials              116          0.149      -0.058       0.414           0.681                    0.160
+cerqueira              biceps log_rel_rms prime mover               18          0.364       0.152       0.559           0.833                    0.395
+cerqueira              biceps         mdf  all trials              116         -5.857     -11.714       0.000           0.733                   -0.233
+cerqueira              biceps         mdf prime mover               18         -9.762     -15.863      -7.077           0.944                   -0.325
+cerqueira              biceps         mnf  all trials              116         -6.626     -13.650      -0.542           0.767                   -0.313
+cerqueira              biceps         mnf prime mover               18        -10.963     -17.154      -7.889           0.944                   -0.341
+cerqueira            delt_ant      log_fi  all trials              116          0.129       0.011       0.329           0.759                    0.247
+cerqueira            delt_ant      log_fi prime mover               42          0.056      -0.057       0.244           0.643                    0.154
+cerqueira            delt_ant log_rel_rms  all trials              116          0.175      -0.141       0.386           0.612                    0.117
+cerqueira            delt_ant log_rel_rms prime mover               42          0.111      -0.116       0.388           0.595                    0.045
+cerqueira            delt_ant         mdf  all trials              116         -7.809     -13.666      -1.952           0.810                   -0.325
+cerqueira            delt_ant         mdf prime mover               42         -9.762     -22.696      -2.440           0.810                   -0.345
+cerqueira            delt_ant         mnf  all trials              116         -9.007     -13.844      -4.045           0.905                   -0.419
+cerqueira            delt_ant         mnf prime mover               42         -9.666     -22.286      -2.748           0.881                   -0.392
+cerqueira            delt_med      log_fi  all trials              116          0.159       0.029       0.310           0.802                    0.313
+cerqueira            delt_med      log_fi prime mover               18          0.158       0.114       0.437           1.000                    0.307
+cerqueira            delt_med log_rel_rms  all trials              116          0.137      -0.140       0.382           0.638                    0.085
+cerqueira            delt_med log_rel_rms prime mover               18          0.084      -0.046       0.211           0.556                   -0.008
+cerqueira            delt_med         mdf  all trials              116         -8.786     -15.619      -3.905           0.853                   -0.375
+cerqueira            delt_med         mdf prime mover               18         -9.274     -13.178      -5.857           0.833                   -0.295
+cerqueira            delt_med         mnf  all trials              116         -9.852     -16.509      -4.178           0.931                   -0.425
+cerqueira            delt_med         mnf prime mover               18        -10.899     -19.965      -5.886           0.944                   -0.321
+cerqueira           delt_post      log_fi  all trials              116          0.090      -0.071       0.288           0.621                    0.151
+cerqueira           delt_post      log_fi prime mover               38         -0.016      -0.149       0.217           0.447                   -0.126
+cerqueira           delt_post log_rel_rms  all trials              116          0.108      -0.153       0.323           0.595                    0.072
+cerqueira           delt_post log_rel_rms prime mover               38          0.065      -0.152       0.211           0.553                    0.024
+cerqueira           delt_post         mdf  all trials              116         -4.393      -9.762      -1.708           0.793                   -0.242
+cerqueira           delt_post         mdf prime mover               38         -4.881      -9.762      -1.952           0.816                   -0.264
+cerqueira           delt_post         mnf  all trials              116         -6.360     -13.599      -1.112           0.819                   -0.296
+cerqueira           delt_post         mnf prime mover               38         -5.486     -12.228      -2.094           0.789                   -0.278
+ rotation    anterior_deltoid      log_fi  all trials              200          0.282       0.153       0.448           0.875                    0.664
+ rotation    anterior_deltoid log_rel_rms  all trials              200          0.487       0.178       0.806           0.840                    0.673
+ rotation    anterior_deltoid         mdf  all trials              200         -5.371     -11.719      -0.977           0.755                   -0.420
+ rotation    anterior_deltoid         mnf  all trials              200         -8.976     -15.287      -2.506           0.835                   -0.599
+ rotation       infraspinatus      log_fi  all trials              200          0.593       0.396       0.788           0.970                    0.880
+ rotation       infraspinatus      log_fi prime mover              101          0.647       0.498       0.877           0.970                    0.922
+ rotation       infraspinatus log_rel_rms  all trials              200          0.164      -0.032       0.410           0.715                    0.224
+ rotation       infraspinatus log_rel_rms prime mover              101         -0.004      -0.148       0.143           0.495                    0.020
+ rotation       infraspinatus         mdf  all trials              200        -17.578     -25.391     -11.719           0.930                   -0.787
+ rotation       infraspinatus         mdf prime mover              101        -21.484     -30.273     -15.625           0.970                   -0.883
+ rotation       infraspinatus         mnf  all trials              200        -21.449     -29.686     -13.492           0.965                   -0.853
+ rotation       infraspinatus         mnf prime mover              101        -26.374     -35.098     -18.839           0.970                   -0.927
+ rotation    latissimus_dorsi      log_fi  all trials              200          0.119      -0.016       0.245           0.720                    0.307
+ rotation    latissimus_dorsi log_rel_rms  all trials              200          0.190      -0.197       0.437           0.635                    0.253
+ rotation    latissimus_dorsi         mdf  all trials              200         -2.930      -9.766       1.953           0.630                   -0.271
+ rotation    latissimus_dorsi         mnf  all trials              200         -4.708     -10.988      -0.090           0.755                   -0.381
+ rotation    pectoralis_major      log_fi  all trials              200          0.184       0.003       0.374           0.755                    0.545
+ rotation    pectoralis_major      log_fi prime mover               99          0.325       0.189       0.449           0.980                    0.693
+ rotation    pectoralis_major log_rel_rms  all trials              200          0.254       0.078       0.480           0.870                    0.470
+ rotation    pectoralis_major log_rel_rms prime mover               99          0.451       0.267       0.729           0.939                    0.581
+ rotation    pectoralis_major         mdf  all trials              200         -3.906     -10.742       0.000           0.745                   -0.366
+ rotation    pectoralis_major         mdf prime mover               99         -2.930      -5.859      -0.977           0.818                   -0.360
+ rotation    pectoralis_major         mnf  all trials              200         -5.516     -10.968      -1.293           0.820                   -0.531
+ rotation    pectoralis_major         mnf prime mover               99         -5.275      -7.695      -3.080           0.960                   -0.566
+ rotation   posterior_deltoid      log_fi  all trials              200          0.185       0.064       0.400           0.795                    0.546
+ rotation   posterior_deltoid log_rel_rms  all trials              200          0.317       0.141       0.550           0.870                    0.494
+ rotation   posterior_deltoid         mdf  all trials              200         -4.395     -11.719       0.000           0.705                   -0.341
+ rotation   posterior_deltoid         mnf  all trials              200         -6.642     -16.337      -0.838           0.775                   -0.507
+ rotation     upper_trapezius      log_fi  all trials              200          0.414       0.249       0.585           0.905                    0.761
+ rotation     upper_trapezius log_rel_rms  all trials              200          0.352       0.154       0.531           0.895                    0.571
+ rotation     upper_trapezius         mdf  all trials              200        -11.719     -20.752      -1.953           0.795                   -0.595
+ rotation     upper_trapezius         mnf  all trials              200        -15.967     -26.600      -6.035           0.880                   -0.771
+ swifties               Bicep      log_fi  all trials              251          0.203       0.095       0.324           0.932                    0.481
+ swifties               Bicep      log_fi prime mover              125          0.203       0.102       0.329           0.936                    0.416
+ swifties               Bicep log_rel_rms  all trials              251          0.289       0.067       0.472           0.809                    0.463
+ swifties               Bicep log_rel_rms prime mover              125          0.322       0.136       0.454           0.840                    0.533
+ swifties               Bicep         mdf  all trials              251         -3.906      -7.812      -1.953           0.785                   -0.321
+ swifties               Bicep         mdf prime mover              125         -4.883      -9.766      -1.953           0.832                   -0.357
+ swifties               Bicep         mnf  all trials              251         -5.465      -8.772      -2.387           0.892                   -0.450
+ swifties               Bicep         mnf prime mover              125         -5.883      -9.195      -2.564           0.912                   -0.447
+ swifties                 Del      log_fi  all trials              251          0.326       0.161       0.538           0.948                    0.714
+ swifties                 Del      log_fi prime mover              126          0.511       0.368       0.721           1.000                    0.907
+ swifties                 Del log_rel_rms  all trials              251          0.204      -0.035       0.378           0.721                    0.365
+ swifties                 Del log_rel_rms prime mover              126          0.209       0.014       0.323           0.762                    0.394
+ swifties                 Del         mdf  all trials              251         -9.766     -15.625      -3.906           0.837                   -0.527
+ swifties                 Del         mdf prime mover              126        -15.625     -20.508     -11.719           0.976                   -0.752
+ swifties                 Del         mnf  all trials              251        -11.181     -18.661      -4.333           0.904                   -0.664
+ swifties                 Del         mnf prime mover              126        -17.907     -23.971     -13.080           1.000                   -0.851
+ swifties                Trap      log_fi  all trials              251          0.174       0.049       0.330           0.829                    0.561
+ swifties                Trap log_rel_rms  all trials              251          0.409       0.210       0.689           0.896                    0.683
+ swifties                Trap         mdf  all trials              251         -1.953      -5.859       1.953           0.606                   -0.193
+ swifties                Trap         mnf  all trials              251         -3.170      -8.273       0.386           0.709                   -0.362
+ swifties              Tricep      log_fi  all trials              251          0.329       0.177       0.486           0.904                    0.648
+ swifties              Tricep log_rel_rms  all trials              251          0.148      -0.017       0.278           0.729                    0.334
+ swifties              Tricep         mdf  all trials              251         -9.766     -16.602      -4.883           0.869                   -0.525
+ swifties              Tricep         mnf  all trials              251        -12.220     -18.506      -7.215           0.888                   -0.669
+cerqueira prime mover, pooled      log_fi prime mover              116          0.095      -0.068       0.349           0.664                    0.151
+cerqueira prime mover, pooled log_rel_rms prime mover              116          0.116      -0.099       0.352           0.612                    0.043
+cerqueira prime mover, pooled         mdf prime mover              116         -7.809     -13.910      -1.952           0.836                   -0.313
+cerqueira prime mover, pooled         mnf prime mover              116         -8.871     -16.981      -3.367           0.871                   -0.321
+ rotation prime mover, pooled      log_fi prime mover              200          0.464       0.306       0.678           0.975                    0.840
+ rotation prime mover, pooled log_rel_rms prime mover              200          0.184      -0.032       0.485           0.715                    0.282
+ rotation prime mover, pooled         mdf prime mover              200        -11.230     -21.484      -2.930           0.895                   -0.680
+ rotation prime mover, pooled         mnf prime mover              200        -11.378     -26.407      -4.995           0.965                   -0.813
+ swifties prime mover, pooled      log_fi prime mover              251          0.348       0.175       0.548           0.968                    0.710
+ swifties prime mover, pooled log_rel_rms prime mover              251          0.256       0.059       0.396           0.801                    0.454
+ swifties prime mover, pooled         mdf prime mover              251         -9.766     -16.602      -3.906           0.904                   -0.527
+ swifties prime mover, pooled         mnf prime mover              251        -11.002     -18.443      -5.401           0.956                   -0.639
+
+  Cerqueira, label end minus EMG end per subject (s):
+subject  n_trials  median_gap_s  max_gap_s  n_gap_over_2s
+     S1        12          2.90      10.15             12
+    S10        12          1.06       2.09              1
+    S11        12          1.16       1.62              0
+    S12        12          1.53     475.33              2
+    S13        12          1.44     126.50              2
+     S2        12          2.04       7.46              6
+     S3        12          1.94      90.72              5
+     S4        12          1.22       1.66              0
+     S5        12          1.02       1.57              0
+     S6        12          3.47     352.88              6
+     S7        12          1.10       1.33              0
+     S8        12          1.40     270.04              5
+     S9        12          1.22     271.13              1
+
+  settings selected (Rotation per fold; global setting marked):
+ dataset method                                          config  n_folds  global_setting
+rotation     B4                       {"R": 0.0045, "kappa": 1}       26            True
+rotation     B4                       {"R": 0.0045, "kappa": 4}        8           False
+rotation      M      {"R": 0.0045, "feats": "all", "kappa": 32}       26            True
+rotation      M {"R": 0.0045, "feats": "spec_amp", "kappa": 32}        3           False
+rotation      M      {"R": 0.0045, "feats": "spec", "kappa": 8}        2           False
+rotation      M     {"R": 0.0045, "feats": "spec", "kappa": 32}        2           False
+rotation      M      {"R": 0.0015, "feats": "spec", "kappa": 8}        1           False
+rotation     M0                                   {"R": 0.0045}       22            True
+rotation     M0                                   {"R": 0.0015}        9           False
+rotation     M0                                   {"R": 0.0005}        3           False
+
+Total 3.0 min
+saved: results/n22a_choices.csv, n22a_tests.csv, n22b_fdr.csv, n22c_endurance.csv, n22c_emg_trends.csv, n22c_cerqueira_gap.csv, n22c_settings.csv
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/step17.txt

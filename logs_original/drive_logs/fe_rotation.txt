@@ -1,0 +1,35 @@
+Rotation feature extraction run at 2026-12-02T19:48:29.669907
+Settings: {"seed": 20261202, "fs": 1000.0, "band": [20.0, 400.0], "band_order": 4, "notch_base": 50.0, "notch_q": 30.0, "win_s": 2.0, "step_s": 1.0, "baseline_s": 5.0, "welch_nperseg": 512, "welch_noverlap": 256, "quant_step_mV": 0.001, "lowres_rms_steps": 10, "rule_A_gap_s": 2.0, "exclude_entirely": [["subject_27", "task3_55i"]], "muscles": ["anterior_deltoid", "infraspinatus", "latissimus_dorsi", "pectoralis_major", "posterior_deltoid", "upper_trapezius"]}
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39
+
+  trials: 204; Borg values changed by cleaning: 0
+  processed 24/204 trials
+  processed 48/204 trials
+  processed 72/204 trials
+  processed 96/204 trials
+  processed 120/204 trials
+  processed 144/204 trials
+  processed 168/204 trials
+  processed 192/204 trials
+
+  SAMPLE CHECK (plan: 204 trials, 1 excluded entirely, 3 Rule A, 200 EMG-evaluable)
+   trials: 204 | excluded entirely: 1 | Rule A: 3 | EMG-evaluable: 200
+   Rule A trials: [['subject_10', 'task1_35i'], ['subject_21', 'task3_55i'], ['subject_30', 'task6_55e']]
+   windows: 14318 | in EMG-evaluable trials: 13992
+   low-resolution windows (any muscle RMS < 10 steps): 0.663
+     anterior_deltoid: share of windows with RMS < 10 steps 0.085
+     infraspinatus: share of windows with RMS < 10 steps 0.052
+     latissimus_dorsi: share of windows with RMS < 10 steps 0.136
+     pectoralis_major: share of windows with RMS < 10 steps 0.263
+     posterior_deltoid: share of windows with RMS < 10 steps 0.331
+     upper_trapezius: share of windows with RMS < 10 steps 0.097
+
+  SANITY CHECK: median within-trial Spearman correlation with elapsed time (expected: rel_rms > 0, mnf < 0, mdf < 0, log_fi > 0)
+    anterior_deltoid   rel_rms: +0.67 (85% positive) | mnf: -0.60 (13% positive) | mdf: -0.42 (20% positive) | log_fi: +0.66 (90% positive)
+    infraspinatus      rel_rms: +0.22 (71% positive) | mnf: -0.85 (2% positive) | mdf: -0.79 (5% positive) | log_fi: +0.88 (98% positive)
+    latissimus_dorsi   rel_rms: +0.25 (66% positive) | mnf: -0.38 (23% positive) | mdf: -0.27 (28% positive) | log_fi: +0.31 (72% positive)
+    pectoralis_major   rel_rms: +0.47 (86% positive) | mnf: -0.53 (16% positive) | mdf: -0.37 (16% positive) | log_fi: +0.55 (78% positive)
+    posterior_deltoid  rel_rms: +0.49 (88% positive) | mnf: -0.51 (16% positive) | mdf: -0.34 (22% positive) | log_fi: +0.55 (85% positive)
+    upper_trapezius    rel_rms: +0.57 (90% positive) | mnf: -0.77 (9% positive) | mdf: -0.59 (14% positive) | log_fi: +0.76 (93% positive)
+
+  saved: features/rotation_trials.csv (204 rows), features/rotation_windows.csv.gz (14318 rows, 44 columns)

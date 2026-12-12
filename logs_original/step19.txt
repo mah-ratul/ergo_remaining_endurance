@@ -1,0 +1,321 @@
+Step 19 run at 2026-12-11T15:07:47.158195
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39 | 2 CPU cores used | particles 2000
+
+====================================================================================================
+Code check: shared code on real Rotation fold 0, primary setting and stream
+====================================================================================================
+  426 of 426 steps matched, largest difference 5.68e-14 s -> PASSED
+
+====================================================================================================
+Simulation
+====================================================================================================
+  endurance, power law (S4, A, B, C): 34 people, 204 trials, median 74 s (IQR 56 to 102; range 26 to 208); at the 400-s limit 0
+                  25%    50%    75%   min    max
+task                                            
+external_30_40   60.0   76.0   88.0  38.0  181.0
+external_40_50   47.0   56.0   68.0  26.0  104.0
+external_50_60   38.0   46.0   57.0  26.0   78.0
+internal_30_40  102.0  118.0  147.0  59.0  208.0
+internal_40_50   78.0  100.0  124.0  55.0  167.0
+internal_50_60   62.0   74.0   86.0  31.0  155.0
+  endurance, three-compartment model (W, S1, S2, S3): 34 people, 204 trials, median 64 s (IQR 42 to 103; range 15 to 400); at the 400-s limit 2
+                  25%    50%    75%   min    max
+task                                            
+external_30_40   59.0   84.0  102.0  36.0  145.0
+external_40_50   39.0   49.0   58.0  28.0  111.0
+external_50_60   24.0   33.0   39.0  15.0   68.0
+internal_30_40  120.0  176.0  214.0  74.0  400.0
+internal_40_50   59.0   80.0  106.0  41.0  213.0
+internal_50_60   44.0   57.0   66.0  25.0  128.0
+  windows per scenario: W 17017, S1 17017, S2 17017, S3 17017, S4 16685, A 16685, B 16685, C 16685
+
+====================================================================================================
+Scenario W
+====================================================================================================
+  mean frequency of muscle ma, last 10% minus first 10% of windows: median -10.7 Hz, share negative 1.00
+  M: 34 folds computed, 0 resumed | 3.4 min
+  M_k8: 34 folds computed, 0 resumed | 3.5 min
+  M_k1: 34 folds computed, 0 resumed | 3.1 min
+  M0: 34 folds computed, 0 resumed | 0.5 min
+  B4: 34 folds computed, 0 resumed | 0.9 min
+  B1: 34 folds computed, 0 resumed | 0.1 min
+  coverage over all steps and mean width (s): M 0.888, 104; M_k8 0.884, 64; M_k1 0.892, 52; M0 0.889, 345; B4 0.872, 2266369062759346548637076682015317688320; B1 0.880, 259
+  subject-level MAE (s) by elapsed fraction:
+method          M   M_k8   M_k1     M0     B4     B1
+checkpoint                                          
+0.1         26.38  24.32  21.79  27.48  24.13  27.50
+0.2         22.95  18.48  14.85  27.32  18.41  27.33
+0.3         18.53  13.37   9.77  26.40  42.63  26.63
+0.4         14.85   9.83   7.22  24.23  51.67  25.32
+0.5         11.66   7.06   4.93  21.08  53.43  23.04
+0.6          9.41   5.17   3.73  17.18  53.88  19.39
+0.7          7.40   3.94   2.65  14.69  45.75  17.62
+0.8          5.57   2.89   2.30  16.56  37.20  19.34
+0.9          6.26   2.34   2.08  23.18  12.68  24.34
+  frac_0.3: M vs M0: 18.53 vs 26.40 s | mean difference -7.87 s (95% CI -11.91 to -4.61) | M better in 33/34 | p = 0.0000
+  frac_0.3: M vs B1: 18.53 vs 26.63 s | mean difference -8.10 s (95% CI -11.47 to -5.44) | M better in 34/34 | p = 0.0000
+  frac_0.3: M_k8 vs M0: 13.37 vs 26.40 s | mean difference -13.03 s (95% CI -18.86 to -8.35) | M_k8 better in 33/34 | p = 0.0000
+  frac_0.3: M_k1 vs M0: 9.77 vs 26.40 s | mean difference -16.63 s (95% CI -23.19 to -11.05) | M_k1 better in 32/34 | p = 0.0000
+  frac_0.3: B4 vs M0: 42.63 vs 26.40 s | mean difference +16.23 s (95% CI -4.75 to +51.72) | B4 better in 19/34 | p = 0.7742
+  frac_0.7: M vs M0: 7.40 vs 14.69 s | mean difference -7.29 s (95% CI -9.41 to -5.42) | M better in 34/34 | p = 0.0000
+  frac_0.7: M vs B1: 7.40 vs 17.62 s | mean difference -10.22 s (95% CI -12.98 to -7.80) | M better in 34/34 | p = 0.0000
+  frac_0.7: M_k8 vs M0: 3.94 vs 14.69 s | mean difference -10.74 s (95% CI -13.95 to -7.97) | M_k8 better in 33/34 | p = 0.0000
+  frac_0.7: M_k1 vs M0: 2.65 vs 14.69 s | mean difference -12.04 s (95% CI -15.62 to -8.86) | M_k1 better in 32/34 | p = 0.0000
+  frac_0.7: B4 vs M0: 45.75 vs 14.69 s | mean difference +31.06 s (95% CI +2.08 to +74.41) | B4 better in 14/34 | p = 0.0941
+
+====================================================================================================
+Scenario S1
+====================================================================================================
+  mean frequency of muscle ma, last 10% minus first 10% of windows: median -11.0 Hz, share negative 1.00
+  M: 34 folds computed, 0 resumed | 2.1 min
+  M_k8: 34 folds computed, 0 resumed | 2.6 min
+  M_k1: 34 folds computed, 0 resumed | 4.4 min
+  M0: 34 folds computed, 0 resumed | 0.5 min
+  B4: 34 folds computed, 0 resumed | 0.9 min
+  B1: 34 folds computed, 0 resumed | 0.1 min
+  coverage over all steps and mean width (s): M 0.884, 783395270505525667527457580080440683790336; M_k8 0.887, 76380289272341919859813091886752626841835536384; M_k1 0.877, 347905700262473356313790293529516260196352; M0 0.892, 326; B4 0.877, 3969276271953018009565689830606014251008; B1 0.880, 259
+  subject-level MAE (s) by elapsed fraction:
+method          M    M_k8    M_k1     M0     B4     B1
+checkpoint                                            
+0.1         25.45   20.54   59.48  27.49  24.29  27.50
+0.2         18.41   50.94  165.87  27.34  18.65  27.33
+0.3         30.48   86.81  234.91  26.43  42.66  26.63
+0.4         60.69  103.05  218.90  24.27  51.02  25.32
+0.5         69.45  105.32  168.21  21.13  53.32  23.04
+0.6         69.32   93.70  107.95  17.32  53.48  19.39
+0.7         63.54   75.56   78.08  14.55  44.36  17.62
+0.8         45.33   57.56   58.21  16.71  37.23  19.34
+0.9         16.80   18.95   14.72  23.30  12.59  24.34
+  frac_0.3: M vs M0: 30.48 vs 26.43 s | mean difference +4.05 s (95% CI -2.83 to +14.35) | M better in 12/34 | p = 0.0781
+  frac_0.3: M vs B1: 30.48 vs 26.63 s | mean difference +3.85 s (95% CI -3.12 to +14.37) | M better in 14/34 | p = 0.3258
+  frac_0.3: M_k8 vs M0: 86.81 vs 26.43 s | mean difference +60.38 s (95% CI +25.48 to +107.69) | M_k8 better in 0/34 | p = 0.0000
+  frac_0.3: M_k1 vs M0: 234.91 vs 26.43 s | mean difference +208.49 s (95% CI +133.32 to +292.72) | M_k1 better in 0/34 | p = 0.0000
+  frac_0.3: B4 vs M0: 42.66 vs 26.43 s | mean difference +16.23 s (95% CI -4.68 to +51.52) | B4 better in 17/34 | p = 0.8660
+  frac_0.7: M vs M0: 63.54 vs 14.55 s | mean difference +49.00 s (95% CI +13.27 to +99.77) | M better in 6/34 | p = 0.0000
+  frac_0.7: M vs B1: 63.54 vs 17.62 s | mean difference +45.92 s (95% CI +10.38 to +95.91) | M better in 7/34 | p = 0.0001
+  frac_0.7: M_k8 vs M0: 75.56 vs 14.55 s | mean difference +61.01 s (95% CI +20.17 to +115.45) | M_k8 better in 6/34 | p = 0.0000
+  frac_0.7: M_k1 vs M0: 78.08 vs 14.55 s | mean difference +63.54 s (95% CI +21.14 to +119.34) | M_k1 better in 6/34 | p = 0.0000
+  frac_0.7: B4 vs M0: 44.36 vs 14.55 s | mean difference +29.82 s (95% CI +1.94 to +71.46) | B4 better in 15/34 | p = 0.0842
+
+====================================================================================================
+Scenario S2
+====================================================================================================
+  mean frequency of muscle ma, last 10% minus first 10% of windows: median -10.2 Hz, share negative 1.00
+  M: 34 folds computed, 0 resumed | 2.4 min
+  M_k8: 34 folds computed, 0 resumed | 2.9 min
+  M_k1: 34 folds computed, 0 resumed | 4.6 min
+  M0: 34 folds computed, 0 resumed | 0.5 min
+  B4: 34 folds computed, 0 resumed | 0.9 min
+  B1: 34 folds computed, 0 resumed | 0.0 min
+  coverage over all steps and mean width (s): M 0.864, 293; M_k8 0.841, 11427588718075938816; M_k1 0.824, 1564577272189223436288; M0 0.892, 325; B4 0.874, 1808762194555917250088345303266849980416; B1 0.880, 259
+  subject-level MAE (s) by elapsed fraction:
+method          M   M_k8   M_k1     M0     B4     B1
+checkpoint                                          
+0.1         26.61  24.65  20.30  27.49  24.09  27.50
+0.2         22.68  18.69  30.51  27.32  18.52  27.33
+0.3         19.06  18.62  28.88  26.39  42.72  26.63
+0.4         17.94  26.60  34.18  24.31  51.72  25.32
+0.5         18.61  32.59  34.63  21.16  53.77  23.04
+0.6         19.41  32.34  34.11  17.27  53.60  19.39
+0.7         24.71  32.00  33.58  14.48  44.44  17.62
+0.8         24.87  30.86  32.38  16.47  37.27  19.34
+0.9         28.17  28.55  29.63  23.07  12.57  24.34
+  frac_0.3: M vs M0: 19.06 vs 26.39 s | mean difference -7.33 s (95% CI -12.43 to -3.69) | M better in 31/34 | p = 0.0000
+  frac_0.3: M vs B1: 19.06 vs 26.63 s | mean difference -7.57 s (95% CI -12.26 to -4.21) | M better in 31/34 | p = 0.0000
+  frac_0.3: M_k8 vs M0: 18.62 vs 26.39 s | mean difference -7.77 s (95% CI -12.31 to -3.66) | M_k8 better in 29/34 | p = 0.0001
+  frac_0.3: M_k1 vs M0: 28.88 vs 26.39 s | mean difference +2.49 s (95% CI -10.79 to +27.93) | M_k1 better in 24/34 | p = 0.1166
+  frac_0.3: B4 vs M0: 42.72 vs 26.39 s | mean difference +16.33 s (95% CI -4.75 to +50.39) | B4 better in 17/34 | p = 0.8527
+  frac_0.7: M vs M0: 24.71 vs 14.48 s | mean difference +10.22 s (95% CI -3.01 to +39.18) | M better in 17/34 | p = 0.5888
+  frac_0.7: M vs B1: 24.71 vs 17.62 s | mean difference +7.09 s (95% CI -5.93 to +35.20) | M better in 22/34 | p = 0.5097
+  frac_0.7: M_k8 vs M0: 32.00 vs 14.48 s | mean difference +17.52 s (95% CI -2.74 to +54.59) | M_k8 better in 19/34 | p = 0.5318
+  frac_0.7: M_k1 vs M0: 33.58 vs 14.48 s | mean difference +19.10 s (95% CI -2.11 to +56.10) | M_k1 better in 17/34 | p = 0.3787
+  frac_0.7: B4 vs M0: 44.44 vs 14.48 s | mean difference +29.95 s (95% CI +1.76 to +71.50) | B4 better in 15/34 | p = 0.0941
+
+====================================================================================================
+Scenario S3
+====================================================================================================
+  mean frequency of muscle ma, last 10% minus first 10% of windows: median -10.9 Hz, share negative 1.00
+  M: 34 folds computed, 0 resumed | 2.1 min
+  M_k8: 34 folds computed, 0 resumed | 2.3 min
+  M_k1: 34 folds computed, 0 resumed | 3.3 min
+  M0: 34 folds computed, 0 resumed | 0.5 min
+  B4: 34 folds computed, 0 resumed | 0.8 min
+  B1: 34 folds computed, 0 resumed | 0.1 min
+  coverage over all steps and mean width (s): M 0.887, 106; M_k8 0.890, 74; M_k1 0.895, 94; M0 0.889, 332; B4 0.876, 15025586935336879720740396104346480148480; B1 0.880, 259
+  subject-level MAE (s) by elapsed fraction:
+method          M   M_k8   M_k1     M0     B4     B1
+checkpoint                                          
+0.1         26.31  24.34  27.15  27.40  24.16  27.50
+0.2         22.81  19.28  23.84  27.25  18.40  27.33
+0.3         18.70  14.34  15.90  26.36  42.66  26.63
+0.4         15.23  11.11  10.44  24.31  52.45  25.32
+0.5         12.19   8.64   8.18  21.05  57.92  23.04
+0.6         10.15   7.22   6.51  17.28  53.46  19.39
+0.7          8.41   6.02   5.31  14.54  44.20  17.62
+0.8          6.64   4.97   4.61  16.63  37.16  19.34
+0.9          6.57   3.87   4.13  23.25  12.73  24.34
+  frac_0.3: M vs M0: 18.70 vs 26.36 s | mean difference -7.65 s (95% CI -11.93 to -4.12) | M better in 28/34 | p = 0.0000
+  frac_0.3: M vs B1: 18.70 vs 26.63 s | mean difference -7.93 s (95% CI -11.82 to -4.81) | M better in 33/34 | p = 0.0000
+  frac_0.3: M_k8 vs M0: 14.34 vs 26.36 s | mean difference -12.01 s (95% CI -18.56 to -6.48) | M_k8 better in 29/34 | p = 0.0000
+  frac_0.3: M_k1 vs M0: 15.90 vs 26.36 s | mean difference -10.46 s (95% CI -17.77 to -3.79) | M_k1 better in 24/34 | p = 0.0016
+  frac_0.3: B4 vs M0: 42.66 vs 26.36 s | mean difference +16.30 s (95% CI -4.72 to +51.73) | B4 better in 19/34 | p = 0.8132
+  frac_0.7: M vs M0: 8.41 vs 14.54 s | mean difference -6.14 s (95% CI -8.42 to -4.16) | M better in 32/34 | p = 0.0000
+  frac_0.7: M vs B1: 8.41 vs 17.62 s | mean difference -9.21 s (95% CI -11.88 to -6.81) | M better in 33/34 | p = 0.0000
+  frac_0.7: M_k8 vs M0: 6.02 vs 14.54 s | mean difference -8.53 s (95% CI -11.88 to -5.53) | M_k8 better in 30/34 | p = 0.0000
+  frac_0.7: M_k1 vs M0: 5.31 vs 14.54 s | mean difference -9.23 s (95% CI -13.00 to -5.84) | M_k1 better in 30/34 | p = 0.0000
+  frac_0.7: B4 vs M0: 44.20 vs 14.54 s | mean difference +29.66 s (95% CI +1.93 to +72.38) | B4 better in 14/34 | p = 0.0941
+
+====================================================================================================
+Scenario S4
+====================================================================================================
+  mean frequency of muscle ma, last 10% minus first 10% of windows: median -10.8 Hz, share negative 1.00
+  M: 34 folds computed, 0 resumed | 2.3 min
+  M_k8: 34 folds computed, 0 resumed | 2.5 min
+  M_k1: 34 folds computed, 0 resumed | 3.1 min
+  M0: 34 folds computed, 0 resumed | 0.5 min
+  B4: 34 folds computed, 0 resumed | 1.0 min
+  B1: 34 folds computed, 0 resumed | 0.1 min
+  coverage over all steps and mean width (s): M 0.867, 67; M_k8 0.884, 44; M_k1 0.894, 35; M0 0.875, 125; B4 0.888, 72; B1 0.886, 125
+  subject-level MAE (s) by elapsed fraction:
+method          M   M_k8   M_k1     M0     B4     B1
+checkpoint                                          
+0.1         20.17  19.64  17.35  20.41  20.58  20.34
+0.2         19.18  17.10  14.24  20.41  16.83  20.34
+0.3         17.18  13.36   9.97  20.34  14.60  20.28
+0.4         14.92  10.12   6.83  19.86  14.49  19.86
+0.5         12.59   7.57   4.92  18.58  15.27  18.86
+0.6         10.09   5.49   3.73  16.41  14.23  16.52
+0.7          8.04   4.14   3.01  13.95  12.03  13.87
+0.8          6.21   3.21   2.49  12.70   9.41  13.58
+0.9          5.90   2.43   2.08  15.26   6.73  16.66
+  frac_0.3: M vs M0: 17.18 vs 20.34 s | mean difference -3.16 s (95% CI -4.70 to -1.84) | M better in 31/34 | p = 0.0000
+  frac_0.3: M vs B1: 17.18 vs 20.28 s | mean difference -3.10 s (95% CI -4.62 to -1.77) | M better in 29/34 | p = 0.0000
+  frac_0.3: M_k8 vs M0: 13.36 vs 20.34 s | mean difference -6.98 s (95% CI -9.95 to -4.20) | M_k8 better in 31/34 | p = 0.0000
+  frac_0.3: M_k1 vs M0: 9.97 vs 20.34 s | mean difference -10.37 s (95% CI -15.18 to -6.06) | M_k1 better in 29/34 | p = 0.0000
+  frac_0.3: B4 vs M0: 14.60 vs 20.34 s | mean difference -5.73 s (95% CI -10.09 to -1.92) | B4 better in 24/34 | p = 0.0026
+  frac_0.7: M vs M0: 8.04 vs 13.95 s | mean difference -5.92 s (95% CI -7.07 to -4.82) | M better in 34/34 | p = 0.0000
+  frac_0.7: M vs B1: 8.04 vs 13.87 s | mean difference -5.83 s (95% CI -7.16 to -4.54) | M better in 32/34 | p = 0.0000
+  frac_0.7: M_k8 vs M0: 4.14 vs 13.95 s | mean difference -9.82 s (95% CI -12.21 to -7.62) | M_k8 better in 34/34 | p = 0.0000
+  frac_0.7: M_k1 vs M0: 3.01 vs 13.95 s | mean difference -10.95 s (95% CI -13.97 to -8.28) | M_k1 better in 34/34 | p = 0.0000
+  frac_0.7: B4 vs M0: 12.03 vs 13.95 s | mean difference -1.93 s (95% CI -5.40 to +1.57) | B4 better in 18/34 | p = 0.4265
+
+====================================================================================================
+Scenario A
+====================================================================================================
+  mean frequency of muscle ma, last 10% minus first 10% of windows: median -10.9 Hz, share negative 1.00
+  M: 34 folds computed, 0 resumed | 2.5 min
+  M_k8: 34 folds computed, 0 resumed | 3.1 min
+  M_k1: 34 folds computed, 0 resumed | 5.7 min
+  M0: 34 folds computed, 0 resumed | 0.6 min
+  B4: 34 folds computed, 0 resumed | 0.9 min
+  B1: 34 folds computed, 0 resumed | 0.1 min
+  coverage over all steps and mean width (s): M 0.880, 119; M_k8 0.866, 185; M_k1 0.864, 798031767199; M0 0.880, 125; B4 0.888, 72; B1 0.886, 125
+  subject-level MAE (s) by elapsed fraction:
+method          M   M_k8   M_k1     M0     B4     B1
+checkpoint                                          
+0.1         20.00  18.66  19.12  20.35  20.54  20.34
+0.2         18.29  16.52  45.35  20.35  16.68  20.34
+0.3         16.25  22.27  83.76  20.28  14.44  20.28
+0.4         16.39  32.10  94.07  19.78  14.36  19.86
+0.5         18.27  36.47  79.86  18.50  15.21  18.86
+0.6         19.81  35.25  60.58  16.38  14.17  16.52
+0.7         19.17  29.76  41.23  13.97  12.06  13.87
+0.8         17.17  23.45  28.47  12.74   9.47  13.58
+0.9         14.26  17.03  19.86  15.32   6.75  16.66
+  frac_0.3: M vs M0: 16.25 vs 20.28 s | mean difference -4.03 s (95% CI -7.21 to -1.18) | M better in 19/34 | p = 0.0669
+  frac_0.3: M vs B1: 16.25 vs 20.28 s | mean difference -4.03 s (95% CI -7.26 to -1.20) | M better in 17/34 | p = 0.0669
+  frac_0.3: M_k8 vs M0: 22.27 vs 20.28 s | mean difference +1.99 s (95% CI -3.87 to +6.94) | M_k8 better in 9/34 | p = 0.0874
+  frac_0.3: M_k1 vs M0: 83.76 vs 20.28 s | mean difference +63.48 s (95% CI +44.95 to +85.48) | M_k1 better in 1/34 | p = 0.0000
+  frac_0.3: B4 vs M0: 14.44 vs 20.28 s | mean difference -5.84 s (95% CI -10.18 to -2.06) | B4 better in 24/34 | p = 0.0017
+  frac_0.7: M vs M0: 19.17 vs 13.97 s | mean difference +5.21 s (95% CI +1.07 to +9.62) | M better in 12/34 | p = 0.0238
+  frac_0.7: M vs B1: 19.17 vs 13.87 s | mean difference +5.30 s (95% CI +1.67 to +9.30) | M better in 14/34 | p = 0.0091
+  frac_0.7: M_k8 vs M0: 29.76 vs 13.97 s | mean difference +15.79 s (95% CI +7.79 to +24.94) | M_k8 better in 10/34 | p = 0.0003
+  frac_0.7: M_k1 vs M0: 41.23 vs 13.97 s | mean difference +27.26 s (95% CI +13.84 to +44.32) | M_k1 better in 11/34 | p = 0.0002
+  frac_0.7: B4 vs M0: 12.06 vs 13.97 s | mean difference -1.91 s (95% CI -5.41 to +1.48) | B4 better in 18/34 | p = 0.4365
+
+====================================================================================================
+Scenario B
+====================================================================================================
+  mean frequency of muscle ma, last 10% minus first 10% of windows: median -11.9 Hz, share negative 0.97
+  M: 34 folds computed, 0 resumed | 2.2 min
+  M_k8: 34 folds computed, 0 resumed | 2.3 min
+  M_k1: 34 folds computed, 0 resumed | 3.8 min
+  M0: 34 folds computed, 0 resumed | 0.6 min
+  B4: 34 folds computed, 0 resumed | 0.9 min
+  B1: 34 folds computed, 0 resumed | 0.1 min
+  coverage over all steps and mean width (s): M 0.881, 118; M_k8 0.887, 131; M_k1 0.885, 380; M0 0.877, 125; B4 0.888, 73; B1 0.886, 125
+  subject-level MAE (s) by elapsed fraction:
+method          M   M_k8   M_k1     M0     B4     B1
+checkpoint                                          
+0.1         20.37  20.29  20.21  20.31  20.58  20.34
+0.2         20.01  19.07  22.09  20.31  16.85  20.34
+0.3         19.19  17.34  34.14  20.23  14.59  20.28
+0.4         18.02  17.21  48.35  19.75  14.48  19.86
+0.5         16.87  18.39  57.58  18.48  15.27  18.86
+0.6         15.65  19.81  57.28  16.30  14.17  16.52
+0.7         14.38  19.12  43.60  13.84  12.06  13.87
+0.8         13.58  17.46  32.51  12.69   9.46  13.58
+0.9         14.64  15.46  22.79  15.35   6.69  16.66
+  frac_0.3: M vs M0: 19.19 vs 20.23 s | mean difference -1.05 s (95% CI -1.87 to -0.28) | M better in 21/34 | p = 0.0216
+  frac_0.3: M vs B1: 19.19 vs 20.28 s | mean difference -1.09 s (95% CI -2.08 to -0.14) | M better in 21/34 | p = 0.0216
+  frac_0.3: M_k8 vs M0: 17.34 vs 20.23 s | mean difference -2.89 s (95% CI -5.38 to -0.66) | M_k8 better in 20/34 | p = 0.0328
+  frac_0.3: M_k1 vs M0: 34.14 vs 20.23 s | mean difference +13.91 s (95% CI +6.04 to +22.77) | M_k1 better in 4/34 | p = 0.0000
+  frac_0.3: B4 vs M0: 14.59 vs 20.23 s | mean difference -5.65 s (95% CI -10.02 to -1.85) | B4 better in 24/34 | p = 0.0032
+  frac_0.7: M vs M0: 14.38 vs 13.84 s | mean difference +0.55 s (95% CI -0.48 to +1.63) | M better in 16/34 | p = 0.3342
+  frac_0.7: M vs B1: 14.38 vs 13.87 s | mean difference +0.51 s (95% CI -0.80 to +1.88) | M better in 12/34 | p = 0.1965
+  frac_0.7: M_k8 vs M0: 19.12 vs 13.84 s | mean difference +5.28 s (95% CI +1.53 to +9.41) | M_k8 better in 9/34 | p = 0.0049
+  frac_0.7: M_k1 vs M0: 43.60 vs 13.84 s | mean difference +29.76 s (95% CI +17.01 to +45.41) | M_k1 better in 6/34 | p = 0.0000
+  frac_0.7: B4 vs M0: 12.06 vs 13.84 s | mean difference -1.78 s (95% CI -5.33 to +1.63) | B4 better in 16/34 | p = 0.5542
+
+====================================================================================================
+Scenario C
+====================================================================================================
+  mean frequency of muscle ma, last 10% minus first 10% of windows: median -8.4 Hz, share negative 1.00
+  M: 34 folds computed, 0 resumed | 2.7 min
+  M_k8: 34 folds computed, 0 resumed | 3.6 min
+  M_k1: 34 folds computed, 0 resumed | 6.2 min
+  M0: 34 folds computed, 0 resumed | 0.5 min
+  B4: 34 folds computed, 0 resumed | 0.9 min
+  B1: 34 folds computed, 0 resumed | 0.1 min
+  coverage over all steps and mean width (s): M 0.886, 164; M_k8 0.887, 939; M_k1 0.891, 3591728412486078994317312; M0 0.878, 124; B4 0.888, 73; B1 0.886, 125
+  subject-level MAE (s) by elapsed fraction:
+method          M   M_k8   M_k1     M0     B4     B1
+checkpoint                                          
+0.1         20.35  20.34  20.91  20.37  20.59  20.34
+0.2         19.85  19.49  25.67  20.37  16.82  20.34
+0.3         19.33  20.56  32.70  20.29  14.53  20.28
+0.4         19.65  23.62  38.52  19.79  14.56  19.86
+0.5         20.85  27.64  43.38  18.52  15.42  18.86
+0.6         21.50  29.69  43.98  16.33  14.27  16.52
+0.7         21.78  30.58  42.42  13.90  12.12  13.87
+0.8         21.20  29.77  39.91  12.71   9.50  13.58
+0.9         20.73  28.32  36.97  15.35   6.79  16.66
+  frac_0.3: M vs M0: 19.33 vs 20.29 s | mean difference -0.96 s (95% CI -2.09 to +0.12) | M better in 19/34 | p = 0.1087
+  frac_0.3: M vs B1: 19.33 vs 20.28 s | mean difference -0.95 s (95% CI -2.13 to +0.21) | M better in 21/34 | p = 0.0907
+  frac_0.3: M_k8 vs M0: 20.56 vs 20.29 s | mean difference +0.27 s (95% CI -2.32 to +2.77) | M_k8 better in 12/34 | p = 0.5429
+  frac_0.3: M_k1 vs M0: 32.70 vs 20.29 s | mean difference +12.41 s (95% CI +6.66 to +18.19) | M_k1 better in 6/34 | p = 0.0001
+  frac_0.3: B4 vs M0: 14.53 vs 20.29 s | mean difference -5.77 s (95% CI -10.19 to -1.88) | B4 better in 23/34 | p = 0.0026
+  frac_0.7: M vs M0: 21.78 vs 13.90 s | mean difference +7.88 s (95% CI +5.92 to +9.92) | M better in 0/34 | p = 0.0000
+  frac_0.7: M vs B1: 21.78 vs 13.87 s | mean difference +7.91 s (95% CI +5.77 to +10.09) | M better in 1/34 | p = 0.0000
+  frac_0.7: M_k8 vs M0: 30.58 vs 13.90 s | mean difference +16.68 s (95% CI +12.97 to +20.65) | M_k8 better in 0/34 | p = 0.0000
+  frac_0.7: M_k1 vs M0: 42.42 vs 13.90 s | mean difference +28.52 s (95% CI +21.84 to +35.74) | M_k1 better in 0/34 | p = 0.0000
+  frac_0.7: B4 vs M0: 12.12 vs 13.90 s | mean difference -1.78 s (95% CI -5.45 to +1.63) | B4 better in 16/34 | p = 0.5542
+
+====================================================================================================
+Interpretation rules (addendum N24)
+====================================================================================================
+  (a0) scenario W, M at kappa 1 better than M0 at 30% and 70% with CIs below zero: yes; its coverage 0.892 -> implementation behaves correctly
+  (a) scenario A, M better than M0 at 30% and 70% with CIs below zero: no
+      M at kappa 8 better than M0 at both with CIs below zero: no
+  (c) scenario C, spurious EMG benefit (CI below zero at 30% or 70%): no; harm (CI above zero): frac_0.7
+  (d) coverage of every method in every scenario within 0.85 to 0.95: no; outside: S2 M_k8 0.841, S2 M_k1 0.824
+  (f) M minus M0 at 70% (mean difference, s; 95% CI), each method, by scenario:
+      M     W -7.3 (-9.4 to -5.4) | S1 +49.0 (+13.3 to +99.8) | S2 +10.2 (-3.0 to +39.2) | S3 -6.1 (-8.4 to -4.2) | S4 -5.9 (-7.1 to -4.8) | A +5.2 (+1.1 to +9.6) | B +0.5 (-0.5 to +1.6) | C +7.9 (+5.9 to +9.9)
+      M_k8  W -10.7 (-13.9 to -8.0) | S1 +61.0 (+20.2 to +115.4) | S2 +17.5 (-2.7 to +54.6) | S3 -8.5 (-11.9 to -5.5) | S4 -9.8 (-12.2 to -7.6) | A +15.8 (+7.8 to +24.9) | B +5.3 (+1.5 to +9.4) | C +16.7 (+13.0 to +20.6)
+      M_k1  W -12.0 (-15.6 to -8.9) | S1 +63.5 (+21.1 to +119.3) | S2 +19.1 (-2.1 to +56.1) | S3 -9.2 (-13.0 to -5.8) | S4 -10.9 (-14.0 to -8.3) | A +27.3 (+13.8 to +44.3) | B +29.8 (+17.0 to +45.4) | C +28.5 (+21.8 to +35.7)
+  (e) B4 better than M0 at 70% with CI below zero in every scenario: no
+
+Total 98.8 min
+saved: results/n24_truth.csv, n24_predictions_{W,S1,S2,S3,S4,A,B,C}.csv.gz, n24_curves.csv, n24_coverage.csv, n24_tests.csv
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/step19.txt

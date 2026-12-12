@@ -1,0 +1,73 @@
+{
+ "Rotation": {
+  "record": 8415066,
+  "files": {
+   "WSD4FEDSRM.zip": {
+    "size": 392734892,
+    "checksum": "md5:1e5d9db1a0e3a53a4ef27bcd4464b60a"
+   }
+  }
+ },
+ "SWIFTIES": {
+  "record": 15172815,
+  "files": {
+   "Subject_Data.zip": {
+    "size": 24943,
+    "checksum": "md5:bafd0fbb504317975ab009fb5425f2eb"
+   },
+   "FolderOrganisation.jpg": {
+    "size": 206009,
+    "checksum": "md5:b8ad05b6ed06b14ce9d704791e0a9de9"
+   },
+   "MC_MarkerPlacement.jpg": {
+    "size": 83562,
+    "checksum": "md5:24ca264ca08eb9837cf8c5cbeb56d6a2"
+   },
+   "SensorDataSummary.xlsx": {
+    "size": 16014,
+    "checksum": "md5:b2699777056061d3307261e22b3ddb52"
+   },
+   "README.txt": {
+    "size": 4562,
+    "checksum": "md5:9bf99ce032e839ed6823be0446b96ed5"
+   },
+   "Sensor_Data.zip": {
+    "size": 23571527628,
+    "checksum": "md5:6a29192232b45d1f59ef16cf45c09145"
+   },
+   "EMGPlacement.png": {
+    "size": 156002,
+    "checksum": "md5:e8d52862b263f409a820fc2568296dcc"
+   },
+   "description.txt": {
+    "size": 23564,
+    "checksum": "md5:014899519e44e65e3a30d85817aa4f5d"
+   }
+  }
+ },
+ "Cerqueira": {
+  "record": 14182446,
+  "files": {
+   "self_perceived_fatigue_index.zip": {
+    "size": 5140559,
+    "checksum": "md5:3352c990b2baf2246cfa7b331e52607a"
+   },
+   "Metadata.xlsx": {
+    "size": 10910,
+    "checksum": "md5:83a4063583715bb6af927273c56e2879"
+   },
+   "code.ipynb": {
+    "size": 21304,
+    "checksum": "md5:92d7ccf08100ae9ea0108076afece098"
+   },
+   "protocol.xlsx": {
+    "size": 1094424,
+    "checksum": "md5:1da11ab1e8211615c7d2e9bf73e9cad4"
+   },
+   "sEMG_data.zip": {
+    "size": 3299567337,
+    "checksum": "md5:ea7338b95543ada98b1ddc65d4b6aabc"
+   }
+  }
+ }
+}

@@ -1,0 +1,586 @@
+Peek 2 run at 2026-12-02T16:39:42.684145
+
+====================================================================================================
+ROTATION: key small files, conditions, one EMG file
+====================================================================================================
+  [README.txt] 55 lines in total; first 55:
+    # WSD4FEDSRM (Wearable sensor data for fatigue estimation during shoulder rotation movements) 
+    
+    The present study was financially supported by Science Foundation Ireland under Grant number 16/RC/3918 (CONFIRM) which is co-funded under the European Regional Development Fund.
+    
+    
+    ### LICENSE
+    
+    This work is licensed under the Creative Commons Attribution 4.0 International License. 
+    To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+    
+    Please cite the following work for the attribution text:
+    "paper citation"
+    
+    
+    ### DESCRIPTION
+    
+    The dataset comprises a collection of many data types during shoulder internal rotation (IR), and external rotation (ER) exercises from 34 participants, including demographic information, 
+    anthropometric measurements, maximum voluntary isometric contraction (MVIC) force measurements, inertial measuring unit (IMU) data, surface electromyography (EMG) data, 
+    photoplethysmogram (PPG) data, as well as measurements from the Borg rating of perceived exertion (RPE) scale and the Karolinska sleepiness scale (KSS).
+    
+     Please refer to the description.txt file for detailed information. 
+    
+    
+    ### INCLUDED FILES
+    
+    -README.txt: this .txt file.
+    -description.txt: properties of the dataset. 
+    -MVIC force data folder: 'MVIC force data'.
+      The folder includes one file named 'MVIC_force_data.csv'
+    -Borg RPE scale data folder: 'Borg data'.
+      The folder includes one file named 'borg_data.csv'
+    -KSS data folder: 'KSS data'.
+      The folder includes one file named 'KSS_data.csv'
+    -Demographic and anthropometric data folder: 'Demographic and anthropometric data'.
+      The folder consist of six .csv files named:
+      *‘body_composition.csv’
+      *‘breadth.csv’ 
+      *‘circumference.csv’
+      *‘demographic.csv’
+      *‘depth.csv’
+      *‘length .csv’
+    -EMG, IMU and PPG data folder: 'EMG, IMU and PPG data'
+      The main folder consist of 10 subfolders named:
+      *‘30–40% external rotation’ 
+      *‘40–50% external rotation’ 
+      *‘50–60% external rotation’ 
+      *‘30–40% internal rotation’ 
+      *‘40–50% internal rotation’ 
+      *‘50–60% internal rotation’ 
+      *‘MVIC force external rotation first’ 
+      *‘MVIC force external rotation second’ 
+      *‘MVIC force internal rotation first’ 
+      *‘MVIC force external rotation first’  
+    
+    
+  [description.txt] 300 lines in total; first 200:
+    # WSD4FEDSRM (Wearable sensor data for fatigue estimation during shoulder rotation movements) 
+    
+    This research was funded by Science Foundation Ireland under Grant number 16/RC/3918 (CONFIRM) which is co-funded under the European Regional Development Fund.
+    
+    
+    #### Abstract
+    
+    This data set was obtained using wearable sensors during a fatigue protocol involving dynamic shoulder internal rotation (IR) and external rotation (ER) movements. 
+    Thirty-four healthy volunteers performed shoulder IR and ER movements with 30-40%, 40-50%, and 50-60% of maximal voluntary isometric contraction (MVIC) force until 
+    reaching maximal effort on the Borg rating of perceived exertion (RPE) scale. The dataset comprises a collection of many data types, including demographic information, 
+    anthropometric measurements, MVIC force measurements, inertial measuring unit (IMU) data, surface electromyography (EMG) data, photoplethysmogram (PPG) data from wearable 
+    sensors, as well as measurements from the Borg RPE scale data and the Karolinska sleepiness scale (KSS) data. This detailed dataset offers valuable insights into fatigue assessment, 
+    enabling the development of fatigue detection algorithms and investigating human biomechanical characteristics during a fatigue protocol involving IR and ER shoulder motions.
+     
+    
+    #### Database Instructions:
+    
+    ### Inclusion criteria
+    •	Over the age of 18 years old
+    •	No musculoskeletal disorders
+    •	English speaking
+    •	Capacity to consent
+    
+    
+    ### Participants Information
+    
+    subject	        sex	age	height(cm)   dominant_hand
+    subject_1	female	31	165	     right
+    subject_2	female	23	163	     left
+    subject_3	male	26	183	     right
+    subject_4	male	25	188          right
+    subject_5	female	21	168	     right
+    subject_6	male	26	192	     right
+    subject_7	male	29	178	     right
+    subject_8	male	29	180	     right
+    subject_9	male	26	180	     left
+    subject_10	male	23	175	     right
+    subject_11	female	23	165	     right
+    subject_12	female	28	159	     right
+    subject_13	female	23	165	     right
+    subject_14	female	26	155	     right
+    subject_15	male	26	177	     right
+    subject_16	male	32	174	     right
+    subject_17	male	33	172	     right
+    subject_18	male	28	182	     right
+    subject_19	male 	29	161	     right
+    subject_20	male	27	180	     right
+    subject_21	female	21	167	     right
+    subject_22	male	26	195	     right
+    subject_23	female	23	174	     right
+    subject_24	male	28	180	     right
+    subject_25	male	21	175	     right
+    subject_26	male	26	180	     right
+    subject_27	male	31	195	     right
+    subject_28	female	20	170	     right
+    subject_29	male	35	170	     right
+    subject_30	male	29	172	     right
+    subject_31	male	20	182	     right
+    subject_32	female	32	164	     right
+    subject_33	male	21	177	     right
+    subject_34	male	29	186	     right
+    
+    
+    ### Measurement tools 
+    
+    -Surface EMG system (BTS FREEEMG 300, BTS Bioengineering, Italy) was used to record muscle electrical activity with a sampling frequency of 1000 Hz during MVIC force tests and shoulder IR and ER exercises.
+     EMG sensors are located on the anterior deltoid, infraspinatus, posterior deltoid, upper trapezius, and latissimus dorsi muscles on the dominant side of the body.
+    
+    -IMU system (MTw Awinda, Xsens Technologies B.V., Enschede, The Netherlands) was used to record accelerometer, gyroscope, and magnetometer data with a sampling frequency of 100 Hz during MVIC force tests and shoulder IR and ER exercises.
+     IMU sensors are located on the hand, forearm, upper arm, shoulder, sternum, and pelvis on the dominant side of the body.
+    
+    -PPG finger clip sensor (Biosignals Plux, Portugal) was used to record volumetric changes in blood circulation with a sampling frequency of 200 Hz during shoulder IR and ER exercises.
+     PPG sensor is located on the non-dominant index finger.
+    
+    -The Borg RPE scale was used to evaluate how easy or difficult a task is and how exhausted participants are when executing tasks at 10-second intervals during the shoulder IR and ER exercises.
+    
+    -KSS was administered to participants at the very beginning and end of the measurements in order to evaluate their sleepiness.
+    
+    
+    ### File naming conventions
+    
+    -README.txt file
+    
+    
+    -description.txt file
+    
+    
+    -MVIC force data folder: 'MVIC force data'.
+     The folder includes one file named 'MVIC_force_data.csv'
+    
+     The ‘MVIC_force_data.csv’ includes:
+    
+     ‘IR_MVIC_1_(N)’:       shoulder IR MVIC force first measurement.
+     ‘IR_MVIC_2_ (N)’:      shoulder IR MVIC force second measurement.
+     ‘IR_MVIC_mean_(N)’:    mean of first and second shoulder IR MVIC force.
+     ‘ER_MVIC_1_(N)’:       shoulder ER MVIC force first measurement. 
+     ‘ER_MVIC_2_ (N)’:      shoulder ER MVIC force second measurement.
+     ‘ER_MVIC_mean_(N)’:    mean of first and second shoulder ER MVIC force.
+    
+    -Borg RPE scale data folder: 'Borg data'.
+     The folder includes one file named 'borg_data.csv'
+    
+     The ‘borg_data.csv’ includes (each subject's Borg RPE scale values during each exercise are given in this .csv file):
+    
+     ‘task_order’:             the sequence and load of the tasks 
+                               To ensure a clear understanding for the reader, the task sequence does not correspond to the order in which the subject executed them 
+                               (group one, two, and three); instead, it maintains an unvarying order.
+         task1_35i:                 the shoulder IR exercise performed with a load in the 30-40% range of MVIC force.
+         task2_45i:                 the shoulder IR exercise performed with a load in the 40-50% range of MVIC force.
+         task3_55i:                 the shoulder IR exercise performed with a load in the 50-60% range of MVIC force.
+         task4_35e:                 the shoulder ER exercise performed with a load in the 30-40% range of MVIC force.
+         task5_45e:                 the shoulder ER exercise performed with a load in the 40-50% range of MVIC force.
+         task6_55e:                 the shoulder ER exercise performed with a load in the 50-60% range of MVIC force.
+     ‘before_task’:            the level of difficulty perceived by the participants before the exercises.
+     ‘10_sec’:                 the participants' difficulty level at 10 seconds after the commencement of the exercise.
+     ‘20_sec’:                 the participants' difficulty level at 20 seconds after the commencement of the exercise.
+      .
+      .
+      .
+      .
+      .
+     ‘250_sec’:                the participants' difficulty level at 250 seconds after the commencement of the exercise.
+     ‘end_of_trial’:           the participants reached the level of 20 on the Borg RPE scale.
+     ‘length_of_trial_(sec)’:  the duration of each exercise.
+    
+    
+    -KSS data folder: 'KSS data'.
+     The folder includes one file named 'KSS_data.csv'
+     
+     The ‘KSS_data.csv’ includes (each subject's KSS values during each exercise are given in this .csv file):
+     
+     ‘KSS_before’:              KSS scores before the exercises.
+     ‘KSS_after’:               KSS scores at the very end of the exercises. 
+    
+    
+    -demographic_anthropometric_data folder: The demographic and anthropometric measurements of the participants are provided in this folder. 
+     Folder consist of six .csv files: ‘body_composition’, ‘breadth’,‘circumference’, ‘demographic’, ‘depth’ and ‘length’.
+    
+    
+     ‘demographic.csv’ file includes:
+    
+      ‘date’:                                          date of the measurements (dd/mm/aaaa) 
+      ‘time’:                                          the time of the measurements (24-hour clock).
+      ‘group’:                                         the order of the exercises.
+          Group	  Task order
+          Group one:	  IR 30-40%, IR 40-50%, IR 50-60%, ER 30-40%, ER 40-50%, and ER 50-60%
+          Group two:	  ER 50-60%, ER 40-50%, ER 30-40%, IR 50-60%, IR 40-50%, and IR 30-40%
+          Group three:  IR 50-60%, ER 50-60%, IR 40-50%, ER 40-50%, IR 30-40%, and ER 30-40%
+      ‘age’:                                           the age of the participants.
+      ‘height(cm)’:                                    the height of the participants.
+      ‘sex’:                                           the gender of the participants. 
+      ‘dominant_hand’:                                 the dominant hand of the participants. 
+      ‘what_kind_of_exercise_do_you_participate_in?’:  information about the type of exercises they engage in.
+      ‘how_often_do_you_exercise_per_week?’:           information about the frequency with which they perform these exercises during the week.
+    
+    
+     ‘body_composition.csv’ file includes:
+    
+      ‘mass(kg)’:      the body weight of the participants.  
+      ‘body_fat%’:     the body fat ratio of the participants.
+      ‘muscle%’:       the skeletal muscle mass of the participants.
+      ‘visceral_fat’:  the visceral fat of the participants.
+      ‘BMI(kg/m²)’:    the body mass index values of the participants.
+    
+    
+     ‘length.csv’ file includes:
+    
+      ‘upperarm_l_(cm)’:    the upper arm length of participants.
+      ‘forearm_l_(cm)’:     the forearm length of participants.
+      ‘hand_l_(cm)’:        the hand length of participants.
+      ‘palmar_l_(cm)’:      the palmar length of participants.
+    
+    
+     ‘circumference.csv’ file includes:
+    
+      ‘upper_arm_mid_c_(cm)’:        the upper arm middle point circumference of participants. 
+      ‘upper_arm_tense _c_(cm)’:     the upper arm tense circumference of participants.
+      ‘upper_arm_distal_c_(cm)’:     the upper arm distal circumference of participants.
+      ‘upper_arm_proximal_c_(cm)’:   the upper arm proximal circumference of participants.
+      ‘forearm_mid_c_(cm)’:          the forearm middle point circumference of participants.    
+      ‘forearm_distal_c_(cm)’:       the forearm distal circumference of participants.    
+      ‘forearm_proximal_c_(cm)’:     the forearm proximal circumference
+      ‘hand_c_(cm)’:                 the hand circumference of participants.
+    
+    
+     ‘breadth.csv’ file includes:
+    
+      ‘upper_arm_mid_b_(cm)’:        the upper arm middle point breadth of participants.  
+      ‘upper_arm_ditsal_b_(cm)':     the upper arm distal breadth of participants. 
+      ‘upper_arm_proximal_b_(cm)’:   the upper arm proximal breadth of participants. 
+      ‘forearm_mid_b_(cm)’:          the forearm middle point breadth of participants.
+      ‘forearm_ditsal_b_(cm)’:       the forearm distal breadth of participants.
+      ‘forearm_proximal_b_(cm)’:     the forearm proximal breadth of participants.
+      ‘hand_b_(cm)’:                 the hand breadth of participants.
+    
+    
+     ‘depth.csv’ file includes:     
+     
+      ‘upper_arm_mid_d_(cm)’:         the upper arm middle point depth of participants.  
+      ‘upper_arm_ditsal_d_(cm)’:      the upper arm distal depth of participants.  
+
+  [WSD4FEDSRM/Borg data/borg_data.csv] shape (204, 30)
+      subject task_order  before_task  10_sec  20_sec  30_sec  40_sec  50_sec  60_sec  70_sec  80_sec  90_sec  100_sec  110_sec  120_sec   130_sec   140_sec  150_sec   160_sec   170_sec   180_sec   190_sec   200_sec   210_sec   220_sec  230_sec   240_sec   250_sec   end_of_trial  length_of_trial_(sec)
+0   subject_1  task1_35i            6       9    10.0    11.0    13.0    15.0    17.0    18.0    18.0    19.0     19.0      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                    105
+1         NaN  task2_45i            6       9    10.0    11.0    13.0    16.0    18.0    19.0     NaN     NaN      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     76
+2         NaN  task3_55i            6      11    12.0    14.0    16.0    18.0    19.0     NaN     NaN     NaN      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     70
+3         NaN  task4_35e            6       9    10.0    13.0    15.0    18.0    19.0     NaN     NaN     NaN      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     70
+4         NaN  task5_45e            6      11    14.0    17.0    19.0    19.0    19.0     NaN     NaN     NaN      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     64
+5         NaN  task6_55e            6      11    13.0    15.0    19.0     NaN     NaN     NaN     NaN     NaN      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     48
+6   subject_2  task1_35i            6       7     8.0    10.0    11.0    11.0    13.0    14.0    15.0    16.0     17.0     18.0      19.0      19.0     19.0      19.0       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                    163
+7         NaN  task2_45i            6       8    10.0    11.0    12.0    14.0    15.0    17.0    19.0    19.0      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     98
+8         NaN  task3_55i            6       8    11.0    13.0    14.0    16.0    19.0    19.0     NaN     NaN      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     76
+9         NaN  task4_35e            6       7     9.0    10.0    11.0    13.0    14.0    16.0    19.0    19.0     19.0      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                    108
+10        NaN  task5_45e            6       8    10.0    12.0    14.0    17.0    18.0    19.0     NaN     NaN      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     78
+11        NaN  task6_55e            6       8    10.0    12.0    15.0    17.0    19.0     NaN     NaN     NaN      NaN      NaN       NaN       NaN      NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN      NaN       NaN       NaN       NaN            20                     70
+  Borg columns: ['subject', 'task_order', 'before_task', '10_sec', '20_sec', '30_sec', '40_sec', '50_sec', '60_sec', '70_sec', '80_sec', '90_sec', '100_sec', '110_sec', '120_sec ', '130_sec ', '140_sec', '150_sec ', '160_sec ', '170_sec ', '180_sec ', '190_sec ', '200_sec ', '210_sec ', '220_sec', '230_sec ', '240_sec ', '250_sec ', 'end_of_trial', 'length_of_trial_(sec)']
+
+  [WSD4FEDSRM/Demographic and antropometric data/body_composition.csv] shape (34, 6)
+       subject  mass(kg)  body_fat%  muscle%  visceral_fat  BMI(kg/m2)
+0    subject_1      56.8       27.2     30.7             3        20.9
+1    subject_2      55.9       32.1     26.8             3        21.1
+2    subject_3      80.7       27.9     33.9             7        24.1
+3    subject_4      88.0       20.9     38.7             6        24.9
+4    subject_5      51.1       20.9     32.5             2        18.2
+5    subject_6      83.5       15.4     41.3             4        22.7
+6    subject_7      91.7       31.4     32.9            11        28.9
+7    subject_8      83.5       21.5     38.5             8        25.8
+8    subject_9      84.2       23.3     37.8             8        26.0
+9   subject_10      72.4       21.6     39.2             6        23.6
+10  subject_11      55.1       30.6     27.0             3        20.2
+11  subject_12      56.0       33.8     26.6             4        22.2
+
+  [WSD4FEDSRM/Demographic and antropometric data/breadth.csv] shape (34, 8)
+       subject  upper_arm_mid_b_(cm)  upper_arm_ditsal_b_(cm)  upper_arm_proximal_b_(cm)  forearm_mid_b_(cm) forearm_ditsal_b_(cm)  forearm_proximal_b_(cm)  hand_b_(cm)
+0    subject_1                  7.36                     6.89                       6.94                6.85                  5.01                     6.49         7.62
+1    subject_2                  6.91                     6.17                       7.07                5.97                  4.76                     5.89         6.68
+2    subject_3                  9.00                     7.05                       8.95                7.04                  5.96                     7.34         8.01
+3    subject_4                 10.90                     7.37                      10.90                7.79                  6.13                     7.31         9.59
+4    subject_5                  6.75                     6.15                       7.26                6.05                  5.13                     6.13         7.71
+5    subject_6                  8.23                     6.84                       9.88                7.41                  6,25                     7.13         9.10
+6    subject_7                  9.06                     7.80                      10.22                7.69                  6.25                     7.65         8.75
+7    subject_8                 11.27                    12.30                       8.71                8.55                  6.21                     7.97         9.20
+8    subject_9                  8.36                     7.19                       9.32                7.06                  5.87                     7.28         8.29
+9   subject_10                  8.06                     6.48                       8.98                6.95                   5.8                     6.50         8.24
+10  subject_11                  7.47                     5.84                       8.01                6.37                  5.57                     5.80         7.51
+11  subject_12                  6.62                     6.05                       7.99                6.36                  4.72                     6.15         7.45
+
+  [WSD4FEDSRM/Demographic and antropometric data/circumference.csv] shape (34, 9)
+       subject  upper_arm_mid_c_(cm)  upper_arm_tense_c_(cm)  upper_arm_ditsal_c_(cm)  upper_arm_proximal_c_(cm)  forearm_mid_c_(cm)  forearm_ditsal_c_(cm)  forearm_proximal_c_(cm)  hand_c_(cm)
+0    subject_1                  25.3                    26.4                     23.5                       23.2                27.3                   15.7                     24.0         19.2
+1    subject_2                  25.0                    26.5                     22.3                       26.0                23.0                   15.0                     23.2         19.3
+2    subject_3                  30.3                    32.5                     26.0                       30.6                25.9                   17.0                     26.5         20.8
+3    subject_4                  33.0                    35.1                     28.0                       36.8                29.5                   18.6                     30.4         25.0
+4    subject_5                  23.0                    25.5                     21.0                       24.1                23.0                   15.0                     23.0         19.0
+5    subject_6                  28.3                    31.6                     25.0                       32.5                28.0                   18.0                     18.2         23.0
+6    subject_7                  30.0                    32.7                     27.1                       33.0                28.0                   20.0                     28.0         23.4
+7    subject_8                  35.0                    39.0                     30.0                       38.3                30.3                   18.0                     29.4         22.6
+8    subject_9                  33.0                    35.2                     27.1                       34.5                29.0                   17.5                     28.0         22.5
+9   subject_10                  29.7                    33.4                     26.0                       30.3                26.0                   17.2                     26.3         21.6
+10  subject_11                  26.6                    28.0                     23.4                       29.2                24.1                   16.0                     24.0         20.0
+11  subject_12                  26.2                    27.3                     22.5                       29.0                22.1                   14.2                     22.6         19.0
+
+  [WSD4FEDSRM/Demographic and antropometric data/demographic.csv] shape (34, 10)
+       subject         date   time  group  age  height(cm)     sex dominant_hand what_kind_of_exercise_do_you_partake_in?   how_often_do_you_exercise_a_week? 
+0    subject_1  15/05/2023'  09:30      1   31         165  female         right                                   fitness                                   3
+1    subject_2  15/05/2023'  09:30      1   23         163  female          left                                     rugby                                   3
+2    subject_3  16/05/2023'  10:00      2   26         183    male         right                                   running                                   2
+3    subject_4  17/05/2023'  10:00      2   25         188    male         right                                  handball                                   3
+4    subject_5  17/05/2023'  14:30      2   21         168  female         right                                   running                                   1
+5    subject_6  18/05/2023'  09:30      3   26         192    male         right                                volleyball                                   4
+6    subject_7  18/05/2023'  14:30      3   29         178    male         right                                     rugby                                   1
+7    subject_8  19/05/2023'  14:30      3   29         180    male         right                                   fitness                                   3
+8    subject_9  23/05/2023'  08:00      3   26         180    male          left                          running, fitness                                   5
+9   subject_10  23/05/2023'  14:30      3   23         175    male         right                                   running                                   2
+10  subject_11  24/05/2023'  09:00      3   23         165  female         right                                   fitness                                   2
+11  subject_12  24/05/2023'  15:00      3   28         159  female         right                                      none                                   0
+
+  [WSD4FEDSRM/Demographic and antropometric data/depth.csv] shape (34, 8)
+       subject  upper_arm_mid_d_(cm)  upper_arm_ditsal_d_(cm)  upper_arm_proximal_d_(cm)  forearm_mid_d_(cm) forearm_ditsal_d_(cm)  forearm_proximal_d_(cm)  hand_d_(cm)
+0    subject_1                  6.93                     6.55                       5.85                7.33                   3.5                     6.61         2.85
+1    subject_2                  6.74                     6.08                       8.11                6.89                  3.05                     7.01         3.32
+2    subject_3                  7.83                     8.36                       9.61                7.44                  3.95                     8.41         3.43
+3    subject_4                  9.32                     9.15                      10.43                9.21                  4.61                    10.08         4.00
+4    subject_5                  6.25                     6.30                       7.13                6.79                  3.72                     6.71         3.00
+5    subject_6                  9.08                     8.12                       9.64                8.81                  4.58                     9.27         4.00
+6    subject_7                  8.27                     8.00                       9.49                8.43                  4.83                     8.70         3.57
+7    subject_8                  9.16                     9.69                      10.61                9.58                  4.32                     9.71         3.99
+8    subject_9                  9.40                     8.74                      10.03                8.76                  4.63                     8.87         3.72
+9   subject_10                  7.88                     7.81                       8.89                8.07                   4.2                     8.65         3.37
+10  subject_11                  7.27                     6.49                       8.89                6.78                  3.57                     7.43         3.02
+11  subject_12                  7.82                     6.19                       8.11                6.91                   3.7                     6.76         2.71
+
+  [WSD4FEDSRM/Demographic and antropometric data/length.csv] shape (34, 5)
+       subject  upperarm_l_(cm)  forearm_l_(cm)  hand_l_(cm)  palmar_I_(cm)
+0    subject_1             37.0            29.0         17.0            9.0
+1    subject_2             32.0            24.0         16.5           10.0
+2    subject_3             37.5            28.0         18.5           10.5
+3    subject_4             39.0            29.1         20.3           12.2
+4    subject_5             36.0            24.4         17.5           10.0
+5    subject_6             39.0            29.0         20.0           11.6
+6    subject_7             37.0            28.0         20.0           11.5
+7    subject_8             39.0            28.1         20.0           12.3
+8    subject_9             38.0            29.0         19.2           11.5
+9   subject_10             38.0            26.0         19.0           10.7
+10  subject_11             35.3            25.1         17.6           10.3
+11  subject_12             34.5            25.3         16.3            9.5
+
+  [WSD4FEDSRM/KSS data/KSS_data.csv] shape (34, 3)
+       subject  KSS_before  KSS_after
+0    subject_1           2          2
+1    subject_2           4          4
+2    subject_3           5          5
+3    subject_4           6          5
+4    subject_5           3          3
+5    subject_6           5          5
+6    subject_7           4          6
+7    subject_8           7          2
+8    subject_9           6          6
+9   subject_10           4          5
+10  subject_11           5          5
+11  subject_12           5          7
+
+  [WSD4FEDSRM/MVIC force data/MVIC_force_data.csv] shape (34, 7)
+       subject  IR_MVIC_1_(N)  IR_MVIC_2_ (N)  IR_MVIC_mean_(N)  ER_MVIC_1_(N)  ER_MVIC_2_ (N)  ER_MVIC_mean_(N)
+0    subject_1           75.0            77.5              76.3           72.5            67.5              70.0
+1    subject_2           52.5            52.5              52.5           35.0            35.0              35.0
+2    subject_3           62.5            75.0              68.8           67.5            67.5              67.5
+3    subject_4          110.0           112.5             111.3           75.0            75.0              75.0
+4    subject_5           50.0            50.0              50.0           57.5            47.5              52.5
+5    subject_6           82.5            70.0              76.3           88.5            75.0              81.8
+6    subject_7           75.0            68.5              71.8           75.0            65.0              70.0
+7    subject_8          122.5           117.5             120.0          130.0           105.0             117.5
+8    subject_9           95.0           100.0              97.5           92.5            82.5              87.5
+9   subject_10          100.0           100.0             100.0           80.0            82.5              81.3
+10  subject_11           52.5            65.0              58.8           60.0            62.5              61.3
+11  subject_12           72.5            65.0              68.8           60.0            60.0              60.0
+
+  Conditions (folder) -> number of subject folders:
+    "30-40_ external rotation": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "30-40_ internal rotation": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "40-50_ external rotation": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "40-50_ internal rotation": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "50-60_ external rotation": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "50-60_ internal rotation": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "MVIC force external rotation first": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "MVIC force external rotation second": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "MVIC force internal rotation first": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+    "MVIC force internal rotation second": 34 -> ['Subject 1', 'Subject 2', 'Subject 3'] ... ['Subject 33', 'Subject 34']
+
+  [WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/anterior_deltoid.csv] 75751 lines in total; first 6:
+    EMG(mV)
+    -0.001
+    -0.002
+    -0.004
+    -0.005
+    -0.003
+    columns ['EMG(mV)'], rows 75750
+    describe:
+           count      mean       std   min    25%    50%    75%    max
+EMG(mV)  75750.0 -0.000014  0.022362 -0.43 -0.008 -0.001  0.007  0.319
+    if 1000 Hz with no time column: duration = 75.8 s
+
+  [WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 1/EMG data/anterior_deltoid.csv] 8811 lines in total; first 6:
+    EMG(mV)
+    0.001
+    -0.001
+    -0.0
+    0.001
+    -0.002
+    columns ['EMG(mV)'], rows 8810
+    describe:
+          count      mean       std    min    25%    50%    75%    max
+EMG(mV)  8810.0 -0.000032  0.036671 -0.229 -0.006 -0.001  0.005  0.333
+    if 1000 Hz with no time column: duration = 8.8 s
+
+  [WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/PPG data/ppg.csv] columns ['PPG(Volt)'], rows 15150
+
+  [WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Upper arm/acc_upper_arm.csv] columns ['acc_x(m/s^2)', 'acc_y(m/s^2)', 'acc_z(m/s^2)'], rows 7575
+
+====================================================================================================
+CERQUEIRA: protocol (all rows), one label zip, smallest EMG zip
+====================================================================================================
+  [protocol.xlsx sheet Folha1] shape (20, 5)
+                                                                                       1                 2                     4    5                        8
+2                                                                      Trial Description               NaN                   NaN  NaN  Uniarticular movements:
+4                                                                                  Trial     Movement Type       Agonist muscle   NaN                      NaN
+5                                                                                      1  uni-articular *     R DELTOID ANTERIOR  NaN                      NaN
+6                                                                                      2  uni-articular *     L DELTOID ANTERIOR  NaN                      NaN
+7                                                                                      3  uni-articular *    R DELTOID POSTERIOR  NaN                      NaN
+8                                                                                      4  uni-articular *    L DELTOID POSTERIOR  NaN                      NaN
+9                                                                                      5  uni-articular *       R BICEPS BRACHII  NaN                      NaN
+10                                                                                     6  uni-articular *       L BICEPS BRACHII  NaN                      NaN
+11                                                                                     7  uni-articular *       R DELTOID MEDIUS  NaN                      NaN
+12                                                                                     8  uni-articular *       L DELTOID MEDIUS  NaN                      NaN
+13                                                                                     9       Complex **     R DELTOID ANTERIOR  NaN                      NaN
+14                                                                                    10       Complex **     L DELTOID ANTERIOR  NaN                      NaN
+15                                                                                    11       Complex **    R DELTOID POSTERIOR  NaN                      NaN
+16                                                                                    12       Complex **    L DELTOID POSTERIOR  NaN                      NaN
+18                              !!  between every trial there was a 5 minute rest period               NaN                   NaN  NaN                      NaN
+20  * uni articular movement means that  only one joint was moving in a single direction               NaN                   NaN  NaN                      NaN
+21                  ** Complex means that the movement involved more that one direction                NaN                   NaN  NaN                      NaN
+24                                                                    Sampling frequency               NaN                   NaN  NaN                      NaN
+26                                                                             sEMG data               NaN                  1259   hz                      NaN
+27                                                         self perceived fatigue level                NaN                    50   hz                      NaN
+
+  Inner zip self_perceived_fatigue_index/subject_4.zip: 0.3 MB read
+  12 files inside; types: {'.csv': 12}
+    subject_4/trial_1.csv  (0.09 MB)
+    subject_4/trial_10.csv  (0.13 MB)
+    subject_4/trial_11.csv  (0.13 MB)
+    subject_4/trial_12.csv  (0.12 MB)
+    subject_4/trial_2.csv  (0.06 MB)
+    subject_4/trial_3.csv  (0.03 MB)
+    subject_4/trial_4.csv  (0.04 MB)
+    subject_4/trial_5.csv  (0.14 MB)
+    subject_4/trial_6.csv  (0.18 MB)
+    subject_4/trial_7.csv  (0.04 MB)
+    subject_4/trial_8.csv  (0.04 MB)
+    subject_4/trial_9.csv  (0.23 MB)
+  [subject_4/trial_1.csv] 3120 lines in total; first 8:
+    time,label
+    0.021,0
+    0.04,0
+    0.061,0
+    0.08,0
+    0.101,0
+    0.121,0
+    0.141,0
+  [subject_4/trial_10.csv] 3368 lines in total; first 8:
+    time,label
+    0.02,0
+    0.04,0
+    0.06,0
+    0.08,0
+    0.1,0
+    0.119,0
+    0.14,0
+  [subject_4/trial_11.csv] 3181 lines in total; first 8:
+    time,label
+    0.019,0
+    0.04,0
+    0.059,0
+    0.08,0
+    0.099,0
+    0.12,0
+    0.139,0
+
+  Inner zip sEMG_data/subject_4.zip: 164.0 MB read
+  20 files inside; types: {'.csv': 20}
+    subject_4/MVC/subject_4_MVC_L_BICEPS.csv  (2.18 MB)
+    subject_4/MVC/subject_4_MVC_L_DELTOID_ANTERIOR.csv  (2.17 MB)
+    subject_4/MVC/subject_4_MVC_L_DELTOID_MEDIUS.csv  (2.17 MB)
+    subject_4/MVC/subject_4_MVC_L_DELTOID_POSTERIOR.csv  (2.18 MB)
+    subject_4/MVC/subject_4_MVC_R_BICEPS.csv  (3.71 MB)
+    subject_4/MVC/subject_4_MVC_R_DELTOID_ANTERIOR.csv  (3.33 MB)
+    subject_4/MVC/subject_4_MVC_R_DELTOID_MEDIUS.csv  (3.68 MB)
+    subject_4/MVC/subject_4_MVC_R_DELTOID_POSTERIOR.csv  (3.71 MB)
+    subject_4/trial_1.csv  (34.55 MB)
+    subject_4/trial_10.csv  (50.38 MB)
+    subject_4/trial_11.csv  (48.49 MB)
+    subject_4/trial_12.csv  (46.16 MB)
+    subject_4/trial_2.csv  (27.17 MB)
+    subject_4/trial_3.csv  (14.09 MB)
+    subject_4/trial_4.csv  (17.91 MB)
+    subject_4/trial_5.csv  (52.39 MB)
+    subject_4/trial_6.csv  (68.29 MB)
+    subject_4/trial_7.csv  (18.45 MB)
+    subject_4/trial_8.csv  (18.08 MB)
+    subject_4/trial_9.csv  (87.67 MB)
+  [subject_4/MVC/subject_4_MVC_L_BICEPS.csv] 684 lines in total; first 8:
+    X [s],L BICEPS BRACHII: EMG 4 [V],L BICEPS BRACHII: EMG 4->filter (FilterSlidingRMS33) [V]
+    0.000000e+000,0.000000e+000,0.000000e+000
+    7.941176e-004,0.000000e+000,0.000000e+000
+    1.588235e-003,0.000000e+000,0.000000e+000
+    2.382353e-003,0.000000e+000,0.000000e+000
+    3.176471e-003,0.000000e+000,0.000000e+000
+    3.970588e-003,0.000000e+000,0.000000e+000
+    4.764706e-003,0.000000e+000,0.000000e+000
+  [subject_4/MVC/subject_4_MVC_L_DELTOID_ANTERIOR.csv] 684 lines in total; first 8:
+    X [s],L DELTOID ANTERIOR: EMG 3 [V],L DELTOID ANTERIOR: EMG 3->filter (FilterSlidingRMS57) [V]
+    0.000000e+000,0.000000e+000,0.000000e+000
+    7.941176e-004,0.000000e+000,0.000000e+000
+    1.588235e-003,0.000000e+000,0.000000e+000
+    2.382353e-003,0.000000e+000,0.000000e+000
+    3.176471e-003,0.000000e+000,0.000000e+000
+    3.970588e-003,0.000000e+000,0.000000e+000
+    4.764706e-003,0.000000e+000,0.000000e+000
+
+====================================================================================================
+SWIFTIES: real file names from the Zenodo API, then listings
+====================================================================================================
+  API status 200 | final URL https://zenodo.org/api/records/15172815
+  title: SWIFTIES (Subject and Wearables data for Investigation of Fatiguing Tasks In Extension/flexion of Shoulder/elbow)
+  record id: 15172815 | version: None | latest: https://zenodo.org/api/records/15172815/versions/latest
+    'Subject_Data.zip'  0.02 MB  https://zenodo.org/api/records/15172815/files/Subject_Data.zip/content
+    'FolderOrganisation.jpg'  0.21 MB  https://zenodo.org/api/records/15172815/files/FolderOrganisation.jpg/content
+    'MC_MarkerPlacement.jpg'  0.08 MB  https://zenodo.org/api/records/15172815/files/MC_MarkerPlacement.jpg/content
+    'SensorDataSummary.xlsx'  0.02 MB  https://zenodo.org/api/records/15172815/files/SensorDataSummary.xlsx/content
+    'README.txt'  0.00 MB  https://zenodo.org/api/records/15172815/files/README.txt/content
+    'Sensor_Data.zip'  23571.53 MB  https://zenodo.org/api/records/15172815/files/Sensor_Data.zip/content
+    'EMGPlacement.png'  0.16 MB  https://zenodo.org/api/records/15172815/files/EMGPlacement.png/content
+    'description.txt'  0.02 MB  https://zenodo.org/api/records/15172815/files/description.txt/content
+Traceback (most recent call last):
+  File "/tmp/ipykernel_2548/237341501.py", line 164, in <cell line: 0>
+    with RemoteZip(link) as z:
+         ~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/remotezip.py", line 290, in __init__
+    super(RemoteZip, self).__init__(rio)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.13/zipfile/__init__.py", line 1432, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/zipfile/__init__.py", line 1495, in _RealGetContents
+    endrec = _EndRecData(fp)
+  File "/usr/lib/python3.13/zipfile/__init__.py", line 319, in _EndRecData
+    fpin.seek(0, 2)
+    ~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/remotezip.py", line 179, in seek
+    self.buffer = self._fetch_fun((-size, None), stream=False)
+                  ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/remotezip.py", line 268, in fetch
+    raise RemoteZipError(
+        "Invalid Content-Range returned by the server: %s" % range_header)
+remotezip.RemoteZipError: Invalid Content-Range returned by the server: bytes 18446744073709511023-24942/24943

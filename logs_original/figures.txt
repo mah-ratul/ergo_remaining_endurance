@@ -1,0 +1,39 @@
+Mounted at /content/drive
+Figures run at 2026-12-08T06:09:46.383445 | matplotlib 3.10.0
+  sample sizes (people, trials): {'rotation': (34, 200), 'swifties': (32, 251), 'cerqueira': (12, 116)}
+  computing the E5 curve (E3 procedure) ...
+
+  example trials (rule of addendum 1.7.10):
+    Rotation: subject_9 task3_55i (pectoralis_major), endurance 72.0 s | error at 30%: M 10.1 s (median 9.0), B4 11.0 s (median 10.3), 200 trials
+    SWIFTIES: Sub20 StEl25 (Bicep), endurance 150.0 s | error at 30%: M 19.7 s (median 19.6), B4 17.7 s (median 18.0), 251 trials
+    Cerqueira: S4 trial_5 (biceps), endurance 257.1 s | error at 30%: M 75.5 s (median 80.5), B4 62.2 s (median 65.2), 116 trials
+  saved figures/fig1_design.png and .pdf
+  saved figures/fig2_example_trial.png and .pdf
+  saved figures/fig3_accuracy.png and .pdf
+  saved figures/fig4_calibration.png and .pdf
+  saved figures/fig5_warning.png and .pdf
+  saved figures/fig6_early_signals.png and .pdf
+  saved figures/figS2_example_swifties.png and .pdf
+  saved figures/figS3_example_cerqueira.png and .pdf
+  saved figures/figS1_robustness.png and .pdf
+
+  E5 curve, subject-level MAE (s) by elapsed share:
+checkpoint    0.1    0.2    0.3    0.4   0.5   0.6   0.7   0.8   0.9
+dataset                                                             
+cerqueira   144.0  135.0  115.0  102.2  94.2  89.6  75.6  62.7  68.7
+rotation     16.9   15.2   13.7   12.4  11.9  10.4   9.5   7.5   5.4
+swifties     28.3   26.3   25.4   24.2  20.7  17.9  15.4  12.2   8.7
+
+Captions (draft):
+Figure 1. Study design. Every method receives elapsed time and task information; B3 and M also receive surface EMG, B4 receives self-reported effort, and E5 receives both. Every method is trained and calibrated with the same leave-one-subject-out folds and returns remaining time to exhaustion with a 90% split-conformal interval.
+Figure 2. One trial from start to exhaustion (Rotation, subject_9, task3_55i, endurance 72 s; pectoralis major). The trial was selected by a rule fixed before drawing: the trial whose errors of M and B4 at 30% of the trial were jointly closest to the median errors over all 200 trials. (a) Filtered EMG with its RMS in 2-s windows. (b) Spectrogram (Welch segments of 0.512 s) with the mean frequency of each 2-s window. (c) Borg ratings as reported. (d) True remaining time and the running predictions of B1, M and B4; dashed lines, limits of the 90% conformal intervals of M and B4 (truncated at the top of the panel; B1's intervals are summarized in Figure 4); triangles mark the first warning under the 15-s point rule. The signal axis in (a) is limited to the 99.9th percentile of the absolute signal; the dark horizontal lines in (b) are the notch filters at 50 Hz and its harmonics. Supplementary Figures S2 and S3 show trials chosen by the same rule in SWIFTIES and Cerqueira.
+Figure 3. Accuracy of remaining-time estimates over the task. Lines: subject-level mean absolute error at each elapsed share of the trial (each trial evaluated at the step nearest to that share); bands: 95% hierarchical bootstrap intervals (2,000 resamples of people, then trials). E5 was computed for this figure with the same procedure. B0, B2 and M0 are omitted for clarity (Supplementary Table).
+Figure 4. Calibration and informativeness of the 90% intervals. (a to c) Share of trials whose true remaining time at that elapsed share lies inside the interval; dotted line, nominal 0.90. (d to f) Mean interval width.
+Figure 5. Early warning of exhaustion. A warning is issued at the first step at which the predicted remaining time is 15 s or less; bars show the share of trials warned 5 to 60 s before exhaustion (timely), more than 60 s before (premature), or less than 5 s before or not at all (missed). Numbers: share timely.
+Figure 6. Information about a person's endurance in early signals. Out-of-subject R squared (ridge regression, leave-one-subject-out) for predicting log endurance relative to the task-model estimate from the slopes of EMG features or of the Borg rating; error bars, 95% bootstrap intervals over people; dotted line, the 0.05 threshold fixed before analysis. Cerqueira has no Borg rating.
+Figure S1. Robustness of the main comparisons. Points: mean subject-level difference in absolute error; bars: 95% hierarchical bootstrap intervals; filled point, primary analysis. S4 applies to SWIFTIES only, S5 to Rotation and SWIFTIES (Cerqueira is not rounded) and S6 to Rotation; S8 was not triggered. Right column: analyses that computed this comparison (primary, S1, S2, S4).
+Figures S2 and S3. As Figure 2, for SWIFTIES and Cerqueira (Cerqueira: the self-perceived fatigue level, 0 to 2, as recorded during the trial, in place of Borg ratings).
+
+  Note: figures from the earlier run with the old numbering (fig2_accuracy, fig3_calibration, fig4_warning, fig5_early_signals) are not overwritten; delete them from the figures folder to avoid confusion.
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/figures.txt

@@ -1,0 +1,44 @@
+E5 run at 2026-12-03T13:00:03.821620
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39 | 2 CPU cores used
+
+====================================================================================================
+ROTATION
+====================================================================================================
+  code check: E5 code with the self-report weight set to 0 reproduces M on fold 1 (426 steps): largest absolute difference 1.42e-14 s -> PASSED
+  test subjects 34 | steps 13992 | coverage of E5 over all steps 0.897 | 5.5 min
+  frac_0.3: MAE (s) E5 13.7, M 15.2, B4 14.5, B1 16.7
+    E5 vs M: mean difference -1.55 s (95% CI -4.10 to +0.73) | E5 better in 23/34 | p = 0.0643
+    E5 vs B4: mean difference -0.86 s (95% CI -2.31 to +0.27) | E5 better in 21/34 | p = 0.2415
+    E5 vs B1: mean difference -3.03 s (95% CI -6.35 to -0.10) | E5 better in 23/34 | p = 0.0548
+  frac_0.7: MAE (s) E5 9.5, M 14.2, B4 9.7, B1 11.2
+    E5 vs M: mean difference -4.73 s (95% CI -9.41 to -0.96) | E5 better in 23/34 | p = 0.0055
+    E5 vs B4: mean difference -0.19 s (95% CI -1.12 to +0.76) | E5 better in 18/34 | p = 0.4671
+    E5 vs B1: mean difference -1.72 s (95% CI -4.90 to +1.38) | E5 better in 19/34 | p = 0.3258
+
+====================================================================================================
+SWIFTIES
+====================================================================================================
+  test subjects 32 | steps 25216 | coverage of E5 over all steps 0.888 | 5.2 min
+  frac_0.3: MAE (s) E5 25.4, M 28.2, B4 25.3, B1 28.5
+    E5 vs M: mean difference -2.84 s (95% CI -7.73 to +1.82) | E5 better in 18/32 | p = 0.3217
+    E5 vs B4: mean difference +0.11 s (95% CI -0.99 to +1.21) | E5 better in 17/32 | p = 0.8754
+    E5 vs B1: mean difference -3.08 s (95% CI -8.67 to +2.11) | E5 better in 15/32 | p = 0.5608
+  frac_0.7: MAE (s) E5 15.4, M 23.4, B4 14.7, B1 18.0
+    E5 vs M: mean difference -7.93 s (95% CI -13.47 to -2.76) | E5 better in 20/32 | p = 0.0073
+    E5 vs B4: mean difference +0.70 s (95% CI -0.26 to +1.70) | E5 better in 12/32 | p = 0.0570
+    E5 vs B1: mean difference -2.55 s (95% CI -7.05 to +2.09) | E5 better in 19/32 | p = 0.2618
+
+====================================================================================================
+CERQUEIRA
+====================================================================================================
+  test subjects 12 | steps 35656 | coverage of E5 over all steps 0.891 | 2.7 min
+  frac_0.3: MAE (s) E5 115.0, M 129.7, B4 120.1, B1 126.6
+    E5 vs M: mean difference -14.74 s (95% CI -27.95 to -3.75) | E5 better in 10/12 | p = 0.0049
+    E5 vs B4: mean difference -5.15 s (95% CI -14.11 to +2.05) | E5 better in 10/12 | p = 0.0269
+    E5 vs B1: mean difference -11.64 s (95% CI -30.64 to +6.60) | E5 better in 9/12 | p = 0.0923
+  frac_0.7: MAE (s) E5 75.6, M 90.0, B4 73.3, B1 95.4
+    E5 vs M: mean difference -14.43 s (95% CI -44.34 to +12.60) | E5 better in 8/12 | p = 0.3394
+    E5 vs B4: mean difference +2.30 s (95% CI -7.43 to +12.66) | E5 better in 6/12 | p = 0.7910
+    E5 vs B1: mean difference -19.85 s (95% CI -51.15 to +9.79) | E5 better in 8/12 | p = 0.1514
+
+saved: results/e5_tests.csv, results/e5_predictions_{dataset}.csv.gz

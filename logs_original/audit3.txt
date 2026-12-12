@@ -1,0 +1,76 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Audit 3 run at 2026-12-02T18:41:13.180046
+
+  subject 1 EMG files: ['subject_1/', 'subject_1/MVC/', 'subject_1/MVC/subject_1_MVC_L_BICEPS.csv', 'subject_1/MVC/subject_1_MVC_L_DELTOID_ANTERIOR.csv', 'subject_1/MVC/subject_1_MVC_L_DELTOID_MEDIUS.csv', 'subject_1/MVC/subject_1_MVC_L_DELTOID_POSTERIOR.csv', 'subject_1/MVC/subject_1_MVC_R_BICEPS.csv', 'subject_1/MVC/subject_1_MVC_R_DELTOID_ANTERIOR.csv', 'subject_1/MVC/subject_1_MVC_R_DELTOID_MEDIUS.csv', 'subject_1/MVC/subject_1_MVC_R_DELTOID_POSTERIOR.csv', 'subject_1/trial_1.csv', 'subject_1/trial_10.csv', 'subject_1/trial_11.csv', 'subject_1/trial_12.csv', 'subject_1/trial_2.csv', 'subject_1/trial_3.csv', 'subject_1/trial_4.csv', 'subject_1/trial_5.csv', 'subject_1/trial_6.csv', 'subject_1/trial_7.csv']
+  subject 1 label files: ['subject_1/', 'subject_1/Trial_1.csv', 'subject_1/Trial_10.csv', 'subject_1/Trial_11.csv', 'subject_1/Trial_12.csv', 'subject_1/Trial_2.csv', 'subject_1/Trial_3.csv', 'subject_1/Trial_4.csv', 'subject_1/Trial_5.csv', 'subject_1/Trial_6.csv', 'subject_1/Trial_7.csv', 'subject_1/Trial_8.csv', 'subject_1/Trial_9.csv']
+  subject 1 done
+
+  subject 2 EMG files: ['subject_2/', 'subject_2/MVC/', 'subject_2/MVC/subject_2_MVC_L_BICEPS.csv', 'subject_2/MVC/subject_2_MVC_L_DELTOID_ANTERIOR.csv', 'subject_2/MVC/subject_2_MVC_L_DELTOID_MEDIUS.csv', 'subject_2/MVC/subject_2_MVC_L_DELTOID_POSTERIOR.csv', 'subject_2/MVC/subject_2_MVC_R_BICEPS.csv', 'subject_2/MVC/subject_2_MVC_R_DELTOID_ANTERIOR.csv', 'subject_2/MVC/subject_2_MVC_R_DELTOID_MEDIUS.csv', 'subject_2/MVC/subject_2_MVC_R_DELTOID_POSTERIOR.csv', 'subject_2/trial_1.csv', 'subject_2/trial_10.csv', 'subject_2/trial_11.csv', 'subject_2/trial_12.csv', 'subject_2/trial_2.csv', 'subject_2/trial_3.csv', 'subject_2/trial_4.csv', 'subject_2/trial_5.csv', 'subject_2/trial_6.csv', 'subject_2/trial_7.csv']
+  subject 2 label files: ['subject_2/', 'subject_2/Trial_1.csv', 'subject_2/Trial_10.csv', 'subject_2/Trial_11.csv', 'subject_2/Trial_12.csv', 'subject_2/Trial_2.csv', 'subject_2/Trial_3.csv', 'subject_2/Trial_4.csv', 'subject_2/Trial_5.csv', 'subject_2/Trial_6.csv', 'subject_2/Trial_7.csv', 'subject_2/Trial_8.csv', 'subject_2/Trial_9.csv']
+  subject 2 done
+  subject 3 done
+  subject 4 done
+  subject 5 done
+  subject 6 done
+  subject 7 done
+  subject 8 done
+  subject 9 done
+  subject 10 done
+  subject 11 done
+  subject 12 done
+  subject 13 done
+
+  Trial status counts:
+status
+complete         133
+EMG truncated     23
+
+  Status by subject:
+status   EMG truncated  complete
+subject                         
+1                    4         8
+2                    4         8
+3                    2        10
+4                    0        12
+5                    0        12
+6                    6         6
+7                    0        12
+8                    4         8
+9                    1        11
+10                   0        12
+11                   0        12
+12                   1        11
+13                   1        11
+
+  Every non-complete trial:
+ subject  trial        status  n_rows  dur_from_rows_s  last_nonzero_s  t_first_max          other_time_max  label_end_s  emg_nan_share  emg_zero_share            emg_std_uV
+       1      1 EMG truncated  120450            95.65           95.65        95.65       95.65;95.65;95.65       105.80            0.0             0.0  73.8;157.3;31.7;38.8
+       1      2 EMG truncated  141029           111.99          111.99       111.99    111.99;111.99;111.99       115.04            0.0             0.0  155.3;86.1;29.1;18.2
+       1      3 EMG truncated 1023730           812.96          812.96       812.96    812.96;812.96;812.96       817.54            0.0             0.0  30.5;32.2;23.8;135.8
+       1      5 EMG truncated  225225           178.86          178.86       178.85    178.85;178.85;178.85       181.94            0.0             0.0    130.6;22.5;6.9;7.9
+       2      1 EMG truncated  207620           164.87          164.87       164.87    164.87;164.87;164.87       172.33            0.0             0.0 76.7;272.9;240.3;69.6
+       2      2 EMG truncated  154050           122.33          122.33       122.33    122.33;122.33;122.33       125.74            0.0             0.0  307.7;41.6;39.9;64.3
+       2      8 EMG truncated  104554            83.03           83.03        83.03       83.03;83.03;83.03        89.00            0.0             0.0 163.5;106.0;99.2;54.6
+       2     10 EMG truncated  481722           382.54          382.54       382.54    382.54;382.54;382.54       386.80            0.0             0.0  187.8;20.2;17.0;46.5
+       3      8 EMG truncated  166030           131.85          131.85       131.85    131.85;131.85;131.85       135.18            0.0             0.0  73.7;73.8;119.3;59.7
+       3     11 EMG truncated  502803           399.28          399.28       399.28    399.28;399.28;399.28       490.00            0.0             0.0    68.8;2.3;14.6;43.0
+       6      3 EMG truncated  357159           283.63          283.63       283.63    283.63;283.63;283.63       318.26            0.0             0.0  11.6;11.6;69.4;175.7
+       6      4 EMG truncated  358803           284.93          284.93       284.93    284.93;284.93;284.93       308.42            0.0             0.0  12.0;19.4;132.9;77.8
+       6      5 EMG truncated   30884            24.53           24.53        24.52       24.52;24.52;24.52       377.40            0.0             0.0    279.4;4.2;4.6;14.8
+       6      6 EMG truncated  379617           301.46          301.46       301.46    301.46;301.46;301.46       310.26            0.0             0.0   23.9;229.1;13.2;6.7
+       6      8 EMG truncated  233461           185.40          185.40       185.39    185.39;185.39;185.39       210.04            0.0             0.0   99.8;43.5;24.8;82.4
+       6      9 EMG truncated  404122           320.92          320.92       320.92    320.92;320.92;320.92       326.22            0.0             0.0    22.7;31.4;30.3;4.8
+       8      4 EMG truncated   70118            55.68           55.68        55.68       55.68;55.68;55.68       126.02            0.0             0.0 14.3;14.2;270.0;104.3
+       8      5 EMG truncated  438982           348.60          348.60       348.60    348.60;348.60;348.60       431.92            0.0             0.0  264.7;24.1;13.6;12.1
+       8     11 EMG truncated 1259257          1000.00         1000.00      1000.00 1000.00;1000.00;1000.00      1014.30            0.0             0.0    15.1;3.4;22.0;55.2
+       8     12 EMG truncated  768750           610.48          610.48       610.48    610.48;610.48;610.48       880.52            0.0             0.0  15.7;16.0;109.5;57.0
+       9     11 EMG truncated  741688           588.99          588.99       588.99    588.99;588.99;588.99       860.12            0.0             0.0   15.8;11.1;31.3;46.6
+      12      3 EMG truncated  139315           110.63          110.63       110.63    110.63;110.63;110.63       585.96            0.0             0.0    9.0;6.7;18.5;160.8
+      13     12 EMG truncated  344107           273.26          273.26       273.26    273.26;273.26;273.26       399.76            0.0             0.0   15.1;10.5;73.3;18.2
+
+  Complete trials: duration (s) {'count': 133.0, 'mean': 310.6, 'std': 259.1, 'min': 64.1, '25%': 140.7, '50%': 235.2, '75%': 333.6, 'max': 1489.4}
+  Complete trials: EMG end minus label end (s) {'count': 133.0, 'mean': -1.39, 'std': 0.51, 'min': -2.96, '25%': -1.48, '50%': -1.26, '75%': -1.06, 'max': -0.31}
+  label decreases in any trial: 0 | label value sets: {'012': 155, '01': 1}
+  saved: logs/cerqueira_trial_diagnosis.csv
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/audit3.txt

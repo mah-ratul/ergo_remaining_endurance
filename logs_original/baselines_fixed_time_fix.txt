@@ -1,0 +1,80 @@
+
+===== ROTATION =====
+fixed-time checkpoints found (trials): {'time_10s': 200, 'time_20s': 199, 'time_30s': 195, 'time_60s': 94}
+Fixed-time subject-level MAE (s):
+checkpoint  time_10s  time_20s  time_30s  time_60s
+method                                            
+B0              16.9      16.9      16.8      21.7
+B1              16.9      16.9      16.8      19.3
+B2              17.2      17.2      17.0      19.4
+B2u             17.2      17.2      17.0      19.4
+B3              18.4      18.8      18.7      22.8
+median endurance of evaluated trials 60.0 s (IQR 50.0 to 82.0); B1 MAE at 30% as share of median endurance: 0.28
+At 30%: MAE of log remaining time and lowest single-subject coverage:
+        MAE_log_subject_mean  coverage_subject_min
+method                                            
+B0                     0.347                   0.5
+B1                     0.328                   0.5
+B2                     0.335                   0.5
+B3                     0.412                   0.5
+B2u                    0.335                   0.5
+
+===== SWIFTIES =====
+fixed-time checkpoints found (trials): {'time_10s': 251, 'time_20s': 250, 'time_30s': 248, 'time_60s': 184}
+Fixed-time subject-level MAE (s):
+checkpoint  time_10s  time_20s  time_30s  time_60s
+method                                            
+B0              28.8      28.7      28.6      32.8
+B1              28.8      28.7      28.6      31.8
+B2              29.4      29.3      29.2      33.0
+B2u             29.4      29.3      29.2      33.0
+B3              33.3      33.5      34.4      37.5
+median endurance of evaluated trials 90.0 s (IQR 60.0 to 127.5); B1 MAE at 30% as share of median endurance: 0.32
+At 30%: MAE of log remaining time and lowest single-subject coverage:
+        MAE_log_subject_mean  coverage_subject_min
+method                                            
+B0                     0.418                 0.500
+B1                     0.409                 0.500
+B2                     0.412                 0.500
+B3                     0.541                 0.375
+B2u                    0.412                 0.500
+
+===== CERQUEIRA =====
+fixed-time checkpoints found (trials): {'time_10s': 116, 'time_20s': 116, 'time_30s': 116, 'time_60s': 116}
+Fixed-time subject-level MAE (s):
+checkpoint  time_10s  time_20s  time_30s  time_60s
+method                                            
+B0             148.3     148.3     148.3     148.3
+B1             148.3     148.3     148.3     148.3
+B2             146.2     146.2     146.2     146.5
+B2u            146.2     146.2     146.2     146.5
+B3             168.6     165.9     164.3     164.8
+median endurance of evaluated trials 231.5 s (IQR 140.2 to 333.3); B1 MAE at 30% as share of median endurance: 0.55
+At 30%: MAE of log remaining time and lowest single-subject coverage:
+        MAE_log_subject_mean  coverage_subject_min
+method                                            
+B0                     0.781                 0.800
+B1                     0.550                 0.818
+B2                     0.562                 0.800
+B3                     0.955                 0.800
+B2u                    0.562                 0.800
+
+===== CERQUEIRA SUBJECTS =====
+         trials  evaluable  ruleA  gap_median_s
+subject                                        
+S1           12          0     12      2.895112
+S10          12         11      1      1.062377
+S11          12         12      0      1.162777
+S12          12         10      2      1.525133
+S13          12         10      2      1.440381
+S2           12          6      6      2.043379
+S3           12          7      5      1.942103
+S4           12         12      0      1.217009
+S5           12         12      0      1.024621
+S6           12          6      6      3.473358
+S7           12         12      0      1.104063
+S8           12          7      5      1.398699
+S9           12         11      1      1.224887
+subjects with no EMG-evaluable trial: ['S1']
+
+saved: results/baselines_checkpoints.csv and results/baselines_summary.csv (overwritten), logs/baselines_fix_fixedtime.txt

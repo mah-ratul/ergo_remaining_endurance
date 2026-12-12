@@ -1,0 +1,47 @@
+SWIFTIES feature extraction run at 2026-12-02T19:54:50.510654
+Settings: {"seed": 20261202, "fs": 1000.0, "band": [20.0, 400.0], "band_order": 4, "notch_base": 50.0, "notch_q": 30.0, "win_s": 2.0, "step_s": 1.0, "baseline_s": 5.0, "welch_nperseg": 512, "welch_noverlap": 256, "quant_step": 0.0001, "lowres_rms_steps": 3, "rule_A_gap_s": 2.0, "muscles": ["Del", "Trap", "Bicep", "Tricep"], "ruleC_flagged": [["Sub20", "StSh25"], ["Sub21", "StEl25"], ["Sub22", "StEl25"]]}
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39
+  derived archive md5: 0d3145b382c6392303ac38f0e861b2b4 OK
+
+  Borg values set to missing by cleaning: 8 (plan: 7 by Rule B, 1 by Rule B2)
+     ('Sub31', 'StSh45', 5.0, np.float64(122.0), 'B')
+     ('Sub18', 'DySh45', 30.0, np.float64(51.0), 'B')
+     ('Sub32', 'DySh45', 40.0, np.float64(199.0), 'B')
+     ('Sub29', 'StEl25', 105.0, np.float64(8.0), 'B2')
+     ('Sub8', 'DyEl25', 45.0, np.float64(1.0), 'B')
+     ('Sub8', 'DyEl25', 60.0, np.float64(112.0), 'B')
+     ('Sub19', 'DyEl45', 50.0, np.float64(151.0), 'B')
+     ('Sub28', 'DyEl45', 50.0, np.float64(1.0), 'B')
+  processed 32/256 subject-task rows
+  processed 64/256 subject-task rows
+  processed 96/256 subject-task rows
+  processed 128/256 subject-task rows
+  processed 160/256 subject-task rows
+  processed 192/256 subject-task rows
+  processed 224/256 subject-task rows
+  processed 256/256 subject-task rows
+
+  SAMPLE CHECK (plan: 256 rows, 1 file missing, 1 Rule A, 3 Rule C, 251 EMG-evaluable)
+   rows: 256 | subjects: 32 | file missing: 1 | Rule A: 1 | Rule C: 3 | EMG-evaluable: 251
+   missing: [['Sub7', 'StSh25']]
+   Rule A: [['Sub11', 'StEl45']]
+   intensity_actual missing for 0 rows; range 17.8 to 62.6
+   windows: 25908 | in EMG-evaluable trials: 25216 | trials with NaN samples filled: 0
+     Del: share of windows with RMS < 3 steps 0.000 | median RMS 0.1358
+     Trap: share of windows with RMS < 3 steps 0.000 | median RMS 0.1308
+     Bicep: share of windows with RMS < 3 steps 0.000 | median RMS 0.1732
+     Tricep: share of windows with RMS < 3 steps 0.000 | median RMS 0.02469
+
+  SANITY CHECK: median within-trial Spearman correlation with elapsed time (expected: rel_rms > 0, mnf < 0, mdf < 0, log_fi > 0)
+    Del     shoulder rel_rms: +0.39 (75% positive) | mnf: -0.85 (2% positive) | mdf: -0.75 (1% positive) | log_fi: +0.91 (100% positive)
+    Del     elbow    rel_rms: +0.31 (70% positive) | mnf: -0.43 (7% positive) | mdf: -0.29 (17% positive) | log_fi: +0.54 (96% positive)
+    Trap    shoulder rel_rms: +0.70 (94% positive) | mnf: -0.53 (18% positive) | mdf: -0.29 (23% positive) | log_fi: +0.69 (93% positive)
+    Trap    elbow    rel_rms: +0.65 (90% positive) | mnf: -0.22 (30% positive) | mdf: -0.08 (40% positive) | log_fi: +0.43 (82% positive)
+    Bicep   shoulder rel_rms: +0.38 (79% positive) | mnf: -0.47 (12% positive) | mdf: -0.30 (14% positive) | log_fi: +0.52 (93% positive)
+    Bicep   elbow    rel_rms: +0.53 (83% positive) | mnf: -0.45 (8% positive) | mdf: -0.36 (10% positive) | log_fi: +0.42 (95% positive)
+    Tricep  shoulder rel_rms: +0.27 (72% positive) | mnf: -0.58 (10% positive) | mdf: -0.46 (11% positive) | log_fi: +0.60 (88% positive)
+    Tricep  elbow    rel_rms: +0.42 (78% positive) | mnf: -0.73 (4% positive) | mdf: -0.57 (4% positive) | log_fi: +0.72 (96% positive)
+
+  endurance time (s) by task, median: {'DyEl25': 110.5, 'DyEl45': 69.0, 'DySh25': 110.5, 'DySh45': 64.5, 'StEl25': 150.5, 'StEl45': 102.5, 'StSh25': 105.0, 'StSh45': 46.0}
+
+  saved: features/swifties_trials.csv (256 rows), features/swifties_windows.csv.gz (25908 rows, 40 columns)

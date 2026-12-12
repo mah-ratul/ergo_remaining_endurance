@@ -1,0 +1,149 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Sensitivity run at 2026-12-03T08:40:42.889889
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39 | 2 CPU cores used
+
+====================================================================================================
+E1: is the H4 correlation specific to EMG? Same statistic with other methods in place of M
+====================================================================================================
+  rotation  M  : rho +0.434 (95% CI +0.094 to +0.699), p = 0.0104, n = 34
+  rotation  M0 : rho +0.183 (95% CI -0.169 to +0.499), p = 0.3014, n = 34 | rho(M) minus this +0.251 (95% CI -0.101 to +0.597)
+  rotation  B4 : rho +0.662 (95% CI +0.370 to +0.850), p = 0.0000, n = 34 | rho(M) minus this -0.228 (95% CI -0.555 to +0.085)
+  rotation  B1 : rho +0.198 (95% CI -0.170 to +0.525), p = 0.2627, n = 34 | rho(M) minus this +0.236 (95% CI -0.231 to +0.690)
+  swifties  M  : rho +0.170 (95% CI -0.201 to +0.492), p = 0.3531, n = 32
+  swifties  M0 : rho +0.282 (95% CI -0.135 to +0.620), p = 0.1185, n = 32 | rho(M) minus this -0.112 (95% CI -0.553 to +0.363)
+  swifties  B4 : rho +0.764 (95% CI +0.516 to +0.903), p = 0.0000, n = 32 | rho(M) minus this -0.594 (95% CI -0.940 to -0.252)
+  swifties  B1 : rho +0.188 (95% CI -0.214 to +0.552), p = 0.3027, n = 32 | rho(M) minus this -0.018 (95% CI -0.486 to +0.441)
+  cerqueira M  : rho +0.161 (95% CI -0.632 to +0.677), p = 0.6175, n = 12
+  cerqueira M0 : rho -0.189 (95% CI -0.729 to +0.452), p = 0.5567, n = 12 | rho(M) minus this +0.350 (95% CI -0.655 to +1.162)
+  cerqueira B4 : rho +0.259 (95% CI -0.437 to +0.731), p = 0.4168, n = 12 | rho(M) minus this -0.098 (95% CI -0.775 to +0.495)
+  cerqueira B1 : rho +0.161 (95% CI -0.534 to +0.749), p = 0.6175, n = 12 | rho(M) minus this +0.000 (95% CI -0.865 to +0.691)
+
+====================================================================================================
+R0 ROTATION: reproduction of the primary run (must match Step 5 and Step 4 exactly)
+====================================================================================================
+  test subjects 34 | trials 200 | windows 13992
+  rows matched 13992 of 13992 | largest absolute difference: pt_M 5.68e-14, lo_M 1.42e-14, hi_M 2.27e-13, pt_B4 1.42e-14, pt_M0 1.42e-14, pt_B1 0.00e+00, lo_B1 7.11e-15, hi_B1 5.68e-14
+  REPRODUCTION PASSED
+  MAE at 30% (s): B1 16.7, M 15.2, M0 16.9, B4 14.5
+  H1 (M vs B1): mean difference -1.48 s (95% CI -3.71 to +0.46) | M better in 21/34 | p = 0.1736
+  H2 coverage of M over all steps 0.892 (95% CI 0.847 to 0.931) | B1 0.886 | 3.3 min
+
+====================================================================================================
+S3 ROTATION: Rule A trials added, evaluated up to the end of their EMG
+====================================================================================================
+  test subjects 34 | trials 203 | windows 14239
+  MAE at 30% (s): B1 16.7, M 15.2, M0 16.9, B4 14.5
+  H1 (M vs B1): mean difference -1.44 s (95% CI -3.65 to +0.51) | M better in 21/34 | p = 0.2025
+  H2 coverage of M over all steps 0.894 (95% CI 0.850 to 0.934) | B1 0.885 | 3.3 min
+
+====================================================================================================
+S3 SWIFTIES: Rule A trials added, evaluated up to the end of their EMG
+====================================================================================================
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/base.py", line 3805, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7081, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7089, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'excluded_entirely'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_3605/1718059858.py", line 559, in <cell line: 0>
+    cfg, trials, win, ev = modify(name, ds, cfg, trials, win, muscles)
+                           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_3605/1718059858.py", line 456, in modify
+    ev = win['emg_evaluable'].astype(bool) & ~win['excluded_entirely'].astype(bool)
+                                              ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    raise KeyError(key) from err
+KeyError: 'excluded_entirely'
+
+====================================================================================================
+S3 CERQUEIRA: Rule A trials added (including S1), evaluated up to the end of their EMG
+====================================================================================================
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/base.py", line 3805, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7081, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7089, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'excluded_entirely'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_3605/1718059858.py", line 559, in <cell line: 0>
+    cfg, trials, win, ev = modify(name, ds, cfg, trials, win, muscles)
+                           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_3605/1718059858.py", line 456, in modify
+    ev = win['emg_evaluable'].astype(bool) & ~win['excluded_entirely'].astype(bool)
+                                              ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    raise KeyError(key) from err
+KeyError: 'excluded_entirely'
+
+====================================================================================================
+S5 ROTATION: spectral features missing where the muscle RMS is below 3 rounding steps
+====================================================================================================
+  test subjects 34 | trials 200 | windows 13992 | spectral values set missing: 77
+  MAE at 30% (s): B1 16.7, M 15.2, M0 16.9, B4 14.5
+  H1 (M vs B1): mean difference -1.49 s (95% CI -3.69 to +0.46) | M better in 21/34 | p = 0.1736
+  H2 coverage of M over all steps 0.892 (95% CI 0.847 to 0.933) | B1 0.886 | 3.2 min
+
+====================================================================================================
+S5 SWIFTIES: spectral features missing where the muscle RMS is below 3 rounding steps
+====================================================================================================
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/base.py", line 3805, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7081, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7089, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'excluded_entirely'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_3605/1718059858.py", line 559, in <cell line: 0>
+    cfg, trials, win, ev = modify(name, ds, cfg, trials, win, muscles)
+                           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_3605/1718059858.py", line 456, in modify
+    ev = win['emg_evaluable'].astype(bool) & ~win['excluded_entirely'].astype(bool)
+                                              ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/usr/local/lib/python3.13/dist-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    raise KeyError(key) from err
+KeyError: 'excluded_entirely'
+
+====================================================================================================
+S6lo ROTATION: intensity at the lower bound of each load range (30, 40, 50%), no intensity uncertainty
+====================================================================================================
+  test subjects 34 | trials 200 | windows 13992
+  MAE at 30% (s): B1 16.7, M 15.3, M0 17.0, B4 14.5
+  H1 (M vs B1): mean difference -1.41 s (95% CI -3.56 to +0.50) | M better in 20/34 | p = 0.2150
+  H2 coverage of M over all steps 0.893 (95% CI 0.848 to 0.932) | B1 0.886 | 3.2 min
+
+====================================================================================================
+S6hi ROTATION: intensity at the upper bound of each load range (40, 50, 60%), no intensity uncertainty
+====================================================================================================
+  test subjects 34 | trials 200 | windows 13992
+  MAE at 30% (s): B1 16.7, M 15.3, M0 17.0, B4 14.5
+  H1 (M vs B1): mean difference -1.39 s (95% CI -3.58 to +0.53) | M better in 21/34 | p = 0.2556
+  H2 coverage of M over all steps 0.892 (95% CI 0.848 to 0.932) | B1 0.886 | 3.2 min
+
+saved: results/sensitivity_tests.csv, results/e1_h4_check.csv, results/sens_predictions_*.csv.gz
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/sensitivity.txt

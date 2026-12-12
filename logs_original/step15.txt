@@ -1,0 +1,75 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Step 15 run at 2026-12-08T08:03:38.154949
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | scikit-learn 1.6.1 | Linux-6.6.159+-x86_64-with-glibc2.39 | 2 CPU cores used
+global settings (selected on Rotation, N10): {"M": {"R": 0.0045, "feats": "all", "kappa": 32}, "B4": {"R": 0.0045, "kappa": 1}, "M0": {"R": 0.0045}}
+
+Training: Rotation, 34 subjects, 203 trials for the priors, 200 EMG-evaluable trials; muscles {'anterior_deltoid': 'Del', 'upper_trapezius': 'Trap'}
+Test: SWIFTIES shoulder tasks, 32 subjects, 126 EMG-evaluable trials, 10844 steps
+Intensity (% of maximum): Rotation midpoints 35 to 55 (plus or minus 5); SWIFTIES shoulder actual 17.8 to 54.2; test trials outside 30 to 60: 55
+Endurance (s), median (range): Rotation 60 (18 to 250); SWIFTIES shoulder 76 (28 to 241)
+
+====================================================================================================
+(1) Transferred methods: fitted and calibrated on Rotation, applied to SWIFTIES shoulder tasks
+====================================================================================================
+Rotation split: 24 fitting subjects, 10 calibration subjects
+transferred prior (log F on log intensity, R = 0.0045): intercept 0.214, slope -1.068, residual SD 0.307; T_cap 1250 s; test trials longer than T_cap: 0
+  MT: 59 calibration trials, 126 test trials | 0.3 min
+  B4T: 59 calibration trials, 126 test trials | 0.2 min
+  M0T: 59 calibration trials, 126 test trials | 0.1 min
+  B3T: 8 EMG features | 0.1 min
+
+====================================================================================================
+(2) M_W2: M within SWIFTIES (primary folds, settings and streams), two shared muscles
+====================================================================================================
+  code check (fold 0, all 4 primary muscles): 590 of 590 steps matched, largest difference 2.27e-13 s -> PASSED
+  32 folds computed, 0 resumed | 3.4 min
+
+====================================================================================================
+(3) Results on SWIFTIES shoulder trials (exploratory)
+====================================================================================================
+  32 subjects, 126 trials, 10844 steps
+  coverage of the 90% intervals over all steps (95% CI, transferred and M_W2):
+    MT   0.921 (0.893 to 0.942); subjects at 0.80 or more 97%
+    B4T  0.905 (0.861 to 0.945); subjects at 0.80 or more 88%
+    M0T  0.926 (0.903 to 0.944); subjects at 0.80 or more 94%
+    B3T  0.804 (0.714 to 0.890); subjects at 0.80 or more 75%
+    MW2  0.889 (0.840 to 0.930); subjects at 0.80 or more 88%
+    primary, same trials: B1 0.911, M0 0.893, M 0.897, B4 0.914, B3 0.892
+  mean interval width over all steps (s): MT 183.7, B4T 84.7, M0T 162.0, B3T 124.1, MW2 152.2, B1 170.4, M0 156.6, M 153.0, B4 94.8, B3 149.3
+  endurance predicted at the first step, median absolute log ratio to the truth: M0T 0.255, primary M0 0.244, primary B1 0.229
+
+  frac_0.3 (126 trials): subject-level MAE (s): MT 24.5, B4T 22.9, M0T 25.0, B3T 36.3, MW2 22.8 | primary, same trials: B1 22.8, M0 23.0, M 23.1, B4 20.0, B3 27.5
+    MT vs M0T: mean difference -0.52 s (95% CI -1.37 to +0.36) | better in 18/32 | p = 0.1195
+    B3T vs M0T: mean difference +11.32 s (95% CI +6.20 to +16.35) | better in 5/32 | p = 0.0000
+    B4T vs M0T: mean difference -2.11 s (95% CI -7.43 to +3.28) | better in 19/32 | p = 0.3403
+    MT vs MW2: mean difference +1.74 s (95% CI -1.19 to +4.70) | better in 15/32 | p = 0.2169
+
+  frac_0.7 (126 trials): subject-level MAE (s): MT 16.9, B4T 13.0, M0T 15.1, B3T 19.7, MW2 18.0 | primary, same trials: B1 14.7, M0 14.6, M 18.2, B4 11.6, B3 20.3
+    MT vs M0T: mean difference +1.74 s (95% CI -0.26 to +3.77) | better in 9/32 | p = 0.0280
+    B3T vs M0T: mean difference +4.62 s (95% CI +0.09 to +9.07) | better in 7/32 | p = 0.0057
+    B4T vs M0T: mean difference -2.16 s (95% CI -5.87 to +1.76) | better in 19/32 | p = 0.2539
+    MT vs MW2: mean difference -1.12 s (95% CI -3.83 to +1.48) | better in 19/32 | p = 0.4768
+
+====================================================================================================
+(4) Observation models fitted on all Rotation trials and on all SWIFTIES shoulder trials (descriptive)
+====================================================================================================
+  beta: change of the feature from the start to exhaustion; mu_c, tau: mean and SD of the trial intercepts; s: window noise;
+  beta/s: signal to noise per window; level offset: (SWIFTIES mu_c - Rotation mu_c) / Rotation tau, the shift in a
+  feature's starting level that the transferred model must read as noise or as fatigue progress
+                      beta                       mu_c                        tau                          s                   beta_over_s                  
+data              Rotation SWIFTIES shoulder Rotation SWIFTIES shoulder Rotation SWIFTIES shoulder Rotation SWIFTIES shoulder    Rotation SWIFTIES shoulder
+channel                                                                                                                                                    
+Del__log_fi          0.314             0.635  -12.546           -12.680    0.267             0.244    0.179             0.134       1.753             4.748
+Del__log_rel_rms     0.542             0.144   -0.153             0.075    0.624             0.222    0.299             0.187       1.814             0.769
+Del__mdf            -7.509           -18.589   62.440            79.518    8.688             8.305    6.464             5.776      -1.162            -3.218
+Del__mnf           -10.555           -21.736   75.148            89.412    9.719             9.031    6.116             5.210      -1.726            -4.172
+Trap__log_fi         0.446             0.266  -12.748           -12.183    0.333             0.256    0.153             0.108       2.921             2.454
+Trap__log_rel_rms    0.376             0.474   -0.035             0.063    0.314             0.252    0.216             0.185       1.742             2.562
+Trap__mdf          -15.639            -3.874   72.360            64.191   10.452             5.324    6.985             4.113      -2.239            -0.942
+Trap__mnf          -20.044            -5.554   86.962            70.930   11.836             6.588    6.710             3.473      -2.987            -1.599
+  level offset (SD of Rotation intercepts): Del__mnf +1.47, Del__mdf +1.97, Del__log_fi -0.50, Del__log_rel_rms +0.37, Trap__mnf -1.35, Trap__mdf -0.78, Trap__log_fi +1.69, Trap__log_rel_rms +0.31
+
+Total 6.6 min
+saved: results/transfer_predictions_swifties.csv.gz, transfer_tests.csv, transfer_obs_slopes.csv
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/step15.txt

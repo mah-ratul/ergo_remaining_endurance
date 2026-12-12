@@ -1,0 +1,643 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Peek 3 run at 2026-12-02T16:47:00.481548
+
+====================================================================================================
+ROTATION: verified download, Borg checks, recording length vs reported trial length
+====================================================================================================
+  Downloaded and verified, saved zip to Drive.
+  md5 OK: 1e5d9db1a0e3a53a4ef27bcd4464b60a
+  Borg rows 204, subjects 34, tasks per subject {6: 34}
+  time columns: 10_sec ... 250_sec (25)
+  end_of_trial values: {20: 204}
+  trial length (s): min 18 median 60.0 max 250
+  trial length by task (median): {'task1_35i': 111.0, 'task2_45i': 75.0, 'task3_55i': 61.5, 'task4_35e': 61.5, 'task5_45e': 51.5, 'task6_55e': 42.5}
+  trials with any DECREASE in Borg: 1 of 204
+     ('subject_28', 'task3_55i', [6, 9, 10.0, 12.0, 12.0, 14.0, 15.0, 15.0, 16.0, 17.0, 16.0, 17.0, 17.0, 18.0, 19.0, 19.0, 19.0, 19.0, 19.0, 19.0, 19.0])
+  trials with missing ratings in the middle: 0
+  trials whose reported length disagrees with the number of 10-s ratings: 10
+
+  missing recordings: 0
+  muscles per recording: {6: 204} | muscle files with equal length: 204 of 204
+  muscle file names: ['anterior_deltoid.csv', 'infraspinatus.csv', 'latissimus_dorsi.csv', 'pectoralis_major.csv', 'posterior_deltoid.csv', 'upper_trapezius.csv']
+  emg_minus_reported (s): {'count': 204.0, 'mean': 0.917, 'std': 3.214, 'min': -41.09, '5%': -0.728, '50%': 1.02, '95%': 2.977, 'max': 5.75}
+  imu_minus_emg (s): {'count': 204.0, 'mean': 0.0, 'std': 0.001, 'min': -0.01, '5%': 0.0, '50%': 0.0, '95%': 0.0, 'max': 0.01}
+  ppg_minus_emg (s): {'count': 204.0, 'mean': -0.0, 'std': 0.002, 'min': -0.01, '5%': 0.0, '50%': 0.0, '95%': 0.0, 'max': 0.01}
+  recordings SHORTER than the reported trial: 24
+  first 12 rows:
+   subject      task  length_of_trial_(sec)  emg_s  imu_s  ppg_s  emg_minus_reported
+ subject_1 task1_35i                    105 105.73 105.73 105.73                0.73
+ subject_2 task1_35i                    163 163.92 163.92 163.92                0.92
+ subject_3 task1_35i                    180 180.99 180.99 180.99                0.99
+ subject_4 task1_35i                     67  67.59  67.59  67.59                0.59
+ subject_5 task1_35i                    105 106.39 106.39 106.38                1.39
+ subject_6 task1_35i                    141 141.98 141.98 141.98                0.98
+ subject_7 task1_35i                    142 143.61 143.61 143.61                1.61
+ subject_8 task1_35i                    113 113.71 113.71 113.71                0.71
+ subject_9 task1_35i                    115 115.15 115.15 115.15                0.15
+subject_10 task1_35i                    162 159.60 159.60 159.60               -2.40
+subject_11 task1_35i                     79  80.26  80.26  80.26                1.26
+subject_12 task1_35i                    100 102.16 102.16 102.16                2.16
+
+  EMG resolution check on 6 recordings:
+    subject_28 task1_35i: smallest step 0.001 mV, std 0.1172 mV = 117.2 steps, share of exact zeros 0.006, distinct values 1360
+    subject_5 task1_35i: smallest step 0.001 mV, std 0.03138 mV = 31.4 steps, share of exact zeros 0.016, distinct values 404
+    subject_4 task3_55i: smallest step 0.001 mV, std 0.02457 mV = 24.6 steps, share of exact zeros 0.022, distinct values 282
+    subject_12 task5_45e: smallest step 0.001 mV, std 0.03721 mV = 37.2 steps, share of exact zeros 0.014, distinct values 419
+    subject_14 task2_45i: smallest step 0.001 mV, std 0.0664 mV = 66.4 steps, share of exact zeros 0.010, distinct values 629
+    subject_6 task1_35i: smallest step 0.001 mV, std 0.02087 mV = 20.9 steps, share of exact zeros 0.023, distinct values 231
+
+====================================================================================================
+CERQUEIRA: one trial EMG file header, timing, label file timing
+====================================================================================================
+
+  [subject_4/trial_3.csv] shape (87005, 8)
+  columns:
+     X [s]
+     R BICEPS BRACHII: EMG 1 [V]
+     X [s].1
+     R DELTOID ANTERIOR: EMG 2 [V]
+     X [s].5
+     R DELTOID MEDIUS: EMG 6 [V]
+     X [s].6
+     R DELTOID POSTERIOR: EMG 7 [V]
+  time: start 0.0000, end 69.091 s, median step 0.0007941 -> 1259.26 Hz, irregular steps 0.0000
+      X [s]  R BICEPS BRACHII: EMG 1 [V]   X [s].1  R DELTOID ANTERIOR: EMG 2 [V]   X [s].5  R DELTOID MEDIUS: EMG 6 [V]   X [s].6  R DELTOID POSTERIOR: EMG 7 [V]
+0  0.000000                -7.721070e-06  0.000000                      -0.000023  0.000000                -8.392460e-07  0.000000                       -0.000008
+1  0.000794                -2.873184e-06  0.000794                      -0.000024  0.000794                 1.925330e-06  0.000794                       -0.000012
+2  0.001588                -8.194968e-07  0.001588                      -0.000024  0.001588                 6.792957e-06  0.001588                       -0.000011
+
+  [subject_4/MVC/subject_4_MVC_R_DELTOID_ANTERIOR.csv] shape (75998, 3)
+  columns:
+     X [s]
+     R DELTOID ANTERIOR: EMG 2 [V]
+     R DELTOID ANTERIOR: EMG 2->filter (FilterSlidingRMS51) [V]
+  time: start 0.0000, end 39.460 s, median step 0.0005200 -> 1923.08 Hz, irregular steps 0.1376
+      X [s]  R DELTOID ANTERIOR: EMG 2 [V]  R DELTOID ANTERIOR: EMG 2->filter (FilterSlidingRMS51) [V]
+0  0.000000                            0.0                                                         0.0
+1  0.000519                            0.0                                                         0.0
+2  0.001038                            0.0                                                         0.0
+
+  labels trial_3: 3520 rows, time 0.020 to 70.40 s, values {0: 1667, 1: 1318, 2: 535}
+   label changes at (s): [[33.361, 1.0], [59.721, 2.0]]
+
+  labels trial_9: 21292 rows, time 0.020 to 425.84 s, values {0: 14751, 1: 4480, 2: 2061}
+   label changes at (s): [[295.04, 1.0], [384.64001, 2.0]]
+
+====================================================================================================
+SWIFTIES (record 15172815): README, description, summary sheet, zip listings
+====================================================================================================
+
+  [README.txt]
+    # SWIFTIES (Subject and Wearables data for Investigation of Fatiguing Tasks In Extension/flexion of Shoulder/elbow)
+    
+     This research was funded by Science Foundation Ireland under Grant number 16/RC/3918 (CONFIRM) and 12/RC/2289-P2 (INSIGHT) which are co-funded
+     under the European Regional Development Fund.
+    
+    
+    ### LICENSE
+    
+     This work is licensed under the Creative Commons Attribution 4.0 International License. 
+     To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain
+     View, CA 94042, USA.
+    
+    ### DESCRIPTION
+    
+     32 subjects (17 males, 15 females) performed 8 shoulder and elbow flexion-extension tasks with the dominant arm until fatigue. Tasks were 
+     performed at 25% and 45% of the maximum voluntary contraction (MVC) force in a static and dynamic manner. Every combination of movement (static
+     or dynamic) x joint (shoulder or elbow) x load (25% or 45% of MVC Force) was performed by every subject. Subject data includes information on 
+     demographic and anthropometrics, rate of perceived exertion (RPE), endurance time of tasks, MVC forces, and loads lifted. Sensor data includes 
+     inertial measurement unit (IMU), electromyography (EMG), motion capture (MC) and pressure insole (PI) data.  
+    
+     Please refer to the description.txt file for detailed information. 
+    
+    
+    ### INCLUDED FILES AND FOLDERS
+    
+    -'README.txt': this .txt file.
+    -'description.txt': properties of the dataset. 
+    -'FolderOrganisation.jpg': organisation and location of dataset files.
+    -'SensorsFrontView.jpg': sensor placement from the front.
+    -'SensorsArmView.jpg': sensor placement focussing on the arm.
+    -'MC_MarkerPlacement.jpg': anatomical landmarks that markers are placed for the chosen marker placement convention.
+    -'SensorDataSummary.xlsx': Quality of sensor data in the dataset (missing/partially missing/good) for each subject and sensor.
+    -'Sensor_Data' folder contains 32 folders, named 'Sub#' where # ranges from 3 to 34, one folder for each subject.		
+    		-The 32 folders from 'Sub3' to 'Sub34', each contain:
+    			-'EMG' folder:
+    				-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    				-CSV file for MVC exercises (Elbow_MVC1, Elbow_MVC2, Shoulder_MVC1, Shoulder_MVC2)
+    				-Each CSV contains data for all 5 EMG sensors used
+    			-'IMU' folder:
+    				-'Forearm' folder:
+    					-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    					-Each CSV contains data for the forearm IMU			
+    				-'Hand' folder:
+    					-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    					-Each CSV contains data for the hand IMU
+    				-'Shoulder' folder:
+    					-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    					-Each CSV contains data for the shoulder IMU
+    				-'Torso' folder:
+    					-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    					-Each CSV contains data for the torso IMU
+    				-'Upperarm' folder:
+    					-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    					-Each CSV contains data for the upperarm IMU
+    			-'MC' folder:
+    				-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    				-C3D file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    				-TAK file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    				-Each MC file contains data for 27 markers in the Upper Conventional marker set-up
+    			-'PI' folder:
+    				-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    				-Each CSV contains force data for all sensors (heel, midfoot, forefoot) for both feet and the sum of the force
+    				 per foot
+    
+    -'Subject_Data' folder:
+    	-'Borg_RPE' folder:
+    		-CSV file for each task (StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45)
+    		-Each CSV contains the Borg RPE includes the exertion score for each subject at regular intervals and at the completion of the
+    		 task
+    	-'Subject_Data' also contains the following CSV files:
+    		-'Anthropometrics': Variables include length, width and depth of arm segments
+    		-'Forces_El': Variables include MVC forces and loads lifted during elbow tasks
+    		-'Forces_Sh':  Variables include MVC forces and loads lifted during shoulder tasks
+    		-'Personal_Info': Variables include Age, Sex, Weight, Height
+    		-'Task_Times': Durations of each task for each subject
+
+  [description.txt]
+    # SWIFTIES (Subject and Wearables data for Investigation of Fatiguing Tasks In Extension/flexion of Shoulder/elbow)
+    
+     This research was funded by Science Foundation Ireland under Grant number 16/RC/3918 (CONFIRM) and 12/RC/2289-P2 (INSIGHT) which are co-funded under the European Regional Development Fund.
+    
+    
+    #### Description
+     32 subjects (17 males, 15 females) performed 8 shoulder and elbow flexion-extension tasks with the dominant arm until fatigue. Tasks were performed at 25% and 45% of the maximum voluntary 
+     contraction (MVC) force in a static and dynamic manner. Every combination of movement (static or dynamic) x joint (shoulder or elbow) x load (25% or 45% of MVC Force) was performed by every
+     subject. Subject data includes information on demographic and anthropometrics, rate of perceived exertion (RPE), endurance time of tasks, MVC forces, and loads lifted. Sensor data includes
+     inertial measurement unit (IMU), electromyography (EMG), motion capture (MC) and pressure insole (PI) data.  
+    
+    # This file contains the following sections:
+    -Participants
+    -Tasks
+    -Measurement Tools 
+    -Contents of folders in the dataset and file naming conventions
+    -References
+    ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    ### Participants
+    
+    # Inclusion criteria:
+    -Over the age of 18 years old
+    -No musculoskeletal disorders
+    -English speaking
+    -Capacity to consent
+    
+    # Participants Information
+    
+     subject_number	sex	age (years)	height (m)	dominant_hand	group
+     3		male		31	1.85		left		A
+     4		male		23	1.77		left		A
+     5		male		34	1.70		right		A
+     6		female		21	1.68		right		A
+     7		male		28	1.80		right		A
+     8		male		29	1.75		right		A
+     9		male		28	1.81		right		B 
+     10		male		28	1.76		right		B
+     11		female		25	1.58		right		A
+     12		female		31	1.65		right		A
+     13		male		28	1.82		right		B
+     14		female		36	1.73		right		A
+     15		female		25	1.70		right		B
+     16		female		24	1.65		right		A
+     17		female		21	1.67		right		B
+     18		female		23	1.63		right		B
+     19		female		24	1.62		right		B
+     20		male		21	1.75		right		A
+     21		male		34	1.83		right		B
+     22		female		34	1.67		right		A
+     23		female		32	1.64		right		B
+     24		female		31	1.63		right		B
+     25		male		33	1.72		right		B
+     26		male		26	1.80		right		B
+     27		female		28	1.59		right		B
+     28		male		30	1.70		right		B
+     29		male		23	1.75		right		B
+     30		female		25	1.70		left		A
+     31		male		29	1.72		right		A
+     32		male		26	1.95		right		B
+     33		male		27	1.83		right		B
+     34		female		22	1.65		right		A
+    ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    ### Tasks
+    -StSh25	 Static shoulder task while lifting 25% of maximum force.
+    -StSh45	 Static shoulder task while lifting 45% of maximum force.
+    -DySh25	 Dynamic shoulder task while lifting 25% of maximum force.
+    -DySh45	 Dynamic shoulder task while lifting 45% of maximum force.
+    -StEl25	 Static elbow task while lifting 25% of maximum force.
+    -StEl45	 Static elbow task while lifting 45% of maximum force.
+    -DyEl25	 Dynamic elbow task while lifting 25% of maximum force.
+    -DyEl45	 Dynamic elbow task while lifting 45% of maximum force.
+    
+    -The static position for shoulder tasks was the arm outstretched, with shoulder, elbow and wrist joints in alignment and the hand supinated. This is the same position shoulder maximum 
+     voluntary contraction (MVC) measurements were taken.
+    -The dynamic shoulder tasks involved flexing and extending the shoulder joint from down by the individuals' side (0 degrees) to the static position (90 degrees) while all joints remained 
+    aligned and the hand supinated. 
+    -The static position for elbow tasks was the shoulder at 0 degrees and the elbow joint bent to 90 degrees, wrist was inline with elbow joint the hand was supinated.This is the same position
+     elbow MVC measurements were taken.
+    -The dynamic elbow tasks involved flexing and extending the elbow joint from down by the individuals' side (0 degrees) to the static position (90 degrees) while elbow and wrist joints 
+     remained aligned and the hand supinated. 
+    -All dynamic tasks followed a 50 beats per minute metronome, where the first beat was at 0 degrees and the second beat was at 90 degrees.
+    -Endurance time (in seconds) was recorded for each task.
+    -All tasks were performed until fatigue or if the required rate of movement for dynamic tasks could not be maintained due to fatigue. Task was terminated if any pain was experienced by 
+     the participant.
+    
+    -MVC measurements were performed in the static task positions, two each for the shoulder and elbow joints. The mean force value, in Newtons, was used to determine the mass of the dumbbells
+     lifted by participants during the 25% and 45% tasks. 
+     The closest dumbbell to 25% and 45% of the MVC force (out of 0.5, 1, 2, 3, 4, 5, 6, 7.5, 10 kg) were used for the tasks.
+    
+    -Raw data are included in the files and empty cells are replaced with not a number (NaN).
+    ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    ### Measurement tools 
+    
+    -Surface electromyography (EMG) system (BTS FREEEMG 300, BTS Bioengineering, Italy) was used to record muscle electrical activity with a sampling frequency of 1000 Hz during MVC measurement
+     and all 8 tasks. EMG sensors were located on the anterior deltoid, trapezius descendens, biceps bracchi caput longus, triceps caput longus, and latissimus dorsi on the dominant side of the body according to 
+     SENIAM guidelines and [1] for latissimus dorsi as this muscle does not appear in the guidelines.
+    
+    -Inertial measurement unit (IMU) system (MTw Awinda, Xsens Technologies B.V., Enschede, The Netherlands) was used to record accelerometer, gyroscope, magnetometer, quaternions and eular 
+     angle data with a sampling frequency of 100 Hz during all 8 tasks. IMU sensors were located on the shoulder, torso, upper arm, forearm and hand on the dominant side of the body.
+    
+    -Motion capture (MC) system (OptiTrack, NaturalPoint, Inc., Corvallis, OR, USA) was used to record marker data of 27 markers arranged in the Upper Conventional configuration at a frequency 
+     of 180H during all 8 tasks. 
+    
+    -Loadsol pressure insoles (Novel GmbH, Munich, Germany) was used to record force data for the heel, midfoot and forefoot of both feet during all 8 tasks with a sampling frequency of 100 Hz.
+    
+    -The Borg RPE scale [2] was used to evaluate exertion levels of participant, ranging from 6 (no exertion) to 20 (maximum exertion). 
+     Borg scores were recorded:
+    		before each task to ensure the participant was fully rested prior to commencing the task 
+    		at 5 seconds into a task
+    		every 15 seconds for 25% max force tasks, i.e. 15s, 30s, 45s, 60s, etc. 
+    		every 10 seocnds for 45% max force tasks, i.e. 10s, 20s, 30s, 40s, 50s, etc.
+    
+    -Karolinska Sleepiness Scale [3] score was recorded prior to tasks in order to evaluate their mental alertness.
+    
+    -Anthropometric measuring tape was used to measure arm segments for the anthropometric data which followed guidelines from [4,5].
+    
+    -The clinically validated OMRON BF511 Body Composition Monitor [6] was used to generate variables in the personal factors file, such as weight, BMI, fat %, muscle %, visceral fat.
+    
+    ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    ### Contents of folders in the dataset and file naming conventions
+    
+    -The dataset contains two main folders: 'Subject_Data' and 'Sensor_Data' and the following files:
+    		'README.txt'
+    		'description.txt' (present file)
+    		'SensorDataSummary.xlsx'
+    		'FolderOrganisation.jpg'
+    		'SensorsFrontView.jpg'
+    		'SensorsArmView.jpg'
+    		'MC_MarkerPlacement.jpg'
+    
+    		'README.txt' provides a brief description of the dataset methodology and organisation.
+    		The 'SensorDataSummary.xlsx' details missing or partially missing data from the data set for each subject, task and sensor using colour-coded organisation. Comments are 
+     		listed which refer to no missing data (green), missing data (red), or partially missing data (orange) such as multiple small gaps or few large gaps in motion capture data 		which can be easily interpolated, or noisy data which can be processed fur
+    
+    										IMU			MC			EMG			PI			Total
+    		Ideal No. Files Present per Task (all subjects)			160 (5 files*32 subs)	96 (3 files*32 subs)	32 (1 file*32 subs)	32 (1 file*32 subs)	320
+    		Ideal No. Files Present for all Tasks (all subjects)		1280 (160*8 tasks)	768 (96*8 tasks)	256 (32*8 tasks)	256 (32*8 tasks)	2560
+    		Ideal No. Files Present for all Tasks incl. MVC (all subjects)	1280			768			384 (256+(4*32) MVCs)	256			2688
+    		Missing files							81			0			3			0			84
+    		Actual No. Files						1199			768			381			256			2604
+    		of which have partially missing data				1			12			1			2			16
+    
+    	
+    		'FolderOrganisation.jpg' details the layout of the dataset and file locations.
+    		'SensorsFrontView.jpg' and 'SensorsArmView.jpg' show marker placement which is described in more detail in this 'description.txt' file.
+    		'MC_MarkerPlacement.jpg' details the anatomical landmarks that are associated with the marker placement convention chosen for this study.
+    	
+    -Subject information is located in the folder 'Subject_Data'.
+     This folder includes a folder named 'Borg_RPE' and the following files:
+    		'Anthropometrics.csv' 	
+    		'Forces_El.csv'	
+    		'Forces_Sh.csv'
+    		'Personal_Info.csv'
+    		'Task_Times.csv'
+    
+    
+     The ‘Anthropometrics.csv’ includes:
+    
+     ‘UpperarmL’:		Length of upperarm (cm)
+     ‘ForearmL’:		Length of forearm (cm)
+     ‘HandL’:		Length of hand (cm)
+     ‘PalmL’:		Length of palm (cm)
+     ‘UAWProximal’:		Width of upperarm at the proximal end (cm)
+     ‘UAWMid’:		Width of upperarm at the middle (cm)
+     ‘UAWDistal’:		Width of upperarm at the distal end (cm)
+     ‘UADProximal’:		Depth of upperarm at the proximal end (cm)
+     ‘UADMid’:		Depth of upperarm at the middle (cm)
+     ‘UADDistal’:		Depth of upperarm at the distal end (cm)
+     ‘FAWProximal’:		Width of forearm at the proximal end (cm)
+     ‘FAWMid’:		Width of forearm at the middle (cm)
+     ‘FAWDistal’:		Width of forearm at the distal end (cm)
+     ‘FADProximal’:		Depth of forearm at the proximal end (cm)
+     ‘FADMid’:		Depth of forearm at the middle (cm)
+     ‘FADDistal’:		Depth of forearm at the distal end (cm)
+     ‘HAWMid’:		Width of hand at the middle (cm)
+     ‘HADMid’:		Depth of hand at the middle (cm) 
+     
+    
+     The ‘Forces_El.csv’ includes:
+    
+     ‘ElMaxF1’:		Force produced, in Newtons, during the first elbow maximum voluntary contraction 
+     ‘ElMaxF2’:		Force produced, in Newtons, during the second elbow maximum voluntary contraction 
+     ‘ElF_Mean’:		Mean force, in Newtons, of the elbow maximum voluntary contractions
+     ‘Load_El25’:		Mass of the dumbbell, in kg, lifted during the elbow tasks at 25% 
+     ‘SI_El25’:		Standardised intensity of the dumbbell during the elbow tasks at 25% (Force of the load divided by the maximum force of the elbow)
+     ‘Load_El45’:		Mass of the dumbbell, in kg, lifted during the elbow tasks at 45% 
+     ‘SI_El45’:		Standardised intensity of the dumbbell during the elbow tasks at 45% (Force of the load divided by the maximum force of the elbow) 
+    
+    
+     The ‘Forces_Sh.csv’ includes:
+    
+     ‘ShMaxF1’:		Force produced, in Newtons, during the first shoulder maximum voluntary contraction 
+     ‘ShMaxF2’:		Force produced, in Newtons, during the second shoulder maximum voluntary contraction 
+     ‘ShF_Mean’:		Mean force, in Newtons, of the shoulder maximum voluntary contractions
+     ‘Load_Sh25’:		Mass of the dumbbell, in kg, lifted during the shoulder tasks at 25% 
+     ‘SI_Sh25’:		Standardised intensity of the dumbbell during the shoulder tasks at 25% (Force of the load divided by the maximum force of the shoulder)
+     ‘Load_Sh45’:		Mass of the dumbbell, in kg, lifted during the shoulder tasks at 45% 
+     ‘SI_Sh45’:		Standardised intensity of the dumbbell during the shoulder tasks at 45% (Force of the load divided by the maximum force of the shoulder)
+    
+    
+     The ‘Personal_Info.csv’ includes:
+    
+     ‘Sex’:			M = Male, F = Female
+     ‘Age’:			Age in years
+     ‘Weight’:		Weight in kg
+     ‘Height’:		Height in m
+     ‘BMI’:			Body mass index (kg/m^2) using OMRON BF511 Body Composition Monitor
+     ‘Fat’:			Fat (%) using OMRON BF511 Body Composition Monitor
+     ‘Muscle’:		Muscle (%) using OMRON BF511 Body Composition Monitor
+     ‘VisceralFat’:		Visceral Fat (no units) using OMRON BF511 Body Composition Monitor
+     ‘DomHand’:		Dominant hand (self-reported); R = Right, L = Left
+     ‘InsolesSize’:		Size of pressure insoles and shoe in European sizes (39, 43 or 45)
+     ‘Exercise_Days’:	The number of days per week the participants is active
+     ‘Exercise_Type’:	The type of exercise the participant takes part in 		
+     ‘KSS’:			Karolinska Sleepiness Scale score before the tasks were performed
+    
+    
+     The ‘Task_Times.csv’ includes:
+    
+     ‘Group’:		Task orders were completed in two order; A = Group A, B = Group B. 
+    			Task order of Group A is StSh25, StSh45, DySh25, DySh45, StEl25, StEl45, DyEl25, DyEl45
+    			Task order of Group B is StSh25, StEl45, DySh25, DyEl45, StSh45, StEl25, DySh45, DyEl25
+     ‘StSh25’:		Time to fatigue, in seconds, for the static shoulder task at 25% of MVC Force
+     ‘StEl25’:		Time to fatigue, in seconds, for the static elbow task at 25% of MVC Force
+     ‘DySh25’:		Time to fatigue, in seconds, for the dynamic shoulder task at 25% of MVC Force
+     ‘DyEl25’:		Time to fatigue, in seconds, for the dynamic elbow task at 25% of MVC Force
+     ‘StSh45’:		Time to fatigue, in seconds, for the static shoulder task at 45% of MVC Force
+     ‘StEl45’:		Time to fatigue, in seconds, for the static elbow task at 45% of MVC Force
+     ‘DySh45’:		Time to fatigue, in seconds, for the dynamic shoulder task at 45% of MVC Force
+     ‘DyEl45’:		Time to fatigue, in seconds, for the dynamic elbow task at 45% of MVC Force
+    
+    
+    -'Borg_RPE' folder is present in the 'Subject_Data' folder.
+     The folder includes the following files:
+     		'StSh25.csv'
+    		'StSh45.csv'
+    		'DySh25.csv'
+    		'DySh45.csv'
+     		'StEl25.csv'
+    		'StEl45.csv'
+    		'DyEl25.csv'
+    		'DyEl45.csv'
+    
+    All of the csv files in the 'Borg_RPE' folder include:
+    
+    'Time':			Time, in seconds, at which the Borg RPE score was recorded, this differed depending on tasks at 25% and 45% of the maxmium force
+    'Sub#':			Score on the Borg Rate of Perceived Exertion scale, between 6 and 20, for subject numbers 3-34
+    'Borg_End_of_Task':	Score on the Borg Rate of Perceived Exertion scale at which the endurance limit was reached, this was 20 across all subjects and tasks
+    'Time_End_of_Task':	Time, in seconds, at which the endurance limit was reached
+    
+
+  [SensorDataSummary.xlsx / Sheet1] shape (54, 42)
+                Unnamed: 0                                  StSh25 Unnamed: 2 Unnamed: 3 Unnamed: 4 StSh45 Unnamed: 6 Unnamed: 7 Unnamed: 8 DySh25 Unnamed: 10 Unnamed: 11 Unnamed: 12 DySh45 Unnamed: 14 Unnamed: 15 Unnamed: 16 StEl25 Unnamed: 18 Unnamed: 19 Unnamed: 20 StEl45 Unnamed: 22 Unnamed: 23 Unnamed: 24 DyEl25 Unnamed: 26 Unnamed: 27 Unnamed: 28 DyEl45 Unnamed: 30 Unnamed: 31 Unnamed: 32 MVC (EMG) Unnamed: 34 Unnamed: 35 Unnamed: 36            Comments                                                                                                  Unnamed: 38                                          Unnamed: 39                                       Unnamed: 40            Unnamed: 41
+0                 Sub. No.                                     IMU         MC        EMG         PI    IMU         MC        EMG         PI    IMU          MC         EMG          PI    IMU          MC         EMG          PI    IMU          MC         EMG          PI    IMU          MC         EMG          PI    IMU          MC         EMG          PI    IMU          MC         EMG          PI       El1         El2         Sh1         Sh2                 IMU                                                                                                           MC                                                  EMG                                                PI              MVC (EMG)
+1                        3                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+2                        4                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+3                        5                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                          DySh45 (gaps: RFIN), DyEl25 (gaps: RUPA), DyEL45 (gaps: RFIN, RWRB)                                                  NaN                                               NaN                    NaN
+4                        6                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+5                        7                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                            No StSh25                                               NaN  Shoulder MVCs missing
+6                        8                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                           DySh45 (gap: LPSI)                                                  NaN                                               NaN                    NaN
+7                        9                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN      StSh25 (no UA)                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+8                       10                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                         StSh45 (gaps: LASI, RPSI), DyEl45 (gaps: RFRM, RWRB)                                                  NaN                                               NaN                    NaN
+9                       11                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN  StSh45 (no RFIN), DySh25 (no STRN; gaps: RASI, RPSI), DyEl25 (gaps: RUPA, RFIN, RFRM), DyEl45 (gaps: RUPA).  StEl45 (half of recording is present - all sensors)                                               NaN                    NaN
+10                      12                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                            StEl25+DySh25+DyEl25 (gaps: RBHD)                                                  NaN                                               NaN                    NaN
+11                      13                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                   DyEl25+DyEl45 (gaps: RUPA)                                                  NaN                                               NaN                    NaN
+12                      14                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                               DyEl45 (gaps: RUPA), DyEl25 (gaps: RFRM, RFIN)                                                  NaN                DyEl25 and DySh25 (No Left Insole)                    NaN
+13                      15                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+14                      16                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                 DySh25 (gap: LBHD), DyEl25 (gaps: LBHD),  StEl45 (gap: RWRB)                                                  NaN                                               NaN                    NaN
+15                      17                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN   StEl45 (FA falls)                                                DySh25 (no LFRM), DyEl45 (no LFRM) - left is not dominant arm                                                  NaN                                               NaN                    NaN
+16                      18                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+17                      19                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                           StEl25 (gap: RWRB)                                                  NaN                                               NaN                    NaN
+18                      20                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                               StEl25 (gaps: RWRB), DyEl45 (gaps: RFIN, RWRB)             StSh25 (Bicep cuts out for a few frames)                                               NaN                    NaN
+19                      21                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN  StEl25 (noisey HA)                                                                              StEl25 (gaps: LBHD, LFHD, RBHD)                                  StEl25 (Bicep, Del)  StSh25 (both insoles cut out ifor a few frames).                    NaN
+20                      22                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                    StEl25 (Trap, first part of task)                                               NaN                    NaN
+21                      23                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+22                      24                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+23                      25                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+24                      26                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+25                      27                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+26                      28                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+27                      29                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN              No IMU                                                                     StEl45 (gaps: RWRB), DyEl25 (gaps: LBHD)                                                  NaN                                               NaN                    NaN
+28                      30                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN              No IMU                                                                                                          NaN                                           Noisey Lat                                               NaN                    NaN
+29                      31                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                          DyEl45 (gaps: RFIN)                                                  NaN                                               NaN                    NaN
+30                      32                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                               StSh45 (gaps: RWRA), StEl45 (gaps: RFIN, RWRB)                                         DyEl45 (Lat)                                               NaN                    NaN
+31                      33                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+32                      34                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                       StEl45 (gaps: RWRB), StSh45 (gaps: C7)                                           Noisey Lat                                               NaN                    NaN
+33                     NaN                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+34                  Legend                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+35                     NaN                     All Data is Present        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+36                     NaN                  Partially Missing Data        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+37                     NaN                                 No Data        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+38  Black text in comments  Noisey data, or interpolation required        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+39                     NaN                                     NaN        NaN        NaN        NaN    NaN        NaN        NaN        NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN    NaN         NaN         NaN         NaN       NaN         NaN         NaN         NaN                 NaN                                                                                                          NaN                                                  NaN                                               NaN                    NaN
+
+  Subject_Data.zip: 13 files, 0.00 GB uncompressed; types {'.csv': 13}
+  folders (3 levels, first 50):
+    Subject_Data/Anthropometrics.csv: 1
+    Subject_Data/Borg_RPE/DyEl25.csv: 1
+    Subject_Data/Borg_RPE/DyEl45.csv: 1
+    Subject_Data/Borg_RPE/DySh25.csv: 1
+    Subject_Data/Borg_RPE/DySh45.csv: 1
+    Subject_Data/Borg_RPE/StEl25.csv: 1
+    Subject_Data/Borg_RPE/StEl45.csv: 1
+    Subject_Data/Borg_RPE/StSh25.csv: 1
+    Subject_Data/Borg_RPE/StSh45.csv: 1
+    Subject_Data/Forces_El.csv: 1
+    Subject_Data/Forces_Sh.csv: 1
+    Subject_Data/Personal_Info.csv: 1
+    Subject_Data/Task_Times.csv: 1
+  EMG-named files: 0, 0.00 GB
+
+  [Subject_Data/Anthropometrics.csv]
+    Sub,UpperarmL,ForearmL,HandL,PalmL,UAWProximal,UAWMid,UAWDistal,UADProximal,UADMid,UADDistal,FAWProximal,FAWMid,FAWDistal,FADProximal,FADMid,FADDistal,HAWMid,HADMid
+    3,32,28,19,13,12,11,9,10,9,8.5,9.5,7,5,7,8,6,10,2.5
+    4,31,29,17,10,15,10,8.5,10,9.5,8,9,8,6,7,8,4.5,9,2.5
+    5,34,25,17.5,10,11.44,9.69,7.87,10.36,8.91,6.86,7.74,7.24,5.54,8.09,7.55,4.08,8.22,3.37
+    6,36,24.4,17.5,10,7.26,6.75,6.15,7.13,6.25,6.3,6.13,6.05,5.13,6.21,6.79,3.72,7.71,3.29
+    7,37,29,19,12,7.24,7.58,8.9,10.99,8.97,8.47,9.51,8.8,6.04,8.73,8.37,4.75,9.39,3.58
+    8,32,25,17,9.5,13.48,10.7,8.6,8.72,8.41,8.09,9.09,7.94,5.47,7.66,7.54,4.75,7.46,3.28
+    9,36,30,19,11,8.77,8.29,7.95,9.43,8.26,8.39,9.39,7.99,6.44,8.75,8.89,4.19,8.35,4.5
+
+  [Subject_Data/Borg_RPE/DyEl25.csv]
+    Time,Sub3,Sub4,Sub5,Sub6,Sub7,Sub8,Sub9,Sub10,Sub11,Sub12,Sub13,Sub14,Sub15,Sub16,Sub17,Sub18,Sub19,Sub20,Sub21,Sub22,Sub23,Sub24,Sub25,Sub26,Sub27,Sub28,Sub29,Sub30,Sub31,Sub32,Sub33,Sub34
+    0,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+    5,7,7,8,6,11,7,6,7,6,8,7,9,11,10,7,8,6,6,8,7,11,8,8,7,9,7,6,6,8,9,8,10
+    15,9,11,10,7,13,8,8,10,6,10,7,12,12,10,7,10,8,8,9,8,12,11,9,10,11,9,7,7,12,12,12,11
+    30,13,12,12,9,15,10,9,12,8,14,7,14,13,12,9,13,11,9,10,10,13,14,11,12,12,10,9,9,14,14,15,12
+    45,16,14,15,11,16,1,11,14,11,16,8,18,14,12,11,14,11,13,10,11,14,15,13,13,15,11,11,11,16,16,16,13
+    60,18,15,18,14,17,112,13,15,12,19,9,19,15,13,13,15,13,16,11,13,16,16,15,15,17,12,12,15,18,17,17,15
+    75,20,17,20,16,19,13,14,17,14,,11,,17,14,15,16,15,18,13,14,17,18,17,17,19,13,13,18,19,19,18,16
+
+  [Subject_Data/Borg_RPE/DyEl45.csv]
+    Time,Sub3,Sub4,Sub5,Sub6,Sub7,Sub8,Sub9,Sub10,Sub11,Sub12,Sub13,Sub14,Sub15,Sub16,Sub17,Sub18,Sub19,Sub20,Sub21,Sub22,Sub23,Sub24,Sub25,Sub26,Sub27,Sub28,Sub29,Sub30,Sub31,Sub32,Sub33,Sub34
+    0,6,6,6,6,7,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+    5,10,11,10,6,13,7,6,11,7,9,9,13,12,12,7,8,6,7,11,7,10,8,9,8,11,10,8,6,13,8,6,13
+    10,13,12,19,7,14,9,7,14,8,11,10,14,12,12,8,9,7,9,11,9,11,11,11,10,13,13,10,7,14,9,7,13
+    20,14,14,,8,15,10,8,16,8,13,11,15,13,13,11,12,10,12,13,11,13,13,13,12,15,16,12,8,16,13,8,13
+    30,17,16,,10,16,12,10,19,9,17,13,17,14,14,13,14,12,15,14,13,14,14,14,15,18,18,13,10,18,17,12,15
+    40,19,18,,12,18,13,13,20,10,18,15,19,15,14,15,16,14,18,16,14,15,16,17,17,19,18,14,13,19,19,15,16
+    50,,19,,15,19,15,15,,11,19,18,,16,15,18,17,151,,19,15,17,17,18,18,20,1,16,18,,20,18,17
+
+  [Subject_Data/Borg_RPE/DySh25.csv]
+    Time,Sub3,Sub4,Sub5,Sub6,Sub7,Sub8,Sub9,Sub10,Sub11,Sub12,Sub13,Sub14,Sub15,Sub16,Sub17,Sub18,Sub19,Sub20,Sub21,Sub22,Sub23,Sub24,Sub25,Sub26,Sub27,Sub28,Sub29,Sub30,Sub31,Sub32,Sub33,Sub34
+    0,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+    5,7,7,8,6,9,7,6,6,6,8,7,6,7,10,6,7,7,7,7,7,9,6,7,6,11,8,7,6,10,7,6,8
+    15,9,8,10,7,12,8,7,7,7,9,8,9,8,10,7,8,9,9,9,8,10,7,7,8,14,10,11,6,11,9,10,10
+    30,11,10,15,8,14,9,7,11,9,12,9,13,10,11,8,11,10,10,11,12,12,8,11,11,17,12,13,7,15,12,14,13
+    45,14,12,18,9,15,10,8,14,11,13,12,16,11,11,10,13,11,14,12,15,14,9,15,13,19,13,14,9,17,14,17,15
+    60,16,15,20,12,17,13,11,16,12,16,15,19,13,13,12,16,13,16,14,17,16,9,17,15,,13,15,11,17,16,19,16
+    75,19,18,,15,18,14,12,17,15,18,17,,14,14,13,17,15,18,15,18,18,10,19,18,,15,17,15,19,17,,17
+
+  Sensor_Data.zip: 2604 files, 54.06 GB uncompressed; types {'.csv': 2092, '.c3d': 256, '.tak': 256}
+  folders (3 levels, first 50):
+    Sensor_Data/Sub10/EMG: 12
+    Sensor_Data/Sub10/IMU: 40
+    Sensor_Data/Sub10/MC: 24
+    Sensor_Data/Sub10/PI: 8
+    Sensor_Data/Sub11/EMG: 12
+    Sensor_Data/Sub11/IMU: 40
+    Sensor_Data/Sub11/MC: 24
+    Sensor_Data/Sub11/PI: 8
+    Sensor_Data/Sub12/EMG: 12
+    Sensor_Data/Sub12/IMU: 40
+    Sensor_Data/Sub12/MC: 24
+    Sensor_Data/Sub12/PI: 8
+    Sensor_Data/Sub13/EMG: 12
+    Sensor_Data/Sub13/IMU: 40
+    Sensor_Data/Sub13/MC: 24
+    Sensor_Data/Sub13/PI: 8
+    Sensor_Data/Sub14/EMG: 12
+    Sensor_Data/Sub14/IMU: 40
+    Sensor_Data/Sub14/MC: 24
+    Sensor_Data/Sub14/PI: 8
+    Sensor_Data/Sub15/EMG: 12
+    Sensor_Data/Sub15/IMU: 40
+    Sensor_Data/Sub15/MC: 24
+    Sensor_Data/Sub15/PI: 8
+    Sensor_Data/Sub16/EMG: 12
+    Sensor_Data/Sub16/IMU: 40
+    Sensor_Data/Sub16/MC: 24
+    Sensor_Data/Sub16/PI: 8
+    Sensor_Data/Sub17/EMG: 12
+    Sensor_Data/Sub17/IMU: 40
+    Sensor_Data/Sub17/MC: 24
+    Sensor_Data/Sub17/PI: 8
+    Sensor_Data/Sub18/EMG: 12
+    Sensor_Data/Sub18/IMU: 40
+    Sensor_Data/Sub18/MC: 24
+    Sensor_Data/Sub18/PI: 8
+    Sensor_Data/Sub19/EMG: 12
+    Sensor_Data/Sub19/IMU: 40
+    Sensor_Data/Sub19/MC: 24
+    Sensor_Data/Sub19/PI: 8
+    Sensor_Data/Sub20/EMG: 12
+    Sensor_Data/Sub20/IMU: 40
+    Sensor_Data/Sub20/MC: 24
+    Sensor_Data/Sub20/PI: 8
+    Sensor_Data/Sub21/EMG: 12
+    Sensor_Data/Sub21/IMU: 40
+    Sensor_Data/Sub21/MC: 24
+    Sensor_Data/Sub21/PI: 8
+    Sensor_Data/Sub22/EMG: 12
+    Sensor_Data/Sub22/IMU: 40
+  EMG-named files: 381, 1.23 GB
+    Sensor_Data/Sub10/EMG/DyEl25.csv  (4.14 MB)
+    Sensor_Data/Sub10/EMG/DyEl45.csv  (1.92 MB)
+    Sensor_Data/Sub10/EMG/DySh25.csv  (4.79 MB)
+    Sensor_Data/Sub10/EMG/DySh45.csv  (3.71 MB)
+    Sensor_Data/Sub10/EMG/Elbow_MVC1.csv  (0.27 MB)
+    Sensor_Data/Sub10/EMG/Elbow_MVC2.csv  (0.20 MB)
+    Sensor_Data/Sub10/EMG/Shoulder_MVC1.csv  (0.23 MB)
+    Sensor_Data/Sub10/EMG/Shoulder_MVC2.csv  (0.21 MB)
+    Sensor_Data/Sub10/EMG/StEl25.csv  (4.83 MB)
+    Sensor_Data/Sub10/EMG/StEl45.csv  (2.44 MB)
+    Sensor_Data/Sub10/EMG/StSh25.csv  (3.45 MB)
+    Sensor_Data/Sub10/EMG/StSh45.csv  (2.29 MB)
+    Sensor_Data/Sub11/EMG/DyEl25.csv  (8.07 MB)
+    Sensor_Data/Sub11/EMG/DyEl45.csv  (5.60 MB)
+    Sensor_Data/Sub11/EMG/DySh25.csv  (9.81 MB)
+    Sensor_Data/Sub11/EMG/DySh45.csv  (5.22 MB)
+    Sensor_Data/Sub11/EMG/Elbow_MVC1.csv  (0.20 MB)
+    Sensor_Data/Sub11/EMG/Elbow_MVC2.csv  (0.18 MB)
+    Sensor_Data/Sub11/EMG/Shoulder_MVC1.csv  (0.18 MB)
+    Sensor_Data/Sub11/EMG/Shoulder_MVC2.csv  (0.18 MB)
+
+  [Sensor_Data/Sub10/EMG/DyEl25.csv]
+    Time,Del,Trap,Bicep,Tricep,Lat
+    0.001,0.002,0.0055,-0.0172,0.0083,-0.0042
+    0.002,0.003,0.0061,-0.0581,0.0013,-0.0037
+    0.003,0.0013,-0.0003,-0.106,0.0004,-0.0043
+    0.004,-0.0038,-0.0012,-0.0475,-0.0021,0.0027
+    0.005,-0.0018,0.0041,-0.024,-0.0074,0.0099
+    0.006,-0.0023,0.002,-0.0167,-0.001,0.0054
+    0.007,-0.0028,0.0003,-0.0231,-0.0002,-0.0005
+
+  [Sensor_Data/Sub10/EMG/DyEl45.csv]
+    Time,Del,Trap,Bicep,Tricep,Lat
+    0.001,0.003,0.003,0.0286,0.0082,0.0068
+    0.002,-0.0027,0.0073,0.0251,0.0047,0.002
+    0.003,0.0011,0.0068,0.0219,0.0043,0.0062
+    0.004,0.0032,0.0074,0.019,-0.002,-0.0025
+    0.005,0.0016,0.0024,0.0216,0.0058,-0.0037
+    0.006,0.0057,0.0004,0.0143,0.0112,-0.0114
+    0.007,-0,-0.0038,0.0121,0.0121,-0.0084
+
+  [Sensor_Data/Sub10/EMG/Elbow_MVC1.csv]
+    Time,Del,Trap,Bicep,Tricep,Lat
+    0.001,0.0011,-0.0036,-0.4333,0.0006,0.0019
+    0.002,0.008,0.0013,-0.3034,0.0016,0.0107
+    0.003,0.0053,0.0008,-0.1853,0.0026,0.0187
+    0.004,0.0061,0.0049,-0.0167,0.009,0.021
+    0.005,0.0067,-0.0008,0.0956,0.0098,0.0231
+    0.006,0.0031,-0.0002,0.1567,0.0105,0.021
+    0.007,-0.0026,-0.0079,0.2491,0.004,0.0228
+
+  [Sensor_Data/Sub10/EMG/Elbow_MVC2.csv]
+    Time,Del,Trap,Bicep,Tricep,Lat
+    0.001,0.0076,0.0228,-0.1534,0.0012,-0.0284
+    0.002,0.0136,0.0245,-0.0111,0.0017,-0.0142
+    0.003,0.0143,0.0158,0.2129,0.0034,0.0026
+    0.004,0.0136,-0.0006,0.3024,-0.0024,0.0092
+    0.005,0.0106,-0.0252,0.384,-0.0018,0.0031
+    0.006,0.0101,-0.0482,0.311,-0.0025,0.0012
+    0.007,0.0126,-0.057,0.2002,0.0017,-0.0073
+
+  [Sensor_Data/Sub10/EMG/Shoulder_MVC1.csv]
+    Time,Del,Trap,Bicep,Tricep,Lat
+    0.001,0.3508,0.0072,-0.0174,-0.0115,-0.0122
+    0.002,0.2698,-0.0229,-0.0036,-0.0064,-0.0424
+    0.003,0.0973,-0.0267,0.0095,-0.0018,-0.0464
+    0.004,-0.0149,-0.0157,0.0078,0.0022,-0.0357
+    0.005,-0.1984,0.0008,0.0094,0.0011,-0.0457
+    0.006,-0.3216,0.0218,0.0135,0.0021,-0.037
+    0.007,-0.3439,0.0357,0.0048,0.0032,-0.018
+
+Saved full output to /content/drive/MyDrive/fatigue_data/logs/dataset_peek3.txt

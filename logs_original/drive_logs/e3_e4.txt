@@ -1,0 +1,197 @@
+E3/E4 run at 2026-12-03T12:44:13.245523
+Settings: {"seed": 20261202, "n_boot_e3": 2000, "thresholds_s": [15.0, 30.0], "missed_below_s": 5.0, "premature_above_s": 60.0}
+Python 3.13.18 | numpy 2.4.6 | pandas 2.2.3 | scipy 1.16.3 | Linux-6.6.159+-x86_64-with-glibc2.39
+
+====================================================================================================
+ROTATION | test steps 13992 | trials 200 | subjects 34
+====================================================================================================
+
+E3  subject-level MAE of remaining time (s) by elapsed fraction:
+checkpoint   0.1   0.2   0.3   0.4   0.5   0.6   0.7   0.8   0.9
+method                                                          
+B0          16.9  16.9  16.9  16.8  16.5  15.8  14.8  13.0  10.3
+B1          16.9  16.9  16.7  16.2  15.2  13.7  11.2  10.7  13.4
+B2          17.2  17.2  17.0  16.5  15.5  13.8  11.8  10.6  12.0
+B3          19.3  19.1  18.9  19.0  18.5  16.8  14.2  10.8   7.9
+B4          17.0  15.6  14.5  13.2  12.8  11.3   9.7   7.5   5.0
+M0          17.1  17.1  16.9  16.3  15.2  13.5  11.3  10.1  11.9
+M           17.1  16.4  15.2  14.4  14.1  13.9  14.2  14.7  15.5
+
+E3  coverage of 90% intervals:
+checkpoint   0.1   0.2   0.3   0.4   0.5   0.6   0.7   0.8   0.9
+method                                                          
+B0          0.91  0.92  0.92  0.94  0.92  0.91  0.90  0.90  0.85
+B1          0.91  0.92  0.92  0.94  0.95  0.94  0.94  0.92  0.88
+B2          0.92  0.92  0.94  0.94  0.94  0.93  0.93  0.92  0.84
+B3          0.90  0.92  0.93  0.94  0.92  0.92  0.91  0.90  0.90
+B4          0.91  0.91  0.91  0.90  0.88  0.91  0.93  0.95  0.96
+M0          0.92  0.92  0.94  0.94  0.94  0.94  0.92  0.92  0.84
+M           0.91  0.91  0.95  0.94  0.95  0.95  0.93  0.92  0.82
+
+E3  first checkpoint at which the 95% CI of the MAE difference against B1 lies entirely below zero:
+    B0 : 90% (all checkpoints with a benefit: 90%)
+    B2 : none
+    B3 : 90% (all checkpoints with a benefit: 90%)
+    B4 : 80% (all checkpoints with a benefit: 80%, 90%)
+    M0 : 90% (all checkpoints with a benefit: 90%)
+    M  : none
+
+E4  early warning (share of trials: timely 5 to 60 s before exhaustion | premature > 60 s | missed < 5 s or none)
+  rule point, threshold 15 s:
+    B1   timely 0.56 | premature 0.04 | missed 0.41 | median lead 17.0 s (27% of endurance)
+    B2   timely 0.42 | premature 0.03 | missed 0.55 | median lead 13.0 s (25% of endurance) | timely vs B1 -0.13 (better in 3, worse in 21), p = 0.0002
+    B3   timely 0.78 | premature 0.07 | missed 0.15 | median lead 22.0 s (35% of endurance) | timely vs B1 +0.22 (better in 23, worse in 5), p = 0.0012
+    B4   timely 0.88 | premature 0.03 | missed 0.10 | median lead 16.0 s (29% of endurance) | timely vs B1 +0.31 (better in 27, worse in 3), p = 0.0000
+    M0   timely 0.43 | premature 0.01 | missed 0.56 | median lead 13.0 s (23% of endurance) | timely vs B1 -0.13 (better in 5, worse in 21), p = 0.0010
+    M    timely 0.59 | premature 0.02 | missed 0.39 | median lead 15.5 s (27% of endurance) | timely vs B1 +0.03 (better in 18, worse in 13), p = 0.6517
+  rule point, threshold 30 s:
+    B1   timely 0.84 | premature 0.07 | missed 0.09 | median lead 30.0 s (53% of endurance)
+    B2   timely 0.80 | premature 0.08 | missed 0.12 | median lead 30.0 s (48% of endurance) | timely vs B1 -0.04 (better in 1, worse in 8), p = 0.0273
+    B3   timely 0.81 | premature 0.14 | missed 0.04 | median lead 36.0 s (58% of endurance) | timely vs B1 -0.03 (better in 11, worse in 14), p = 0.7429
+    B4   timely 0.91 | premature 0.07 | missed 0.02 | median lead 30.0 s (53% of endurance) | timely vs B1 +0.07 (better in 14, worse in 6), p = 0.0245
+    M0   timely 0.82 | premature 0.07 | missed 0.11 | median lead 30.0 s (50% of endurance) | timely vs B1 -0.02 (better in 5, worse in 8), p = 0.7708
+    M    timely 0.80 | premature 0.05 | missed 0.15 | median lead 29.0 s (50% of endurance) | timely vs B1 -0.05 (better in 10, worse in 12), p = 0.4717
+  rule conservative, threshold 15 s:
+    B1   timely 0.83 | premature 0.17 | missed 0.01 | median lead 37.0 s (62% of endurance)
+    B2   timely 0.83 | premature 0.15 | missed 0.01 | median lead 38.0 s (62% of endurance) | timely vs B1 +0.00 (better in 4, worse in 4), p = 0.3828
+    B3   timely 0.77 | premature 0.23 | missed 0.01 | median lead 45.0 s (73% of endurance) | timely vs B1 -0.06 (better in 2, worse in 12), p = 0.0065
+    B4   timely 0.90 | premature 0.10 | missed 0.00 | median lead 33.5 s (60% of endurance) | timely vs B1 +0.07 (better in 11, worse in 1), p = 0.0024
+    M0   timely 0.82 | premature 0.17 | missed 0.01 | median lead 37.5 s (62% of endurance) | timely vs B1 -0.01 (better in 3, worse in 5), p = 1.0000
+    M    timely 0.82 | premature 0.14 | missed 0.04 | median lead 36.0 s (62% of endurance) | timely vs B1 -0.00 (better in 2, worse in 4), p = 1.0000
+  rule conservative, threshold 30 s:
+    B1   timely 0.67 | premature 0.34 | missed 0.00 | median lead 52.0 s (89% of endurance)
+    B2   timely 0.67 | premature 0.33 | missed 0.00 | median lead 51.5 s (86% of endurance) | timely vs B1 +0.00 (better in 4, worse in 3), p = 0.6094
+    B3   timely 0.60 | premature 0.40 | missed 0.00 | median lead 56.0 s (95% of endurance) | timely vs B1 -0.06 (better in 2, worse in 11), p = 0.0427
+    B4   timely 0.69 | premature 0.30 | missed 0.00 | median lead 51.0 s (86% of endurance) | timely vs B1 +0.03 (better in 8, worse in 4), p = 0.0923
+    M0   timely 0.66 | premature 0.34 | missed 0.00 | median lead 52.0 s (88% of endurance) | timely vs B1 -0.00 (better in 3, worse in 4), p = 1.0000
+    M    timely 0.66 | premature 0.34 | missed 0.01 | median lead 52.0 s (88% of endurance) | timely vs B1 -0.01 (better in 4, worse in 5), p = 0.8711
+
+====================================================================================================
+SWIFTIES | test steps 25216 | trials 251 | subjects 32
+====================================================================================================
+
+E3  subject-level MAE of remaining time (s) by elapsed fraction:
+checkpoint   0.1   0.2   0.3   0.4   0.5   0.6   0.7   0.8   0.9
+method                                                          
+B0          28.8  28.8  28.8  28.6  28.0  26.8  24.7  21.3  16.7
+B1          28.7  28.7  28.5  27.4  25.0  21.4  18.0  18.7  23.2
+B2          29.4  29.4  28.9  27.6  25.4  22.4  19.5  18.6  22.0
+B3          33.4  34.2  35.7  35.0  33.3  28.9  24.8  19.6  14.7
+B4          28.3  26.4  25.3  24.0  21.1  17.9  14.7  10.8   7.0
+M0          29.3  29.2  28.8  27.4  24.8  21.3  18.1  17.2  23.3
+M           28.9  28.9  28.2  26.6  25.7  24.1  23.4  23.8  26.4
+
+E3  coverage of 90% intervals:
+checkpoint   0.1   0.2   0.3   0.4   0.5   0.6   0.7   0.8   0.9
+method                                                          
+B0          0.91  0.92  0.94  0.92  0.90  0.89  0.88  0.88  0.84
+B1          0.91  0.92  0.94  0.94  0.93  0.92  0.93  0.91  0.86
+B2          0.91  0.93  0.94  0.92  0.94  0.94  0.91  0.89  0.78
+B3          0.90  0.92  0.90  0.90  0.88  0.89  0.88  0.89  0.88
+B4          0.87  0.87  0.88  0.88  0.90  0.94  0.94  0.95  0.95
+M0          0.89  0.92  0.93  0.94  0.94  0.94  0.93  0.86  0.79
+M           0.90  0.94  0.94  0.95  0.93  0.96  0.94  0.88  0.79
+
+E3  first checkpoint at which the 95% CI of the MAE difference against B1 lies entirely below zero:
+    B0 : 90% (all checkpoints with a benefit: 90%)
+    B2 : none
+    B3 : 90% (all checkpoints with a benefit: 90%)
+    B4 : 80% (all checkpoints with a benefit: 80%, 90%)
+    M0 : none
+    M  : none
+
+E4  early warning (share of trials: timely 5 to 60 s before exhaustion | premature > 60 s | missed < 5 s or none)
+  rule point, threshold 15 s:
+    B1   timely 0.29 | premature 0.04 | missed 0.67 | median lead 23.0 s (30% of endurance)
+    B2   timely 0.10 | premature 0.01 | missed 0.89 | median lead 13.0 s (21% of endurance) | timely vs B1 -0.19 (better in 2, worse in 24), p = 0.0001
+    B3   timely 0.53 | premature 0.15 | missed 0.31 | median lead 29.0 s (32% of endurance) | timely vs B1 +0.24 (better in 25, worse in 5), p = 0.0002
+    B4   timely 0.73 | premature 0.04 | missed 0.23 | median lead 20.5 s (27% of endurance) | timely vs B1 +0.44 (better in 26, worse in 1), p = 0.0000
+    M0   timely 0.12 | premature 0.01 | missed 0.88 | median lead 18.0 s (26% of endurance) | timely vs B1 -0.17 (better in 3, worse in 23), p = 0.0002
+    M    timely 0.27 | premature 0.03 | missed 0.69 | median lead 20.0 s (23% of endurance) | timely vs B1 -0.01 (better in 12, worse in 15), p = 0.5279
+  rule point, threshold 30 s:
+    B1   timely 0.56 | premature 0.14 | missed 0.30 | median lead 32.0 s (41% of endurance)
+    B2   timely 0.47 | premature 0.10 | missed 0.43 | median lead 30.0 s (40% of endurance) | timely vs B1 -0.09 (better in 6, worse in 19), p = 0.0203
+    B3   timely 0.61 | premature 0.26 | missed 0.12 | median lead 41.0 s (50% of endurance) | timely vs B1 +0.05 (better in 17, worse in 10), p = 0.2357
+    B4   timely 0.78 | premature 0.17 | missed 0.05 | median lead 36.0 s (45% of endurance) | timely vs B1 +0.23 (better in 24, worse in 3), p = 0.0001
+    M0   timely 0.46 | premature 0.09 | missed 0.45 | median lead 29.0 s (42% of endurance) | timely vs B1 -0.10 (better in 7, worse in 21), p = 0.0045
+    M    timely 0.51 | premature 0.12 | missed 0.37 | median lead 31.0 s (42% of endurance) | timely vs B1 -0.05 (better in 10, worse in 15), p = 0.2957
+  rule conservative, threshold 15 s:
+    B1   timely 0.61 | premature 0.35 | missed 0.04 | median lead 46.5 s (57% of endurance)
+    B2   timely 0.57 | premature 0.37 | missed 0.06 | median lead 48.0 s (58% of endurance) | timely vs B1 -0.04 (better in 6, worse in 12), p = 0.2060
+    B3   timely 0.55 | premature 0.41 | missed 0.04 | median lead 54.5 s (66% of endurance) | timely vs B1 -0.05 (better in 4, worse in 15), p = 0.0432
+    B4   timely 0.68 | premature 0.31 | missed 0.02 | median lead 44.0 s (57% of endurance) | timely vs B1 +0.07 (better in 16, worse in 10), p = 0.0676
+    M0   timely 0.59 | premature 0.36 | missed 0.05 | median lead 47.0 s (56% of endurance) | timely vs B1 -0.02 (better in 10, worse in 12), p = 0.6245
+    M    timely 0.57 | premature 0.37 | missed 0.06 | median lead 49.0 s (61% of endurance) | timely vs B1 -0.03 (better in 9, worse in 12), p = 0.3468
+  rule conservative, threshold 30 s:
+    B1   timely 0.49 | premature 0.51 | missed 0.01 | median lead 62.0 s (76% of endurance)
+    B2   timely 0.46 | premature 0.53 | missed 0.01 | median lead 65.0 s (80% of endurance) | timely vs B1 -0.02 (better in 5, worse in 8), p = 0.3059
+    B3   timely 0.42 | premature 0.57 | missed 0.01 | median lead 69.0 s (87% of endurance) | timely vs B1 -0.06 (better in 2, worse in 12), p = 0.0145
+    B4   timely 0.50 | premature 0.50 | missed 0.00 | median lead 60.0 s (76% of endurance) | timely vs B1 +0.01 (better in 10, worse in 10), p = 0.5204
+    M0   timely 0.47 | premature 0.53 | missed 0.00 | median lead 64.0 s (78% of endurance) | timely vs B1 -0.02 (better in 9, worse in 9), p = 0.2929
+    M    timely 0.45 | premature 0.54 | missed 0.01 | median lead 65.0 s (79% of endurance) | timely vs B1 -0.04 (better in 4, worse in 10), p = 0.0350
+
+====================================================================================================
+CERQUEIRA | test steps 36156 | trials 116 | subjects 12
+====================================================================================================
+
+E3  subject-level MAE of remaining time (s) by elapsed fraction:
+checkpoint    0.1    0.2    0.3    0.4    0.5    0.6    0.7    0.8    0.9
+method                                                                   
+B0          148.3  148.2  146.1  141.1  132.7  120.1  105.0   87.8   68.2
+B1          147.9  142.4  126.6  115.5  102.8   92.0   95.4  123.3  144.9
+B2          146.0  142.6  134.2  121.7  107.1   94.0   84.7   83.7   99.9
+B3          173.1  170.7  162.5  148.4  126.7  104.8   81.6   62.2   43.6
+B4          147.3  142.3  120.1  106.9   98.5   91.0   73.3   59.2   62.2
+M0          145.9  142.7  134.2  121.3  107.0   94.1   84.7   83.4   99.9
+M           144.3  137.1  129.7  120.8  108.4   97.2   90.0   87.8  102.0
+
+E3  coverage of 90% intervals:
+checkpoint   0.1   0.2   0.3   0.4   0.5   0.6   0.7   0.8   0.9
+method                                                          
+B0          0.94  0.93  0.92  0.91  0.91  0.91  0.91  0.89  0.83
+B1          0.94  0.94  0.94  0.92  0.93  0.94  0.92  0.85  0.71
+B2          0.95  0.96  0.94  0.94  0.94  0.94  0.90  0.85  0.71
+B3          0.91  0.95  0.97  0.94  0.97  0.96  0.95  0.95  0.91
+B4          0.95  0.97  0.97  0.91  0.87  0.90  0.89  0.91  0.81
+M0          0.93  0.95  0.93  0.93  0.94  0.94  0.89  0.84  0.67
+M           0.93  0.96  0.96  0.94  0.94  0.94  0.89  0.85  0.66
+
+E3  first checkpoint at which the 95% CI of the MAE difference against B1 lies entirely below zero:
+    B0 : 80% (all checkpoints with a benefit: 80%, 90%)
+    B2 : 80% (all checkpoints with a benefit: 80%, 90%)
+    B3 : 80% (all checkpoints with a benefit: 80%, 90%)
+    B4 : 80% (all checkpoints with a benefit: 80%, 90%)
+    M0 : 80% (all checkpoints with a benefit: 80%, 90%)
+    M  : 80% (all checkpoints with a benefit: 80%, 90%)
+
+E4  early warning (share of trials: timely 5 to 60 s before exhaustion | premature > 60 s | missed < 5 s or none)
+  rule point, threshold 15 s:
+    B1   timely 0.08 | premature 0.09 | missed 0.84 | median lead 57.2 s (22% of endurance)
+    B2   timely 0.00 | premature 0.00 | missed 1.00 | median lead nan s (nan% of endurance) | timely vs B1 -0.09 (better in 0, worse in 8), p = 0.0078
+    B3   timely 0.10 | premature 0.19 | missed 0.71 | median lead 75.1 s (28% of endurance) | timely vs B1 +0.03 (better in 4, worse in 3), p = 0.6406
+    B4   timely 0.05 | premature 0.03 | missed 0.92 | median lead 49.7 s (32% of endurance) | timely vs B1 -0.04 (better in 2, worse in 7), p = 0.3516
+    M0   timely 0.00 | premature 0.00 | missed 1.00 | median lead nan s (nan% of endurance) | timely vs B1 -0.09 (better in 0, worse in 8), p = 0.0078
+    M    timely 0.00 | premature 0.00 | missed 1.00 | median lead nan s (nan% of endurance) | timely vs B1 -0.09 (better in 0, worse in 8), p = 0.0078
+  rule point, threshold 30 s:
+    B1   timely 0.20 | premature 0.13 | missed 0.67 | median lead 38.8 s (23% of endurance)
+    B2   timely 0.00 | premature 0.00 | missed 1.00 | median lead nan s (nan% of endurance) | timely vs B1 -0.20 (better in 0, worse in 10), p = 0.0020
+    B3   timely 0.19 | premature 0.38 | missed 0.43 | median lead 92.8 s (42% of endurance) | timely vs B1 -0.02 (better in 3, worse in 4), p = 0.6875
+    B4   timely 0.24 | premature 0.09 | missed 0.66 | median lead 39.4 s (28% of endurance) | timely vs B1 +0.01 (better in 5, worse in 4), p = 1.0000
+    M0   timely 0.00 | premature 0.00 | missed 1.00 | median lead nan s (nan% of endurance) | timely vs B1 -0.20 (better in 0, worse in 10), p = 0.0020
+    M    timely 0.02 | premature 0.03 | missed 0.95 | median lead 128.2 s (43% of endurance) | timely vs B1 -0.18 (better in 1, worse in 10), p = 0.0020
+  rule conservative, threshold 15 s:
+    B1   timely 0.14 | premature 0.61 | missed 0.25 | median lead 103.1 s (60% of endurance)
+    B2   timely 0.19 | premature 0.40 | missed 0.41 | median lead 98.0 s (47% of endurance) | timely vs B1 +0.06 (better in 6, worse in 4), p = 0.3379
+    B3   timely 0.17 | premature 0.77 | missed 0.06 | median lead 147.8 s (68% of endurance) | timely vs B1 +0.03 (better in 3, worse in 3), p = 0.8750
+    B4   timely 0.26 | premature 0.57 | missed 0.17 | median lead 83.1 s (50% of endurance) | timely vs B1 +0.12 (better in 7, worse in 0), p = 0.0156
+    M0   timely 0.20 | premature 0.41 | missed 0.40 | median lead 90.7 s (45% of endurance) | timely vs B1 +0.06 (better in 7, worse in 3), p = 0.2051
+    M    timely 0.19 | premature 0.50 | missed 0.31 | median lead 82.7 s (54% of endurance) | timely vs B1 +0.05 (better in 5, worse in 3), p = 0.2344
+  rule conservative, threshold 30 s:
+    B1   timely 0.09 | premature 0.85 | missed 0.05 | median lead 140.3 s (72% of endurance)
+    B2   timely 0.13 | premature 0.73 | missed 0.14 | median lead 116.4 s (64% of endurance) | timely vs B1 +0.05 (better in 4, worse in 2), p = 0.1562
+    B3   timely 0.09 | premature 0.88 | missed 0.03 | median lead 179.6 s (83% of endurance) | timely vs B1 +0.00 (better in 3, worse in 2), p = 1.0000
+    B4   timely 0.11 | premature 0.82 | missed 0.07 | median lead 120.3 s (68% of endurance) | timely vs B1 +0.02 (better in 3, worse in 1), p = 0.5000
+    M0   timely 0.11 | premature 0.74 | missed 0.15 | median lead 120.2 s (65% of endurance) | timely vs B1 +0.03 (better in 4, worse in 2), p = 0.4062
+    M    timely 0.11 | premature 0.73 | missed 0.16 | median lead 133.4 s (66% of endurance) | timely vs B1 +0.02 (better in 3, worse in 1), p = 0.3750
+
+saved: results/e3_curves.csv, e3_first_benefit.csv, e4_warning.csv, e4_tests.csv

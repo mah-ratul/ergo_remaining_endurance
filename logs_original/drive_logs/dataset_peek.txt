@@ -1,0 +1,275 @@
+Dataset peek run at 2026-12-02T16:22:36.423400
+
+====================================================================================================
+ROTATION (Yasar et al. 2024)   (Zenodo record 8415066)
+====================================================================================================
+
+  WSD4FEDSRM.zip: 8375 files, 1.63 GB uncompressed
+  file types: {'.csv': 8373, '.txt': 2}
+  top-level entries (count of files under each):
+    WSD4FEDSRM: 8375
+  second-level entries (first 30):
+    WSD4FEDSRM/Borg data: 1
+    WSD4FEDSRM/Demographic and antropometric data: 6
+    WSD4FEDSRM/description.txt: 1
+    WSD4FEDSRM/EMG, IMU, and PPG data: 8364
+    WSD4FEDSRM/KSS data: 1
+    WSD4FEDSRM/MVIC force data: 1
+    WSD4FEDSRM/README.txt: 1
+  first 80 file paths with sizes:
+    WSD4FEDSRM/Borg data/borg_data.csv  (0.01 MB)
+    WSD4FEDSRM/Demographic and antropometric data/body_composition.csv  (0.00 MB)
+    WSD4FEDSRM/Demographic and antropometric data/breadth.csv  (0.00 MB)
+    WSD4FEDSRM/Demographic and antropometric data/circumference.csv  (0.00 MB)
+    WSD4FEDSRM/Demographic and antropometric data/demographic.csv  (0.00 MB)
+    WSD4FEDSRM/Demographic and antropometric data/depth.csv  (0.00 MB)
+    WSD4FEDSRM/Demographic and antropometric data/length.csv  (0.00 MB)
+    WSD4FEDSRM/description.txt  (0.02 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/anterior_deltoid.csv  (0.56 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/infraspinatus.csv  (0.56 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/latissimus_dorsi.csv  (0.56 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/pectoralis_major.csv  (0.55 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/posterior_deltoid.csv  (0.56 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/EMG data/upper_trapezius.csv  (0.56 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Forearm/acc_forearm.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Forearm/gyr_forearm.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Forearm/mag_forearm.csv  (0.21 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Hand/acc_hand.csv  (0.23 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Hand/gyr_hand.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Hand/mag_hand.csv  (0.21 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Pelvis/acc_pelvis.csv  (0.21 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Pelvis/gyr_pelvis.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Pelvis/mag_pelvis.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Shoulder/acc_shoulder.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Shoulder/gyr_shoulder.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Shoulder/mag_shoulder.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Sternum/acc_sternum.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Sternum/gyr_sternum.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Sternum/mag_sternum.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Upper arm/acc_upper_arm.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Upper arm/gyr_upper_arm.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/IMU data/Upper arm/mag_upper_arm.csv  (0.22 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 1/PPG data/ppg.csv  (0.30 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/EMG data/anterior_deltoid.csv  (0.51 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/EMG data/infraspinatus.csv  (0.51 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/EMG data/latissimus_dorsi.csv  (0.51 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/EMG data/pectoralis_major.csv  (0.51 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/EMG data/posterior_deltoid.csv  (0.51 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/EMG data/upper_trapezius.csv  (0.52 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Forearm/acc_forearm.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Forearm/gyr_forearm.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Forearm/mag_forearm.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Hand/acc_hand.csv  (0.21 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Hand/gyr_hand.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Hand/mag_hand.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Pelvis/acc_pelvis.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Pelvis/gyr_pelvis.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Pelvis/mag_pelvis.csv  (0.21 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Shoulder/acc_shoulder.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Shoulder/gyr_shoulder.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Shoulder/mag_shoulder.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Sternum/acc_sternum.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Sternum/gyr_sternum.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Sternum/mag_sternum.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Upper arm/acc_upper_arm.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Upper arm/gyr_upper_arm.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/IMU data/Upper arm/mag_upper_arm.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 10/PPG data/ppg.csv  (0.27 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/EMG data/anterior_deltoid.csv  (0.51 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/EMG data/infraspinatus.csv  (0.50 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/EMG data/latissimus_dorsi.csv  (0.50 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/EMG data/pectoralis_major.csv  (0.50 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/EMG data/posterior_deltoid.csv  (0.51 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/EMG data/upper_trapezius.csv  (0.50 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Forearm/acc_forearm.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Forearm/gyr_forearm.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Forearm/mag_forearm.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Hand/acc_hand.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Hand/gyr_hand.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Hand/mag_hand.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Pelvis/acc_pelvis.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Pelvis/gyr_pelvis.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Pelvis/mag_pelvis.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Shoulder/acc_shoulder.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Shoulder/gyr_shoulder.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Shoulder/mag_shoulder.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Sternum/acc_sternum.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Sternum/gyr_sternum.csv  (0.20 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Sternum/mag_sternum.csv  (0.19 MB)
+    WSD4FEDSRM/EMG, IMU, and PPG data/30-40_ external rotation/Subject 11/IMU data/Upper arm/acc_upper_arm.csv  (0.19 MB)
+  [WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 3/IMU data/Shoulder/mag_shoulder.csv] first 8 lines:
+    mag_x(a.u.),mag_y(a.u.),mag_z(a.u.)
+    0.51123,0.219971,-0.551025
+    0.51123,0.218018,-0.548828
+    0.50293,0.209473,-0.546387
+    0.50708,0.209473,-0.546387
+    0.509277,0.209473,-0.544189
+    0.50708,0.213623,-0.548584
+    0.509277,0.213623,-0.548584
+  [WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 3/IMU data/Hand/mag_hand.csv] first 8 lines:
+    mag_x(a.u.),mag_y(a.u.),mag_z(a.u.)
+    -0.639893,0.046631,0.476563
+    -0.642334,0.051025,0.472168
+    -0.642334,0.048828,0.483154
+    -0.642334,0.048828,0.470215
+    -0.637939,0.048828,0.474365
+    -0.637939,0.048828,0.476563
+    -0.642334,0.048828,0.472412
+  [WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 3/IMU data/Pelvis/acc_pelvis.csv] first 8 lines:
+    acc_x(m/s^2),acc_y(m/s^2),acc_z(m/s^2)
+    9.685884,-0.63299,3.427465
+    9.680397,-0.620051,3.407274
+    9.701172,-0.627034,3.396486
+    9.701368,-0.626302,3.396062
+    9.684068,-0.632364,3.366963
+    9.70938,-0.696598,3.408331
+    9.709064,-0.634379,3.476656
+  [WSD4FEDSRM/EMG, IMU, and PPG data/MVIC force external rotation first/Subject 3/IMU data/Forearm/mag_forearm.csv] first 8 lines:
+    mag_x(a.u.),mag_y(a.u.),mag_z(a.u.)
+    -0.446533,0.048828,0.675781
+    -0.446045,0.038574,0.676025
+    -0.442139,0.044678,0.682129
+    -0.446045,0.040527,0.671631
+    -0.441895,0.040527,0.677979
+    -0.446045,0.038574,0.671631
+    -0.439941,0.044678,0.675781
+
+====================================================================================================
+CERQUEIRA (Cerqueira et al. 2024)   (Zenodo record 14182446)
+====================================================================================================
+
+  Metadata.xlsx: 0.01 MB
+  [Metadata.xlsx] sheet "Folha1"
+    shape (14, 10)
+    columns: ['Subject_id', 'Anthropometric data', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9']
+   Subject_id Anthropometric data   Unnamed: 2   Unnamed: 3    Unnamed: 4 Unnamed: 5  Unnamed: 6        Unnamed: 7          Unnamed: 8         Unnamed: 9
+0         NaN         Weight (Kg)  Height (cm)  Age (years)  Gender (M/F)        IMC         NaN  Exercise habits?  Workouts per week?  Had coffee today?
+1         1.0                63.5          170           27             F  21.972318         NaN               Yes                   3                Yes
+2         2.0                46.8          154           23             F  19.733513         NaN               Yes                   2                Yes
+3         3.0                  83          184           22             M  24.515595         NaN               Yes                   4                Yes
+4         4.0                  57          167           23             F  20.438166         NaN               Yes                   6                Yes
+5         5.0                  68          174           33             M  22.460034         NaN               Yes                   2                Yes
+6         6.0                  77          177           24             M  24.577867         NaN               Yes                   5                Yes
+7         7.0                  84          188           20             M   23.76641         NaN               Yes                   2                 No
+
+  protocol.xlsx: 1.09 MB
+  [protocol.xlsx] sheet "Folha1"
+    shape (27, 9)
+    columns: ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8']
+   Unnamed: 0         Unnamed: 1        Unnamed: 2  Unnamed: 3            Unnamed: 4 Unnamed: 5  Unnamed: 6  Unnamed: 7               Unnamed: 8
+0         NaN                NaN               NaN         NaN                   NaN        NaN         NaN         NaN                      NaN
+1         NaN  Trial Description               NaN         NaN                   NaN        NaN         NaN         NaN  Uniarticular movements:
+2         NaN                NaN               NaN         NaN                   NaN        NaN         NaN         NaN                      NaN
+3         NaN              Trial     Movement Type         NaN       Agonist muscle         NaN         NaN         NaN                      NaN
+4         NaN                  1  uni-articular *          NaN    R DELTOID ANTERIOR        NaN         NaN         NaN                      NaN
+5         NaN                  2  uni-articular *          NaN    L DELTOID ANTERIOR        NaN         NaN         NaN                      NaN
+6         NaN                  3  uni-articular *          NaN   R DELTOID POSTERIOR        NaN         NaN         NaN                      NaN
+7         NaN                  4  uni-articular *          NaN   L DELTOID POSTERIOR        NaN         NaN         NaN                      NaN
+
+  sEMG_data.zip: 13 files, 3.30 GB uncompressed
+  file types: {'.zip': 13}
+  top-level entries (count of files under each):
+    sEMG_data: 13
+  second-level entries (first 30):
+    sEMG_data/subject_1.zip: 1
+    sEMG_data/subject_10.zip: 1
+    sEMG_data/subject_11.zip: 1
+    sEMG_data/subject_12.zip: 1
+    sEMG_data/subject_13.zip: 1
+    sEMG_data/subject_2.zip: 1
+    sEMG_data/subject_3.zip: 1
+    sEMG_data/subject_4.zip: 1
+    sEMG_data/subject_5.zip: 1
+    sEMG_data/subject_6.zip: 1
+    sEMG_data/subject_7.zip: 1
+    sEMG_data/subject_8.zip: 1
+    sEMG_data/subject_9.zip: 1
+  first 13 file paths with sizes:
+    sEMG_data/subject_1.zip  (272.60 MB)
+    sEMG_data/subject_10.zip  (182.28 MB)
+    sEMG_data/subject_11.zip  (231.56 MB)
+    sEMG_data/subject_12.zip  (278.66 MB)
+    sEMG_data/subject_13.zip  (373.56 MB)
+    sEMG_data/subject_2.zip  (237.87 MB)
+    sEMG_data/subject_3.zip  (316.72 MB)
+    sEMG_data/subject_4.zip  (164.03 MB)
+    sEMG_data/subject_5.zip  (191.30 MB)
+    sEMG_data/subject_6.zip  (215.84 MB)
+    sEMG_data/subject_7.zip  (171.66 MB)
+    sEMG_data/subject_8.zip  (344.55 MB)
+    sEMG_data/subject_9.zip  (315.03 MB)
+  NOTE: 13 nested zip files inside, e.g. ['sEMG_data/subject_1.zip', 'sEMG_data/subject_10.zip', 'sEMG_data/subject_11.zip', 'sEMG_data/subject_12.zip', 'sEMG_data/subject_13.zip']
+
+  self_perceived_fatigue_index.zip: 13 files, 0.01 GB uncompressed
+  file types: {'.zip': 13}
+  top-level entries (count of files under each):
+    self_perceived_fatigue_index: 13
+  second-level entries (first 30):
+    self_perceived_fatigue_index/subject_1.zip: 1
+    self_perceived_fatigue_index/subject_10.zip: 1
+    self_perceived_fatigue_index/subject_11.zip: 1
+    self_perceived_fatigue_index/subject_12.zip: 1
+    self_perceived_fatigue_index/subject_13.zip: 1
+    self_perceived_fatigue_index/subject_2.zip: 1
+    self_perceived_fatigue_index/subject_3.zip: 1
+    self_perceived_fatigue_index/subject_4.zip: 1
+    self_perceived_fatigue_index/subject_5.zip: 1
+    self_perceived_fatigue_index/subject_6.zip: 1
+    self_perceived_fatigue_index/subject_7.zip: 1
+    self_perceived_fatigue_index/subject_8.zip: 1
+    self_perceived_fatigue_index/subject_9.zip: 1
+  first 13 file paths with sizes:
+    self_perceived_fatigue_index/subject_1.zip  (0.50 MB)
+    self_perceived_fatigue_index/subject_10.zip  (0.32 MB)
+    self_perceived_fatigue_index/subject_11.zip  (0.41 MB)
+    self_perceived_fatigue_index/subject_12.zip  (0.58 MB)
+    self_perceived_fatigue_index/subject_13.zip  (0.71 MB)
+    self_perceived_fatigue_index/subject_2.zip  (0.44 MB)
+    self_perceived_fatigue_index/subject_3.zip  (0.59 MB)
+    self_perceived_fatigue_index/subject_4.zip  (0.29 MB)
+    self_perceived_fatigue_index/subject_5.zip  (0.34 MB)
+    self_perceived_fatigue_index/subject_6.zip  (0.45 MB)
+    self_perceived_fatigue_index/subject_7.zip  (0.31 MB)
+    self_perceived_fatigue_index/subject_8.zip  (0.70 MB)
+    self_perceived_fatigue_index/subject_9.zip  (0.61 MB)
+  NOTE: 13 nested zip files inside, e.g. ['self_perceived_fatigue_index/subject_1.zip', 'self_perceived_fatigue_index/subject_10.zip', 'self_perceived_fatigue_index/subject_11.zip', 'self_perceived_fatigue_index/subject_12.zip', 'self_perceived_fatigue_index/subject_13.zip']
+
+====================================================================================================
+SWIFTIES (O Sullivan 2024)   (Zenodo record 11202226)
+====================================================================================================
+
+  README.txt: FAILED to fetch (404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/README.txt?download=1)
+
+  description.txt: FAILED to fetch (404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/description.txt?download=1)
+
+  SensorDataSummary.xlsx: FAILED to fetch (404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/SensorDataSummary.xlsx?download=1)
+
+  Sensor_Data.zip: FAILED to read remotely (RemoteIOError: 404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/Sensor_Data.zip?download=1)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/remotezip.py", line 260, in fetch
+    res, range_header = self._request(kwargs)
+                        ~~~~~~~~~~~~~^^^^^^^^
+requests.exceptions.HTTPError: 404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/Sensor_Data.zip?download=1
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_2548/594674686.py", line 132, in <cell line: 0>
+    with RemoteZip(url) as z:
+         ~~~~~~~~~^^^^^
+remotezip.RemoteIOError: 404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/Sensor_Data.zip?download=1
+
+  Subject_Data.zip: FAILED to read remotely (RemoteIOError: 404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/Subject_Data.zip?download=1)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/remotezip.py", line 260, in fetch
+    res, range_header = self._request(kwargs)
+                        ~~~~~~~~~~~~~^^^^^^^^
+requests.exceptions.HTTPError: 404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/Subject_Data.zip?download=1
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_2548/594674686.py", line 132, in <cell line: 0>
+    with RemoteZip(url) as z:
+         ~~~~~~~~~^^^^^
+remotezip.RemoteIOError: 404 Client Error: NOT FOUND for url: https://zenodo.org/records/11202226/files/Subject_Data.zip?download=1
