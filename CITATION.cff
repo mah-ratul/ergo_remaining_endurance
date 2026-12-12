@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Calibrated online prediction of remaining endurance time from surface electromyography and perceived exertion: code and records"
-version: 1.0.0
+version: 1.0.1
+date-released: 2026-12-12
 license: MIT
 authors:
   - family-names: Ratul

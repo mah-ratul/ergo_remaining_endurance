@@ -4,9 +4,11 @@ Md. Mahmudul Hasan Ratul, Department of Industrial Engineering and Management, K
 
 **Registration.** The analysis plan and its addendum (in `docs/`) were registered on OSF on 12 December 2026 as a retrospective, open-ended registration, after all analyses were completed: https://doi.org/10.17605/OSF.IO/53E82 (https://osf.io/53e82).
 
-**Archived code.** Version 1.0.0 of this package is archived on Zenodo: https://doi.org/10.5281/zenodo.25112379.
+**Archived code.** This package is archived on Zenodo, version 1.0.0 at https://doi.org/10.5281/zenodo.25112379; later versions are listed on that record's page.
 
-This package holds the code, analysis plan, run logs and tools needed to reproduce every result of the paper from the three datasets. Package version 1.0.0, assembled on 9 December 2026 and completed on 12 December 2026.
+**Results and features.** The 99 result tables and the extracted features of the original run are archived on Zenodo: https://doi.org/10.5281/zenodo.25113283.
+
+This package holds the code, analysis plan, run logs and tools needed to reproduce every result of the paper from the three datasets. Package version 1.0.1, 12 December 2026. Version 1.0.0 was assembled on 9 December 2026 and completed on 12 December 2026; version 1.0.1 adds the editable Figure 1, the links to the archived code, results and registration, and corrections to this README. No analysis code or result changed.
 
 ## What is in the package
 
