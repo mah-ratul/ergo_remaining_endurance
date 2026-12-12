@@ -4,6 +4,8 @@ Md. Mahmudul Hasan Ratul, Department of Industrial Engineering and Management, K
 
 **Registration.** The analysis plan and its addendum (in `docs/`) were registered on OSF on 12 December 2026 as a retrospective, open-ended registration, after all analyses were completed: https://doi.org/10.17605/OSF.IO/53E82 (https://osf.io/53e82).
 
+**Archived code.** Version 1.0.0 of this package is archived on Zenodo: https://doi.org/10.5281/zenodo.25112379.
+
 This package holds the code, analysis plan, run logs and tools needed to reproduce every result of the paper from the three public datasets. Package version 1.0.0, assembled on 9 December 2026 and completed on 12 December 2026.
 
 ## What is in the package
@@ -64,11 +66,11 @@ The scripts detect Colab by the presence of `/content`. Elsewhere they read the 
 
 ## What has and has not been verified
 
-Every analysis step was first tested on synthetic data and then run once on the real data; the logs of those runs are in `logs_original/`. Steps that re-used earlier results checked, before reporting anything, that their code reproduced the earlier predictions (differences of about 10^-13 s). `run_all.py` and the tools were tested on synthetic data: re-running steps s17 and s18 through `run_all.py` reproduced their earlier outputs exactly (71 of 71 files identical within 10^-6), and s13b ran correctly in the namespace of s13. A complete clean re-run on the real data, from download to figures, has not yet been done; it is the check this package exists for.
+Every analysis step was first tested on synthetic data and then run once on the real data; the logs of those runs are in `logs_original/`. Steps that re-used earlier results checked, before reporting anything, that their code reproduced the earlier predictions (differences of about 10^-13 s). `run_all.py` and the tools were tested on synthetic data: re-running steps s17 and s18 through `run_all.py` reproduced their earlier outputs exactly (71 of 71 files identical within 10^-6), and s13b ran correctly in the namespace of s13. A complete clean re-run on the real data, from download to figures, was done on 12 December 2026 and reproduced all 99 result tables exactly (see "Result of a clean re-run" above and `results_reference/`).
 
 ## Analysis plan and preregistration
 
-The analysis plan and its addendum were written and dated in a private project workspace before each analysis was run. If they are deposited in a public registry (for example OSF) before submission, add the link here; the paper calls them a preregistration only if the deposit was made before the analysis, and otherwise an analysis plan written before the analysis.
+The analysis plan and its addendum were written and dated in a private project workspace before each analysis was run. They were deposited on OSF on 12 December 2026, after all analyses were completed, as a retrospective registration: https://doi.org/10.17605/OSF.IO/53E82. The paper therefore calls them an analysis plan written before the analysis, not a preregistration.
 
 ## AI assistance
 
